@@ -166,5 +166,113 @@ window.PHOTOS={
   "lic": "CC BY-SA 2.5",
   "page": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster,_London_-_Feb_2007.jpg",
   "title": "Palace of Westminster, London - Feb 2007"
+ },
+ "cyberlock": {
+  "by": "mikemacmarketing",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Internet_Security_Padlock_for_VPN_%26_Online_Privacy.jpg",
+  "title": "Internet Security Padlock for VPN & Online Privacy"
+ },
+ "padlock": {
+  "by": "zaphad1",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Clear_padlock_and_keys.jpg",
+  "title": "Clear padlock and keys"
+ },
+ "keyboard": {
+  "by": "Colin",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg",
+  "title": "Backlit keyboard"
+ },
+ "laptop": {
+  "by": "www.Pixel.la Free Stock Photos",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hand-laptop-notebook-typing_(23698140194).jpg",
+  "title": "Hand-laptop-notebook-typing (23698140194)"
+ },
+ "cables": {
+  "by": "RobH",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sdtpa_wmf-7.jpg",
+  "title": "Sdtpa wmf-7"
+ },
+ "network": {
+  "by": "ShakataGaNai",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Network_switches.jpg",
+  "title": "Network switches"
+ },
+ "rack": {
+  "by": "Jemimus",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:IBM_server_rack_internals_-_IMG_0573.jpg",
+  "title": "IBM server rack internals - IMG 0573"
+ },
+ "securitykey": {
+  "by": "Tony Webster from Minneapolis, Minnesota, United States",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:U2F_Hardware_Authentication_Security_Keys_(Yubico_Yubikey_4_and_Feitian_MultiPass_FIDO)_(42286852310).jpg",
+  "title": "U2F Hardware Authentication Security Keys (Yubico Yubikey 4 and Feitian MultiPass FIDO) (42286852310)"
+ },
+ "fingerprint": {
+  "by": "mikemacmarketing",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fingerprint_Scanner.jpg",
+  "title": "Fingerprint Scanner"
+ },
+ "contract": {
+  "by": "Blogtrepreneur",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg",
+  "title": "Legal Contract & Signature - Warm Tones"
+ },
+ "cctv": {
+  "by": "MichalPL",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CCTV_camera_in_Poland_(1).jpg",
+  "title": "CCTV camera in Poland (1)"
+ },
+ "cards": {
+  "by": "Yuri Samoilov",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bunch_of_credit_cards_(49860171753).jpg",
+  "title": "Bunch of credit cards (49860171753)"
+ },
+ "face": {
+  "by": "Gibrán Aquino",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Meta_limita_el_reconocimiento_facial_en_Facebook,_pero_seguir%C3%A1_us%C3%A1ndolo_en_sus_futuros_productos.jpg",
+  "title": "Meta limita el reconocimiento facial en Facebook, pero seguirá usándolo en sus futuros productos"
+ },
+ "robot": {
+  "by": "Kartverket",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:UBTECH_Alpha_1PRO_Humanoid_Robot_-_hack4no_2016.jpg",
+  "title": "UBTECH Alpha 1PRO Humanoid Robot - hack4no 2016"
+ },
+ "robotchess": {
+  "by": "Ecole polytechnique from Paris",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Master_Artificial_intelligence_and_visual_computing_Ecole_polytechnique_(53596072340).jpg",
+  "title": "Master Artificial intelligence and visual computing Ecole polytechnique (53596072340)"
+ },
+ "robonaut": {
+  "by": "Robert Markowitz",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Face-Off_Robonaut.jpg",
+  "title": "Face-Off Robonaut"
+ },
+ "gpu": {
+  "by": "Binary Koala",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_GPU_reflow.jpg",
+  "title": "NVIDIA GPU reflow"
+ },
+ "supercomputer": {
+  "by": "Argonne National Laboratory",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Aurora_environment_1600x900.jpg",
+  "title": "Aurora environment 1600x900"
  }
 };

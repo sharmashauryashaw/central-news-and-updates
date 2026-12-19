@@ -17,7 +17,7 @@ A daily briefing dashboard: ten stories each on India, the world, business, and 
 | `site/index.html` | The whole interface: plain HTML, CSS and JavaScript, with charts drawn in SVG and no libraries |
 | `site/market.js` | Price data, written by `scripts/fetch_market.py` (Yahoo Finance) |
 | `site/news.js` | The day's stories |
-| `site/img/`, `site/photos.js` | 28 freely licensed photos from Wikimedia Commons, with credits |
+| `site/img/`, `site/photos.js` | 46 freely licensed photos from Wikimedia Commons, with credits |
 | `scripts/fetch_photos.py` | Downloads and resizes the photos listed in `data/photo_picks.json` |
 | `scripts/fetch_headlines.py` | Collects headlines from public RSS feeds |
 | `scripts/read_articles.py` | Prints article openings for fact-checking |
@@ -30,7 +30,7 @@ The public website is hosted on GitHub Pages. `.github/workflows/pages.yml` chec
 
 ## Photos
 
-Each story gets a photo by matching its title and tag against the `RULES` list in `site/index.html`. A photo appears once per page; a story with no match gets a text card. To force one, add `"img": "port"` (a file name in `site/img` without `.jpg`) to the story in `news.js`. Photos illustrate the topic and do not show the event.
+Each story gets a photo by matching its title and tag against the `RULES` and `TECH` lists in `site/index.html`. Technology stories that match nothing get a general AI or cybersecurity photo. A photo appears once per page; a story with no match gets a text card. To force one, add `"img": "port"` (a file name in `site/img` without `.jpg`) to the story in `news.js`. Photos illustrate the topic and do not show the event.
 
 ## Run the live copy
 
