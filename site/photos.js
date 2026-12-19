@@ -274,5 +274,35 @@ window.PHOTOS={
   "lic": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:Aurora_environment_1600x900.jpg",
   "title": "Aurora environment 1600x900"
+ },
+ "seismograph": {
+  "by": "Z22",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Seismogram_at_Weston_Observatory.JPG",
+  "title": "Seismogram at Weston Observatory"
+ },
+ "reichstag": {
+  "by": "Jörg Braukmann",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg",
+  "title": "Reichstagsgebäude von Westen"
+ },
+ "nikestore": {
+  "by": "Shabai Liu from Gaithersburg, USA",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nike_Factory_Store_(6407818089).jpg",
+  "title": "Nike Factory Store (6407818089)"
+ },
+ "evbattery": {
+  "by": "Techbla",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Premium_G10_manufactured_by_GVM.jpg",
+  "title": "Premium G10 manufactured by GVM"
+ },
+ "crimeabridge": {
+  "by": "Росавтодор",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0_(1).jpg",
+  "title": "Крымский мост 13 сентября 2019 года (1)"
  }
 };

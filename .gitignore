@@ -4,3 +4,4 @@ __pycache__/
 # Collected feed text: working data, not ours to republish
 data/headlines.json
 data/photos_raw/
+data/photo_try/

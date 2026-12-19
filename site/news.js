@@ -140,7 +140,8 @@ window.NEWS={
     "tag": "Conflict",
     "src": "BBC News",
     "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-    "d": "19 Dec"
+    "d": "19 Dec",
+    "img": "crimeabridge"
    },
    {
     "t": "White House accused of bypassing Congress on Israel arms sale",
@@ -158,7 +159,8 @@ window.NEWS={
     "tag": "Disaster",
     "src": "The Economic Times",
     "u": "https://economictimes.indiatimes.com/news/international/world-news/japan-warns-of-possible-major-earthquake-after-magnitude-7-4-quake-off-hokkaido/articleshow/136868195.cms",
-    "d": "19 Dec"
+    "d": "19 Dec",
+    "img": "seismograph"
    },
    {
     "t": "Peru landslide kills 21 as a historic El Niño hits Latin America",
@@ -176,7 +178,8 @@ window.NEWS={
     "tag": "Politics",
     "src": "The Guardian",
     "u": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
-    "d": "19 Dec"
+    "d": "19 Dec",
+    "img": "reichstag"
    },
    {
     "t": "UK prime minister plans to replace the House of Lords",
@@ -250,7 +253,8 @@ window.NEWS={
     "tag": "Earnings",
     "src": "CNBC",
     "u": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-    "d": "17 Dec"
+    "d": "17 Dec",
+    "img": "nikestore"
    },
    {
     "t": "US regulator scraps the best-price rule for share trades",
@@ -277,7 +281,8 @@ window.NEWS={
     "tag": "IPO",
     "src": "The Economic Times",
     "u": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-ahead-tiger-global-backed-battery-smart-files-drhp-with-sebi-for-rs-1650-crore-offering/articleshow/136869979.cms",
-    "d": "19 Dec"
+    "d": "19 Dec",
+    "img": "evbattery"
    }
   ],
   "tech": [
