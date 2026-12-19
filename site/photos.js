@@ -304,5 +304,95 @@ window.PHOTOS={
   "lic": "CC BY 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0_(1).jpg",
   "title": "Крымский мост 13 сентября 2019 года (1)"
+ },
+ "tejas": {
+  "by": "Bikash Das from bangalore, india",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tejas_-_Made_in_India_1st_Fighter_Plane_(16413042458).jpg",
+  "title": "Tejas - Made in India 1st Fighter Plane (16413042458)"
+ },
+ "ruralwork": {
+  "by": "எஸ்ஸார்",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_agricultural_worker_works_with_Parambu_to_prepare_the_field_for_Paddy_plantation.jpg",
+  "title": "A agricultural worker works with Parambu to prepare the field for Paddy plantation"
+ },
+ "sbi": {
+  "by": "Kuldeepburjbhalaike",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:State_Bank_of_India,_Jhunir_branch.jpg",
+  "title": "State Bank of India, Jhunir branch"
+ },
+ "constanta": {
+  "by": "Trecătorul răcit",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Constan%C8%9Ba_port_10.jpg",
+  "title": "Constanța port 10"
+ },
+ "seoul": {
+  "by": "Flickr - Laurie Nevay https://www.flickr.com/photos/laurienevay/",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyline_view_from_Seoul_City_(South_Korea).jpg",
+  "title": "Skyline view from Seoul City (South Korea)"
+ },
+ "kathmandu": {
+  "by": "Ashim nep",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Singha_Durbar.JPG",
+  "title": "Singha Durbar"
+ },
+ "baghdad": {
+  "by": "Samir Al-Ibrahem",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tigris_river_from_Al_Shohada%27_bridge.jpg",
+  "title": "Tigris river from Al Shohada' bridge"
+ },
+ "whitehouse": {
+  "by": "DJTechYT",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_White_House_June_2024.jpg",
+  "title": "The White House June 2024"
+ },
+ "drought": {
+  "by": "H.dav.are",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dry_Soil_near_Chacas_Lagoon_in_Juliaca,_Peru.jpg",
+  "title": "Dry Soil near Chacas Lagoon in Juliaca, Peru"
+ },
+ "tripoli": {
+  "by": "Jaw101ie",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Tripoli_CBD.JPG",
+  "title": "Tripoli CBD"
+ },
+ "nasdaq": {
+  "by": "Luca Marfè at Italia all'ONU",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NASDAQ_Market_Site_201506.jpg",
+  "title": "NASDAQ Market Site 201506"
+ },
+ "scaffolding": {
+  "by": "Acabashi",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Building_construction,_The_Roundway,_Tottenham,_London_01.jpg",
+  "title": "Building construction, The Roundway, Tottenham, London 01"
+ },
+ "idbi": {
+  "by": "Arunvrparavur",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:IDBI_Bank,_Paravur.jpg",
+  "title": "IDBI Bank, Paravur"
+ },
+ "cookingoil": {
+  "by": "Netojinn",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Many_types_of_Oils.jpg",
+  "title": "Many types of Oils"
+ },
+ "eiffel": {
+  "by": "Pedro Kümmel pedrokummel",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_sunset_skyline_(Unsplash).jpg",
+  "title": "Eiffel Tower sunset skyline (Unsplash)"
  }
 };

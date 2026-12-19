@@ -1,45 +1,99 @@
 window.NEWS={
- "updated": "2026-12-19 13:50 IST",
+ "updated": "2026-12-19 22:11 IST",
  "edition": "Saturday, 19 December 2026",
- "headline": "Crude and rate hikes end the Nifty's two-week run",
- "standfirst": "The Nifty lost 0.75% this week while Brent rose about 5% on tanker attacks near Hormuz. The RBI, the US Fed and the Bank of Japan have all raised rates this month.",
+ "headline": "Crude climbs to $90 as Indian banks run short of cash",
+ "standfirst": "Brent rose about 6% this week and the Nifty slipped 0.75%. On Monday the RBI will lend banks ₹1 lakh crore to ease their widest cash shortfall since March 2025.",
  "sections": {
   "india": [
    {
-    "t": "Rescuers reach the last sealed areas of the Chinakuri coal mine",
-    "s": "The death toll from the explosion in Asansol, West Bengal, stands at 42, with 34 bodies recovered. Teams have now reached the areas where 20 workers may be trapped, seven days after the blast.",
-    "why": "Expect questions about contractor oversight and mine safety rules, both standard operational-risk topics.",
+    "t": "Chinakuri mine toll rises to 50, with eight workers still missing",
+    "s": "Rescuers found eight more bodies underwater in the colliery near Asansol, the chairman of Eastern Coalfields told Reuters. Three more people, including a director of a company linked to the mine, surrendered in court on Saturday.",
+    "why": "The case turns on who is accountable when a state company hands work to a contractor, a standard third-party risk question.",
     "tag": "Safety",
-    "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-death-updates-december-18/article71834279.ece",
-    "d": "19 Dec"
+    "src": "Reuters",
+    "u": "https://www.yahoo.com/news/world/articles/india-coal-mine-death-toll-130545480.html",
+    "d": "19 Dec",
+    "img": "mine"
+   },
+   {
+    "t": "Congress seeks debates on tribal rights and voter rolls from Monday",
+    "s": "Mallikarjun Kharge and Rahul Gandhi wrote to the prime minister two days before the Winter Session. It is due to run from 21 to 30 December, and they call it the shortest separate winter session in Parliament's history.",
+    "why": "A short session leaves less time to examine Bills, including the GST and banking ones.",
+    "tag": "Parliament",
+    "src": "Deccan Herald",
+    "u": "https://www.deccanherald.com/india/mallikarjun-kharge-rahul-gandhi-write-to-pm-modi-seek-debate-in-parliament-on-tribal-unrest-sir-4260365",
+    "d": "19 Dec",
+    "img": "parliament"
+   },
+   {
+    "t": "Canada pledges $250 billion of investment in India over 15 years",
+    "s": "Commerce Minister Piyush Goyal says the pledge is part of the trade pact concluded this month. Canada will drop duties on 97.77% of product categories, and India will cut them on about 84%.",
+    "why": "Long-term investment pledges are becoming a feature of India's trade deals. Ask how they will be measured and enforced.",
+    "tag": "Trade",
+    "src": "Reuters / Newswire",
+    "u": "https://www.newswire.lk/2026/12/19/canada-to-commit-250-billion-in-india-investments-under-trade-deal-minister-says/",
+    "d": "19 Dec",
+    "img": "port"
+   },
+   {
+    "t": "India opens the chip design arm of Semicon 2.0",
+    "s": "The government will invest alongside venture funds and pay advances against milestones. It wants 40% of the world's chip design workforce by 2032 and one Indian firm in the global top five by 2037.",
+    "why": "Owning the design, not only the factory, is where much of the value in chips sits.",
+    "tag": "Policy",
+    "src": "The Tribune",
+    "u": "https://www.tribuneindia.com/news/business/ashwini-vaishnaw-launches-design-pillar-under-semicon-2-0-to-boost-indigenous-chip-design",
+    "d": "19 Dec",
+    "img": "chip"
    },
    {
     "t": "Government plans to lift the FDI cap in public sector banks to 49%",
-    "s": "A banking governance Bill listed for the Winter Session would raise the limit from 20%. Congress calls it a prelude to privatisation and says it will oppose it.",
-    "why": "This could reshape how SBI, PNB and Bank of Baroda raise capital. It's a strong case for a finance interview.",
+    "s": "The Bill, one of seven planned for the Winter Session, would raise the limit from 20%. Congress calls it a prelude to privatisation and says it will oppose it.",
+    "why": "It could change how state banks raise capital and who has a say in running them.",
     "tag": "Policy",
     "src": "The Hindu",
     "u": "https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece",
-    "d": "19 Dec"
+    "d": "19 Dec",
+    "img": "sbi"
    },
    {
-    "t": "Winter Session opens Monday, with an all-party meeting on Sunday",
-    "s": "Parliament sits from 21 December. The agenda includes three GST amendment Bills, an anti-doping Bill and the banking Bill. The Opposition wants debates on voter-roll revision and tribal unrest.",
-    "why": "GST changes affect every business you'll study or advise.",
-    "tag": "Parliament",
+    "t": "New rural job scheme gave 25 days of work on average, report says",
+    "s": "A workers' collective says that is the average since the 125-day guarantee began on 1 July. It says 3.8 crore households asked for work and 2.7 crore got it.",
+    "why": "Rural incomes drive demand for everyday goods, so a shortfall matters to consumer companies too.",
+    "tag": "Economy",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/rural-employment-scheme-provided-only-25-days-of-work-against-125-day-guarantee-report/article71835144.ece",
+    "d": "19 Dec",
+    "img": "ruralwork"
+   },
+   {
+    "t": "Air Force clears the delayed Tejas Mk1A, with concessions",
+    "s": "The first five jets are expected this month and a full squadron by March 2027. Hindustan Aeronautics will keep working on the remaining certification.",
+    "why": "A real example of accepting a late product with known gaps. The Air Force has 30 squadrons against a sanctioned 42.",
+    "tag": "Defence",
     "src": "Deccan Chronicle",
-    "u": "https://www.deccanchronicle.com/nation/politics/all-party-meeting-on-december-20-ahead-of-winter-session-2015329",
-    "d": "18 Dec"
+    "u": "https://www.deccanchronicle.com/nation/iaf-clears-tejas-mk-1a-for-induction-2015381",
+    "d": "18 Dec",
+    "img": "tejas"
    },
    {
-    "t": "India and the US settle an interim trade deal with a 17% tariff",
-    "s": "The deal was agreed on Monday at the G20 summit in Florida. Without one, Washington had warned of a 25% rate. India will cut duties on US goods and buy more, and both sides target $500 billion in yearly trade by 2030.",
-    "why": "Textiles, chemicals and engineering exporters gain certainty, although existing US duties may still come on top.",
-    "tag": "Trade",
-    "src": "Devdiscourse / Reuters",
-    "u": "https://www.devdiscourse.com/article/international/4021483-india-us-agree-to-trade-deal-targeting-500-billion-in-trade-by-2030",
-    "d": "14 Dec"
+    "t": "Delhi Police open a case over Sonia Gandhi's 1980 voter entry",
+    "s": "A court ordered the FIR after a complaint that she was listed as a voter before becoming a citizen in 1983. Congress calls it political vendetta. An FIR starts an investigation and does not establish wrongdoing.",
+    "why": "It is likely to add heat to a Parliament session already focused on voter rolls.",
+    "tag": "Courts",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/sonia-gandhi-booked-over-alleged-fraudulent-inclusion-of-name-in-1980-voter-list-fir-registered/article71835498.ece",
+    "d": "19 Dec",
+    "img": "contract"
+   },
+   {
+    "t": "Supreme Court asks Bengal to rethink denying benefits to deleted voters",
+    "s": "The judges said removal from the rolls affects only the right to vote. They asked the state to reconsider an alleged policy of refusing benefits such as rations.",
+    "why": "It separates the right to vote from the right to welfare, with effects for other states revising their rolls.",
+    "tag": "Courts",
+    "src": "Bar and Bench",
+    "u": "https://www.barandbench.com/news/sir-supreme-court-asks-west-bengal-to-revisit-policy-to-deny-welfare-benefits-to-deleted-voters",
+    "d": "18 Dec",
+    "img": "court"
    },
    {
     "t": "Draft rules would switch off algorithmic feeds for under-18s",
@@ -48,279 +102,274 @@ window.NEWS={
     "tag": "Policy",
     "src": "The Hindu",
     "u": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
-    "d": "19 Dec"
-   },
-   {
-    "t": "Supreme Court asks Bengal to rethink denying benefits to deleted voters",
-    "s": "The court asked the state to revisit its policy of withholding welfare from people removed from electoral rolls in the special revision.",
-    "why": "It separates the right to vote from the right to welfare, with effects for other states revising their rolls.",
-    "tag": "Courts",
-    "src": "NDTV",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORTBSM2NoOUdBUXNaMmZKUnlRdl9wUTVFckJoLXA5U1R2bEZYNlh3UVh6c01RLTQtTHVzZ0lweXFMNGdLSUtHV1IxeU1EcGVaR3NYbFRNZGpYWmNXb1NRdUpxVkdCd19iQWxEODdFN3FXV2dhbF90S3FYSkUyd3o5WWZtWFFYYTEzTEtVUmpvQTVPSmRfTjBlXzBNNkZTYmNDUHFwNW1icEM0TVpSYXYtdGptQ19YRzDSAb8BQVVfeXFMTnIyRTZvWk9IZF95T3B3RUNQcUI0YVY4WGN0UHpuZlJOdEE2NzlQQTljd0I5UmdmS3NpRl9UcHE1aEk1SUFCQjRxbnRlbWRVMlNKbHJqblV5Zl9xRVlKQjhFNWQxZnFFeVRuQ3JDVUhtZ3ZpTWY0NWlKNnIzMFFsVnBlWWFTWnp3dWkzemYzRXUzMlpXOUFnNHpUa204bUM5ektSSEtwRU9qV1d6Q1pBYkMtRldQZE00RFdVLWFLRGs?oc=5",
-    "d": "18 Dec"
-   },
-   {
-    "t": "UIDAI deactivates more than 3 crore Aadhaar numbers of the deceased",
-    "s": "The numbers were matched using data from several sources and will never be reissued, to stop identity fraud and false welfare claims.",
-    "why": "This is identity lifecycle management at national scale, a core idea in cybersecurity consulting.",
-    "tag": "Digital ID",
-    "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-persons/article71834136.ece",
-    "d": "19 Dec"
-   },
-   {
-    "t": "Full toll can't be charged on unfinished or broken highways",
-    "s": "The Supreme Court upheld an 80% fee cut at two highway plazas where the road was unfit for travel.",
-    "why": "It shifts risk onto highway operators and may change how toll-road projects are valued.",
-    "tag": "Courts",
-    "src": "The Economic Times",
-    "u": "https://economictimes.indiatimes.com/industry/transportation/roadways/nhai-cant-charge-motorists-full-toll-if-roads-are-unfit-for-travel-supreme-court-upholds-80-fee-cut-at-two-highway-plazas/articleshow/136868087.cms",
-    "d": "19 Dec"
-   },
-   {
-    "t": "US sanctions two Indian firms over Iranian oil products",
-    "s": "A Tuticorin shipping agent, a Mumbai customs broker and three officials are named for helping trade in Iranian petroleum products.",
-    "why": "Sanctions screening is a routine compliance service, and this shows the cost of getting it wrong.",
-    "tag": "Sanctions",
-    "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece",
-    "d": "19 Dec"
-   },
-   {
-    "t": "India and US navies sign a submarine rescue pact",
-    "s": "Each navy can now call on the other's rescue vessels and equipment in an emergency. The pact also sets up annual table-top exercises.",
-    "why": "It's a practical sign of closer defence ties in the same week as the trade deal.",
-    "tag": "Defence",
-    "src": "The Indian Express",
-    "u": "https://indianexpress.com/article/india/india-us-navies-sign-pact-for-submarine-rescue-assistance-11012135/",
-    "d": "19 Dec"
+    "d": "19 Dec",
+    "img": "phone"
    }
   ],
   "world": [
    {
-    "t": "Two tankers burn in the Strait of Hormuz after hitting mines",
-    "s": "Iran's Revolutionary Guards say both ships are still on fire, one off Oman and one east of the strait, as the war involving Iran continues.",
-    "why": "India imports most of its crude. Trouble here feeds into fuel prices, inflation and the rupee.",
+    "t": "Iran targets the ship-to-ship transfers that keep Gulf oil moving",
+    "s": "The Revolutionary Guards say tankers swapping cargo near the Strait of Hormuz will be watched more closely. Security advisers call it one of the worst weeks for shipping there since the war began.",
+    "why": "India imports most of its crude. Higher freight and insurance costs feed into fuel prices and the rupee.",
     "tag": "Conflict",
     "src": "Al Jazeera",
-    "u": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons",
-    "d": "19 Dec"
+    "u": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+    "d": "19 Dec",
+    "img": "tanker"
    },
    {
-    "t": "Trump threatens to pull US troops out of South Korea",
-    "s": "Meeting President Lee Jae Myung in Florida, he tied the troops to cutting the US trade deficit and to Seoul paying more. He also plans to meet Kim Jong-un next year.",
+    "t": "Romania blames Russia for drone attacks on three cargo ships",
+    "s": "President Nicușor Dan says the drones' flight paths show they came from Crimea. Russia denies targeting merchant ships there. A Turkish captain is reported missing.",
+    "why": "Eighteen ships have been hit in 10 weeks on this route past two NATO members, which raises the risk of a wider clash.",
+    "tag": "Conflict",
+    "src": "BBC News",
+    "u": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+    "d": "19 Dec",
+    "img": "constanta"
+   },
+   {
+    "t": "Trump ties US troops in South Korea to trade",
+    "s": "He told President Lee Jae Myung that the US would have to leave without a deal on trade and military costs, citing a $90 billion deficit. About 28,500 US troops are based there.",
     "why": "Security is being used as a trade bargaining chip, which raises risk for Asian supply chains.",
     "tag": "Diplomacy",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-    "d": "19 Dec"
-   },
-   {
-    "t": "UN to name a caretaker chief after members fail to agree",
-    "s": "Diplomats say Catherine Pollard of Guyana has been put forward for an initial two months. António Guterres's term ends on 31 December.",
-    "why": "A caretaker isn't expected to launch diplomatic efforts, at a time of several active wars.",
-    "tag": "Institutions",
     "src": "Al Jazeera",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN1RIV0ZuaUp2b3k1elVQOFVXWERUdm53blZhczRZazFMbW1FazNLcnppNnF4dC14SkZjVlo4cFNBZDBZSnlwSGZqZlZack96VldWSGZLWUtjSXZId205OFNUajh5b3dUM1ZYQWZ0bWV4dmF1VFlEYVZFTjVYSktERmY0elVVZXRiQndydk1CdncwR3BOX0s2V2pVTDVqaTEyUGJQZEIySlFHYV9INFlEemZ3RzRoaGvSAbwBQVVfeXFMTi1OY21wT0o1MjlsRTNWTmRnSTUzcVNNS19uWFlZYlV2LUd2SjZuZ1k1OFBRbUMyczRERXBrZjF0Z2JUQ1oxS3FYazExMnRvV0FzNlpqdDc2RGlsVWJWMVJwb05tbkU1U3paSXZLYzFaeEZCV2xiWWZMN25DNE5RR2dmRVVCWmhUb21NQnVLQUVqZktmSXNCeW1PT0dzOGM1V1pyNDVaY2tieWF1R2FMTklLNG12aFktVzdUeDY?oc=5",
-    "d": "19 Dec"
-   },
-   {
-    "t": "Japan approves a record five-year defence plan",
-    "s": "The 66.3 trillion yen plan lifts security spending to 3% of GDP by 2031 and prioritises drones and AI. It calls China Japan's greatest strategic challenge; Beijing objected.",
-    "why": "It's a large budget shift in a country that is also raising interest rates.",
-    "tag": "Defence",
-    "src": "BBC News",
-    "u": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
-    "d": "19 Dec"
-   },
-   {
-    "t": "Ukraine strikes the rail bridge to Crimea",
-    "s": "Moscow says trains have resumed and that there was no critical damage. Strikes last month destroyed a road section of the same bridge.",
-    "why": "It's a key Russian supply route, and attacks on it raise the chance of escalation.",
-    "tag": "Conflict",
-    "src": "BBC News",
-    "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+    "u": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
     "d": "19 Dec",
-    "img": "crimeabridge"
+    "img": "seoul"
    },
    {
-    "t": "White House accused of bypassing Congress on Israel arms sale",
-    "s": "Senior Democrats object to a reported $6 billion package sent days before the holidays. Israel's new prime minister, Gadi Eisenkot, visits Trump on Tuesday.",
-    "why": "It tests how far the US executive can act alone on arms exports.",
+    "t": "US Senate to examine how Trump took the country to war with Iran",
+    "s": "Chris Coons, the incoming Democratic chair of the Foreign Relations Committee, told Reuters he expects a hearing on the war's origins. Democrats take control of both chambers' committees on 3 January.",
+    "why": "Divided government in Washington could slow policy on trade, sanctions and arms, all of which touch India.",
+    "tag": "Politics",
+    "src": "Reuters / TBS",
+    "u": "https://www.tbsnews.net/worldbiz/usa/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-1637471",
+    "d": "19 Dec",
+    "img": "capitol"
+   },
+   {
+    "t": "Nepal demands an inquiry after an Israeli strike kills peacekeepers",
+    "s": "Four Nepali UN peacekeepers died in Syria this week. Nepal's foreign minister, in Damascus, called for an independent investigation led by the UN.",
+    "why": "India also sends troops on UN missions, so how this is handled sets a precedent.",
+    "tag": "Diplomacy",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers",
+    "d": "19 Dec",
+    "img": "kathmandu"
+   },
+   {
+    "t": "France deploys police nationwide for cost-of-living protests",
+    "s": "Rallies were banned in central Bordeaux and Marseille, and courts blocked a Paris march, on one of the busiest shopping weekends of the year. Stores were looted during protests on 17 October.",
+    "why": "It shows how price pressure turns into political and retail risk.",
     "tag": "Politics",
     "src": "Al Jazeera",
-    "u": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel",
-    "d": "19 Dec"
-   },
-   {
-    "t": "Japan warns of a possible larger quake after a 7.4 tremor",
-    "s": "The magnitude 7.4 earthquake struck off Hokkaido, and authorities have put the region on alert.",
-    "why": "Northern Japan matters to chip and electronics supply, so this is worth tracking.",
-    "tag": "Disaster",
-    "src": "The Economic Times",
-    "u": "https://economictimes.indiatimes.com/news/international/world-news/japan-warns-of-possible-major-earthquake-after-magnitude-7-4-quake-off-hokkaido/articleshow/136868195.cms",
+    "u": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests",
     "d": "19 Dec",
-    "img": "seismograph"
+    "img": "eiffel"
    },
    {
-    "t": "Peru landslide kills 21 as a historic El Niño hits Latin America",
-    "s": "Eleven more are missing in Huancavelica. Floods have killed 11 in Ecuador and displaced over 30,000 households in Paraguay.",
+    "t": "Iraq moves to disarm an Iran-aligned armed group",
+    "s": "Prime Minister Ali al-Zaidi visited a town that Kataib Hezbollah had held since 2014, after its fighters withdrew. Three of its brigades have been dissolved and weapons seized.",
+    "why": "Iraq is a major oil supplier to India, so its stability matters for energy security.",
+    "tag": "Conflict",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups",
+    "d": "19 Dec",
+    "img": "baghdad"
+   },
+   {
+    "t": "US plans about $7 billion in arms sales to Israel",
+    "s": "The figure comes from documents obtained by The New York Times. Senior Democrats say their concerns were ignored; the State Department says Congress was fully consulted.",
+    "why": "The sale comes days before Israel's new prime minister visits Washington, and tests how much say Congress has.",
+    "tag": "Politics",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel",
+    "d": "19 Dec",
+    "img": "whitehouse"
+   },
+   {
+    "t": "UN peacekeepers will leave Lebanon in stages over a year",
+    "s": "The mandate of the Unifil force, in place since 1978, ends on 31 December. A new Security Council resolution lets it keep some duties, such as clearing mines, during the withdrawal.",
+    "why": "About 45 countries contribute troops. Lebanon fears a security gap along its border with Israel.",
+    "tag": "Institutions",
+    "src": "BBC News",
+    "u": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
+    "d": "18 Dec",
+    "img": "un"
+   },
+   {
+    "t": "El Niño brings drought to Fiji and deadly floods to Latin America",
+    "s": "Fiji extended its state of disaster to 16 January, with over 65% of monitored water sources at critical levels. A landslide in Peru killed 21 and floods killed 11 in Ecuador.",
     "why": "El Niño often weakens the Indian monsoon, which matters for food prices and rural demand.",
     "tag": "Climate",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-    "d": "19 Dec"
-   },
-   {
-    "t": "German states back a study of banning the AfD",
-    "s": "Twelve of 16 states voted for a working group to examine a ban or cutting state funding. The far-right party won its first state leadership this month.",
-    "why": "Political instability in Europe's largest economy affects EU policy and investor confidence.",
-    "tag": "Politics",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
-    "d": "19 Dec",
-    "img": "reichstag"
-   },
-   {
-    "t": "UK prime minister plans to replace the House of Lords",
-    "s": "Andy Burnham's 10-year plan would create a senate of nations and regions. Buckingham Palace has asked for assurances on keeping scrutiny and experience.",
-    "why": "It would be the biggest change to Britain's parliament in generations.",
-    "tag": "Politics",
     "src": "BBC News",
-    "u": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
-    "d": "17 Dec"
+    "u": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo",
+    "d": "19 Dec",
+    "img": "drought"
    }
   ],
   "business": [
    {
-    "t": "RBI minutes: rate cuts are off the table for now",
-    "s": "Governor Sanjay Malhotra backed continued tightening, with inflation seen above the 4% target throughout the forecast period. The committee raised the repo rate by 0.5 points to 6% on 4 December.",
-    "why": "Higher rates raise loan costs, squeeze valuations and usually help deposit-rich banks first.",
+    "t": "RBI to lend banks ₹1 lakh crore as cash runs short",
+    "s": "The 28-day auction is on Monday. The banking system's cash deficit reached ₹3.06 lakh crore on 17 December, the widest since March 2025, as companies paid advance tax.",
+    "why": "Liquidity and the repo rate are separate levers. The RBI is raising rates while easing a temporary cash squeeze.",
     "tag": "Central banks",
-    "src": "Business Today",
-    "u": "https://www.businesstoday.in/latest/economy/story/rate-cuts-off-the-table-for-now-no-preset-path-for-monetary-policy-rbi-governor-sanjay-malhotra-574459-2026-12-18",
-    "d": "18 Dec"
+    "src": "Business Tabloid",
+    "u": "https://btabloid.com/https-www-btabloid-com-rbi-vrr-auction/",
+    "d": "18 Dec",
+    "img": "rbi"
+   },
+   {
+    "t": "Trump says he would like to fire Fed governor Lisa Cook",
+    "s": "A White House panel will soon recommend whether he should remove her over mortgage allegations. Her lawyer calls the process unfair, and she skipped its hearing.",
+    "why": "Central bank independence affects the dollar and US bond yields, and so money flowing into India.",
+    "tag": "Central banks",
+    "src": "Reuters / HuffPost",
+    "u": "https://www.huffpost.com/entry/trump-lisa-cook-report-federal-reserve_n_6b25be62e4b0b676eb4ec139",
+    "d": "18 Dec",
+    "img": "fed"
    },
    {
     "t": "Nifty and Sensex end a two-week winning streak",
-    "s": "The Nifty fell 0.75% to 25,728 and the Sensex 1.12% to 83,654. Brent gained 5.1% on the week to $89 a barrel.",
-    "why": "It shows global costs outweighing good trade news. Both indices are about 1.5% short of a positive year.",
+    "s": "The Nifty fell 0.75% over the week to 25,728 and the Sensex 1.12% to 83,654, as crude prices climbed.",
+    "why": "It shows higher oil costs outweighing good trade news.",
     "tag": "Markets",
     "src": "Mint",
     "u": "https://www.livemint.com/market/stock-market-news/indian-stock-market-sensex-nifty-snap-2-week-winning-streak-as-crude-prices-rise-can-2026-returns-turn-positive-11797601340414.html",
-    "d": "18 Dec"
+    "d": "18 Dec",
+    "img": "bse"
    },
    {
-    "t": "Bank of Japan raises rates to 1.5%, the highest since 1995",
-    "s": "It is the third increase this year, the most in a single year in 37 years. Inflation is holding above the bank's 2% target.",
-    "why": "Investors borrow cheaply in yen to buy assets elsewhere. Dearer yen can pull money out of markets like India.",
-    "tag": "Central banks",
-    "src": "BBC News",
-    "u": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
-    "d": "18 Dec"
-   },
-   {
-    "t": "Fed stays hawkish after its second rise in three months",
-    "s": "The US central bank raised its rate to about 4.1% on 9 December in a unanimous vote, and signalled more increases next year despite pressure from Trump.",
-    "why": "US rates set the price of money worldwide and weigh on the rupee and foreign flows into India.",
-    "tag": "Central banks",
-    "src": "AP / Times Free Press",
-    "u": "https://www.timesfreepress.com/news/2026/dec/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure/",
-    "d": "9 Dec"
-   },
-   {
-    "t": "RBI clears Kotak Mahindra Bank to buy up to 9.99% of IndusInd",
-    "s": "The approval is dated 18 December and lets Kotak take a significant minority stake, subject to banking, foreign-exchange and SEBI rules.",
-    "why": "Watch for signs of consolidation among private banks. It's a live M&A case to follow.",
+    "t": "RBI vets Fairfax as the buyer of IDBI Bank",
+    "s": "The Canadian group's unit is to pay ₹52,878 crore for 60.72% of the bank, sold by the government and LIC. It still needs RBI and competition approval, and there is no fixed timeline.",
+    "why": "A live case in bank privatisation: 'fit and proper' tests, open offers and promoter limits in one deal.",
     "tag": "Deals",
+    "src": "Business Standard",
+    "u": "https://www.business-standard.com/finance/news/rbi-conducting-due-diligence-on-idbi-bank-s-potential-buyer-fairfax-126121800822_1.html",
+    "d": "18 Dec",
+    "img": "idbi"
+   },
+   {
+    "t": "RBI minutes: five of six members backed the half-point rise",
+    "s": "Governor Sanjay Malhotra argued for continued tightening, and rate cuts are off the table for now. Nagesh Kumar wanted a smaller quarter-point step. The repo rate is now 6%.",
+    "why": "Higher rates raise loan costs and squeeze company valuations.",
+    "tag": "Central banks",
+    "src": "Business Today",
+    "u": "https://www.businesstoday.in/latest/economy/story/rate-cuts-off-the-table-for-now-no-preset-path-for-monetary-policy-rbi-governor-sanjay-malhotra-574459-2026-12-18",
+    "d": "18 Dec",
+    "img": "rupee"
+   },
+   {
+    "t": "Anthropic passes $2 trillion in value before joining the Nasdaq-100",
+    "s": "The AI company's shares rose 12% on Friday, weeks after its record IPO in November. It is due to join the index when markets open on Monday.",
+    "why": "Index funds must buy what joins an index, so inclusion alone can move demand for a share.",
+    "tag": "Markets",
     "src": "Mint",
-    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPblBlU3NVZWxnUUNwYTI4eUk2MXNsX2xEYVN2RUZpSFYwX0NMRmpPM3IxMTlVYjhvRUZrYk1yelUwZ19aX1VjYmxTOTFqbDB5NDJma0NvY0htWVFHcnlvNFBUamM2TzhSYngyX1lhWFFNZUgxUEdzdXFMNVpCYnRmS2RyeTc4d3RMcGtOcUlQNU5aQTVHV21nbTRESjlGRW5uX2xKNkczemVOY3ZJUV9mM2Jn?oc=5",
-    "d": "18 Dec"
-   },
-   {
-    "t": "Micron falls about 10% despite results ahead of estimates",
-    "s": "Quarterly revenue more than tripled to $63.6 billion, but its outlook of about $68 billion disappointed the most hopeful investors. Nvidia and AMD fell too.",
-    "why": "A clear lesson in expectations: good numbers can still sink a stock priced for better.",
-    "tag": "Earnings",
-    "src": "Mint",
-    "u": "https://www.livemint.com/market/micron-shares-crash-11-after-sales-outlook-fails-to-impress-investors-why-are-nvidia-amd-and-other-ai-stocks-falling-11797608025612.html",
-    "d": "18 Dec"
-   },
-   {
-    "t": "Nike's sales drop 11%, led by a 29% slide in Greater China",
-    "s": "Quarterly revenue was $11.02 billion, just short of forecasts. The company kept its full-year outlook and says it is putting quality of revenue ahead of volume.",
-    "why": "A useful turnaround case on pricing, distribution and brand in China.",
-    "tag": "Earnings",
-    "src": "CNBC",
-    "u": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-    "d": "17 Dec",
-    "img": "nikestore"
-   },
-   {
-    "t": "US regulator scraps the best-price rule for share trades",
-    "s": "The SEC ended the trade-through rule, in place for over 20 years, which stopped orders being filled at worse than the best quoted price. Supporters say it held back choice.",
-    "why": "It changes how exchanges compete and may help trading of tokenised shares.",
-    "tag": "Regulation",
-    "src": "Mint / Bloomberg",
-    "u": "https://www.livemint.com/market/wall-street-regulator-scraps-equities-trade-through-rule-11797638701533.html",
-    "d": "19 Dec"
-   },
-   {
-    "t": "Aurobindo Pharma buys 70% of a US supplements firm",
-    "s": "The deal values the business at $165 million including debt and takes the generics maker further into consumer health.",
-    "why": "Indian drug makers are moving beyond low-margin generics. Aurobindo is in this dashboard's stock pool.",
-    "tag": "Deals",
-    "src": "The Economic Times",
-    "u": "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-at-165-million-enterprise-value/articleshow/136869294.cms",
-    "d": "19 Dec"
-   },
-   {
-    "t": "Battery Smart files for a ₹1,650 crore IPO",
-    "s": "The Tiger Global-backed company swaps batteries for electric two- and three-wheelers and has filed its draft papers with SEBI.",
-    "why": "The prospectus will show whether battery swapping earns money per vehicle, not only in total.",
-    "tag": "IPO",
-    "src": "The Economic Times",
-    "u": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-ahead-tiger-global-backed-battery-smart-files-drhp-with-sebi-for-rs-1650-crore-offering/articleshow/136869979.cms",
+    "u": "https://www.livemint.com/market/stock-market-news/anthropic-shares-jump-12-market-cap-tops-2-trillion-ahead-of-nasdaq-100-inclusion-why-analysts-see-more-upside-ahead-11797643464565.html",
     "d": "19 Dec",
-    "img": "evbattery"
+    "img": "nasdaq"
+   },
+   {
+    "t": "Kotak has a year to buy up to 9.99% of IndusInd Bank",
+    "s": "The RBI approved the stake on 18 December. Kotak Mahindra Bank would need fresh approval in some cases before going to 5% or more.",
+    "why": "Watch for signs of consolidation among private banks. It shows how closely bank ownership is regulated.",
+    "tag": "Deals",
+    "src": "Mint",
+    "u": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html",
+    "d": "18 Dec",
+    "img": "mumbai"
+   },
+   {
+    "t": "US cuts Libya's central bank off from its dollar reserves",
+    "s": "The Fed suspended transactions after a disputed change of governor, officials told Reuters. The dinar has slid to almost 12 per dollar on unofficial markets, from 9 in October.",
+    "why": "It shows the reach of the dollar system: reserves are only useful if you can move them.",
+    "tag": "Central banks",
+    "src": "Reuters / Arab News",
+    "u": "https://www.arabnews.pk/middle-east/libya-faces-import-financing-squeeze-after-us-suspends-central-bank-transfers-3010438",
+    "d": "18 Dec",
+    "img": "tripoli"
+   },
+   {
+    "t": "UK watchdog accuses 13 building firms of rigging bids",
+    "s": "Provisional findings cover more than 1,100 tenders, including work on schools and hospitals. The regulator says it should not yet be assumed that the firms broke the law.",
+    "why": "Bid-rigging is a core topic in forensic audit. Encrypted chats and burner phones are part of the evidence.",
+    "tag": "Regulation",
+    "src": "BBC News",
+    "u": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
+    "d": "18 Dec",
+    "img": "scaffolding"
+   },
+   {
+    "t": "Patanjali Foods pauses its ₹965 crore buyback after two days",
+    "s": "The board approved it on 16 December, then said a falling share price made the terms hard to meet. A revised proposal will go back to the board. The stock is down about 44% this year.",
+    "why": "A useful case on buyback rules, which require a company to spend a minimum share of the amount it announces.",
+    "tag": "Regulation",
+    "src": "Mint",
+    "u": "https://www.livemint.com/market/stock-market-news/patanjali-foods-buyback-shock-rs-965-crore-share-repurchase-put-on-hold-what-went-wrong-stock-down-42-in-2026-ytd-11797676832844.html",
+    "d": "19 Dec",
+    "img": "cookingoil"
    }
   ],
   "tech": [
    {
+    "t": "Bank of Maharashtra reports a cybersecurity incident",
+    "s": "The state-owned bank told the stock exchanges it does not expect a material impact on operations. It did not say what was hit, when, or whether customer data was involved.",
+    "why": "Compare this filing with what a DPDP breach notice will need to say. Kotak Mahindra Bank disclosed suspicious cloud activity on 14 December.",
+    "tag": "Cyber India",
+    "src": "The Tribune",
+    "u": "https://www.tribuneindia.com/news/business/bank-of-maharashtra-reports-cybersecurity-incident-sees-no-major-impact-on-operations",
+    "d": "19 Dec",
+    "img": "padlock"
+   },
+   {
+    "t": "Deloitte breach exposed payroll data of nearly 390,000 people",
+    "s": "Stolen records include US Social Security numbers, birth dates, pay and some bank details. The firm found the intrusion on 21 September and says it has seen no misuse.",
+    "why": "Advisory firms are targets too. Note the gap between finding the breach, confirming personal data in November and sending notices in December.",
+    "tag": "Breach",
+    "src": "The American Bazaar",
+    "u": "https://americanbazaaronline.com/2026/12/18/deloitte-reveals-hackers-stole-payroll-data-of-nearly-390000-employees-494955/",
+    "d": "18 Dec",
+    "img": "keyboard"
+   },
+   {
     "t": "DPDP deadline stays at May 2027, says IT secretary",
     "s": "S. Krishnan ruled out an extension at a compliance clinic in New Delhi. He told firms to begin sending privacy notices to existing users early and to build their own processes instead of copying templates.",
-    "why": "This sets the demand for privacy work at consulting firms over the next five months. Learn notices, consent records and breach reporting first.",
+    "why": "This sets the demand for privacy work over the next five months. Learn notices, consent records and breach reporting first.",
     "tag": "DPDP",
     "src": "Storyboard18",
     "u": "https://www.storyboard18.com/brand-marketing/dpdp-compliance-deadline-of-may-2027-remains-unchanged-says-meity-ws-l-117037.htm",
-    "d": "18 Dec"
+    "d": "18 Dec",
+    "img": "fingerprint"
    },
    {
-    "t": "CERT-In drills 400+ financial firms on AI and quantum threats",
-    "s": "Over 1,800 people took part across 13 batches, backed by RBI, SEBI, IRDAI and NABARD. The drill covered incident response and moving to quantum-safe encryption.",
-    "why": "Banks are likely clients for this work. 'Cryptographic agility' is a term worth being able to explain.",
-    "tag": "Cyber India",
-    "src": "Analytics India Magazine",
-    "u": "https://analyticsindiamag.com/ai-news/cert-ins-cyber-drill-brings-together-over-400-bfsi-companies-to-fight-ai-driven-threats",
-    "d": "17 Dec"
-   },
-   {
-    "t": "Unconfirmed: group claims 8 TB theft from Coal India",
-    "s": "A Telegram channel says it breached Coal India and nine subsidiaries. Neither the company, the ministry nor CERT-In has confirmed it, and one subsidiary says no data was lost.",
-    "why": "A good exercise in checking a breach claim. The evidence posted so far is a handful of small files.",
-    "tag": "Cyber India",
-    "src": "The Pioneer",
-    "u": "https://dailypioneer.com/technology/hacktivist-group-claims-8-tb-breach-of-coal-india-and-nine-subsidiaries",
-    "d": "18 Dec"
-   },
-   {
-    "t": "1Password breach began with a fake job interview",
-    "s": "A false recruiter sent a developer a coding test carrying malware. The attacker took a GitHub token and later downloaded customer account records. The company found no sign that encrypted vaults were accessed.",
-    "why": "It shows how social engineering, personal devices and code review failures chain together. Ideal for an interview answer.",
-    "tag": "Breach",
+    "t": "Hackers exploit two flaws in an Acronis backup plugin",
+    "s": "The US agency CISA added them to its list of exploited flaws on Friday. They affect the cPanel and WHM plugin for Linux servers and let a local user gain higher privileges. A fix is out.",
+    "why": "Backups are the last defence against ransomware, so flaws in backup tools deserve fast patching.",
+    "tag": "Vulnerability",
     "src": "The Hacker News",
-    "u": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-    "d": "18 Dec"
+    "u": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "d": "19 Dec",
+    "img": "servers"
+   },
+   {
+    "t": "Google finds a new route to a critical Linux kernel flaw",
+    "s": "CVE-2026-98432, rated 9.8, can be triggered without the optional feature once thought necessary. The test used a modified kernel and is not shown to work in real attacks. A fix has existed since October.",
+    "why": "Switching off a feature is not the same as patching. Check which version a server actually runs.",
+    "tag": "Vulnerability",
+    "src": "The Hacker News",
+    "u": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "d": "19 Dec",
+    "img": "code"
+   },
+   {
+    "t": "CERT-In tells organisations to plan for quantum-safe encryption",
+    "s": "Its 4 December advisory asks them to list the cryptography they use, assess exposure and prepare a phased move. It warns that attackers may store encrypted data now to decrypt later.",
+    "why": "A cryptographic inventory is the practical first step, and one many companies will need help with.",
+    "tag": "Cyber India",
+    "src": "MediaNama",
+    "u": "https://www.medianama.com/2026/12/223-cert-in-advisory-post-quantum-encryption/",
+    "d": "4 Dec",
+    "img": "cyberlock"
    },
    {
     "t": "ServiceNow fixes a critical flaw already used in attacks",
@@ -329,34 +378,28 @@ window.NEWS={
     "tag": "Vulnerability",
     "src": "The Hacker News",
     "u": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-    "d": "18 Dec"
+    "d": "18 Dec",
+    "img": "network"
    },
    {
-    "t": "An unprecedented wave of cyber-attacks, says the BBC",
-    "s": "The UK data watchdog had 3,270 incident reports by September, 49 short of its record for a full year. Government services, big brands and security firms have all been hit since November.",
-    "why": "Breach reporting duties like the UK's are coming to India under DPDP.",
-    "tag": "Threats",
-    "src": "BBC News",
-    "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-    "d": "18 Dec"
+    "t": "India launches a student contest for home-grown cyber defence",
+    "s": "The IT ministry's Cyber Security Innovation Challenge 2.0 asks students and researchers for tools against AI-enabled attacks, which officials say now move at machine speed.",
+    "why": "It is open to students, and its themes show where the government sees gaps.",
+    "tag": "Cyber India",
+    "src": "IANS",
+    "u": "https://ianslive.in/csic-20-meity-calls-for-student-led-innovation-to-counter-ai-enabled-threats--20261218161345",
+    "d": "18 Dec",
+    "img": "laptop"
    },
    {
-    "t": "LiteLLM flaws expose companies' AI provider keys",
-    "s": "Two of five flaws are critical, at 9.9 and 9.8 out of 10. A caller with any valid key could take over the gateway and read its secrets. Fixed versions are out.",
-    "why": "AI gateways are a new asset to audit, and many firms don't know they run one.",
-    "tag": "AI security",
-    "src": "The Hacker News",
-    "u": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-    "d": "18 Dec"
-   },
-   {
-    "t": "Anthropic will block pretraining research on its next Opus model",
-    "s": "The company says the limit is meant to slow how fast AI improves itself. Coding and other machine learning aren't targeted, and blocks will be visible to users.",
-    "why": "AI firms are setting their own limits ahead of regulation, a live AI governance question.",
+    "t": "Four US states sue AI companies over high-risk models",
+    "s": "Rhode Island, New Mexico, Kentucky and New Hampshire want training and release paused until firms show their models are reasonably safe. Anthropic, OpenAI, Meta and Google are among those sued.",
+    "why": "The states want independent oversight and incident disclosure, not money. Both would create demand for AI assurance.",
     "tag": "AI",
-    "src": "Anthropic",
-    "u": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "d": "18 Dec"
+    "src": "MacRumors",
+    "u": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/",
+    "d": "16 Dec",
+    "img": "robot"
    },
    {
     "t": "Google releases Gemini Helium, a cheaper model for coding",
@@ -365,16 +408,8 @@ window.NEWS={
     "tag": "AI",
     "src": "CNBC",
     "u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-    "d": "18 Dec"
-   },
-   {
-    "t": "Leading Google AI safety researcher quits with a warning",
-    "s": "Neel Nanda, who led work on understanding how models reach answers, says the industry is moving too fast and risks an 'AI Chernobyl'.",
-    "why": "Being able to explain a model's decisions is central to AI audits.",
-    "tag": "AI",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-    "d": "18 Dec"
+    "d": "18 Dec",
+    "img": "gpu"
    }
   ]
  }
