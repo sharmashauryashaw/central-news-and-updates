@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.claude/
+# Collected feed text: working data, not ours to republish
+data/headlines.json
+data/photos_raw/

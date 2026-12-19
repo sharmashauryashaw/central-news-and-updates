@@ -1,0 +1,40 @@
+name: Refresh prices and publish
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Hourly in NSE hours, weekdays: 9:40 am to 4:40 pm IST (cron is in UTC)
+    - cron: "10 4-11 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Check the news edition
+        run: python3 scripts/check_news.py
+      - name: Fetch prices (the saved prices are kept if this fails)
+        run: python3 scripts/fetch_market.py || { echo "::warning::Price refresh failed, using saved prices"; git checkout -- site/market.js; }
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

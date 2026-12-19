@@ -1,0 +1,170 @@
+window.PHOTOS={
+ "mumbai": {
+  "by": "Cididity Hat",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg",
+  "title": "Mumbai Skyline at Night"
+ },
+ "bse": {
+  "by": "BSEINDIA",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:BSE_building_at_Dalal_Street.JPG",
+  "title": "BSE building at Dalal Street"
+ },
+ "parliament": {
+  "by": "Nikhilb239",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sansad_Bhavan,_Delhi,_BNK.jpg",
+  "title": "Sansad Bhavan, Delhi, BNK"
+ },
+ "court": {
+  "by": "Subhashish Panigrahi",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+  "title": "Supreme Court of India 01"
+ },
+ "rbi": {
+  "by": "Biswarup Ganguly",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Plaque_-_Reserve_Bank_of_India_-_8_Council_House_Street_-_Kolkata_2014-09-29_7500.JPG",
+  "title": "Plaque - Reserve Bank of India - 8 Council House Street - Kolkata 2014-09-29 7500"
+ },
+ "fed": {
+  "by": "Federalreserve",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+  "title": "Eccles Building (26088200676)"
+ },
+ "un": {
+  "by": "Jdforrester",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_straight-on_view.jpg",
+  "title": "United Nations Headquarters - Security Council chamber, straight-on view"
+ },
+ "port": {
+  "by": "Matti Blume",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Container_Terminal_Tollerort,_Vorhafen,_Hamburg_(P1080405).jpg",
+  "title": "Container Terminal Tollerort, Vorhafen, Hamburg (P1080405)"
+ },
+ "datacenter": {
+  "by": "PiDatacenters",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg",
+  "title": "Racks Amravati Data Center"
+ },
+ "servers": {
+  "by": "Victorgrigas",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_13.jpg",
+  "title": "Wikimedia Foundation Servers-8055 13"
+ },
+ "code": {
+  "by": "Sai Kiran Anagani",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:CSS_code_on_a_screen_(Unsplash).jpg",
+  "title": "CSS code on a screen (Unsplash)"
+ },
+ "mine": {
+  "by": "Arianselmani",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Coal_resources.jpg",
+  "title": "Coal resources"
+ },
+ "earth": {
+  "by": "ISS Expedition 45 crew",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:India-Pakistan_Border_at_Night.jpg",
+  "title": "India-Pakistan Border at Night"
+ },
+ "navy": {
+  "by": "Official Navy Page from United States of America MC2 James R. Evans/U.S. Navy",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Passing_exercise_with_USS_Carl_Vinson_and_U.S_and_Indian_navy_ships.jpg",
+  "title": "Passing exercise with USS Carl Vinson and U.S and Indian navy ships"
+ },
+ "highway": {
+  "by": "Saiphani02",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_interchange_of_Raipur_Vizag_expressway_at_Jami_village.jpg",
+  "title": "Aerial view of interchange of Raipur Vizag expressway at Jami village"
+ },
+ "flood": {
+  "by": "Budgawl",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Berezina_River_near_Uhlata_village_during_spring_flood_(aerial_view).jpg",
+  "title": "Berezina River near Uhlata village during spring flood (aerial view)"
+ },
+ "phone": {
+  "by": "PattayaPatrol",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:DSC_6211_Crowd_member_holding_up_a_phone_to_capture_a_nighttime_waterfront_light_display_with_colorful_bokeh_lights_reflecting_on_the_water.jpg",
+  "title": "DSC 6211 Crowd member holding up a phone to capture a nighttime waterfront light display with colorful bokeh lights reflecting on the water"
+ },
+ "factory": {
+  "by": "GillyBerlin from Spain",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Besuch_bei_Ford_in_K%C3%B6ln.jpg",
+  "title": "Besuch bei Ford in Köln"
+ },
+ "rupee": {
+  "by": "Monito - Money Transfer Comparison",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Indian_100_and_2000_rupee_notes_(32190943222).jpg",
+  "title": "Indian 100 and 2000 rupee notes (32190943222)"
+ },
+ "capitol": {
+  "by": "Martin Falbisoner",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
+  "title": "Capitol at Dusk 2"
+ },
+ "tokyo": {
+  "by": "David Kernan",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg",
+  "title": "Tokyo Tower, Minato City"
+ },
+ "tanker": {
+  "by": "Quintin Soloviev",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Crude_Oil_Tanker_in_Port_Arthur,_Texas.jpg",
+  "title": "Crude Oil Tanker in Port Arthur, Texas"
+ },
+ "chip": {
+  "by": "DrHughManning",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Semiconductor_Wafer_of_Microelectronics.jpg",
+  "title": "Semiconductor Wafer of Microelectronics"
+ },
+ "nyse": {
+  "by": "Ken Lund from Reno, Nevada, USA",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange,_Manhattan,_New_York_(7236984682).jpg",
+  "title": "New York Stock Exchange, Manhattan, New York (7236984682)"
+ },
+ "ticker": {
+  "by": "nappa",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Electronic_stock_board_in_Yaesu,_Tokyo_2007.jpg",
+  "title": "Electronic stock board in Yaesu, Tokyo 2007"
+ },
+ "screens": {
+  "by": "Kondo Atsushi",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shinko_Securities%27s_electronic_stock_board_nearby_Yaesu_side_of_Tokyo_Station_in_March_2009.jpg",
+  "title": "Shinko Securities's electronic stock board nearby Yaesu side of Tokyo Station in March 2009"
+ },
+ "pharma": {
+  "by": "Ragesoss",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:500_mg_calcium_supplements_with_vitamin_D.jpg",
+  "title": "500 mg calcium supplements with vitamin D"
+ },
+ "london": {
+  "by": "Diliff",
+  "lic": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster,_London_-_Feb_2007.jpg",
+  "title": "Palace of Westminster, London - Feb 2007"
+ }
+};

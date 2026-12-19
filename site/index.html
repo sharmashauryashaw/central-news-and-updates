@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Central News and Updates</title>
+<meta name="claude:search" content="A daily briefing dashboard in deep blue with news photography and a moving price tape: ten stories each on India, the world, business, and tech with a focus on cybersecurity and AI, plus a stock market section for Indian shares. The reader searches and saves stories, explores price charts for a 15-share watchlist, a market heat map and a daily top 10 momentum screen with its back-test. Also: news digest, morning brief, market tracker.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0a2540;--deep:#071c32;--panel:#103152;--line:#274b70;--ink:#fff;--soft:#b3c8dd;--up:#8fd3ff;--down:#ff5c8a;--flat:#24466a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0}h1{font-weight:300;font-size:clamp(34px,5.2vw,60px);line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h2{font-weight:300;font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-.015em}
+h3{font-weight:600;font-size:18px;line-height:1.3}
+a{color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--up);outline-offset:2px}
+.band{padding:clamp(28px,4vw,56px) max(4vw,16px)}.in{max-width:1240px;margin:auto}
+.soft{color:var(--soft)}.small{font-size:14px}.up::before{content:"▲ ";font-size:.7em;color:var(--up)}.down::before{content:"▼ ";font-size:.7em;color:var(--down)}
+header{position:sticky;top:0;z-index:20;background:var(--deep);border-bottom:1px solid var(--line);padding:0 max(4vw,16px)}
+header .in{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap}
+header b{font-weight:600;white-space:nowrap;display:flex;align-items:center;gap:10px}
+nav{display:flex;overflow-x:auto;scrollbar-width:none;flex:1}
+nav a{flex:none;padding:17px 12px 14px;text-decoration:none;color:var(--soft);border-bottom:3px solid transparent;transition:color .2s}
+nav a:hover{color:#fff}nav a[aria-current]{color:#fff;font-weight:600;border-color:var(--down)}
+#q{height:44px;width:210px;font-size:16px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:0 12px}#q::placeholder{color:var(--soft)}
+[data-view][hidden]{display:none}[data-view]{animation:in .35s ease-out}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes grow{from{transform:scaleX(0)}}
+.draw{stroke-dasharray:1;animation:draw 1.1s ease-out}
+svg{display:block;width:100%;overflow:visible;touch-action:pan-y}svg text{fill:var(--soft);font-size:13px}svg text.v{fill:#fff;font-weight:600}
+#tip{position:fixed;z-index:50;pointer-events:none;background:#fff;color:#0a2540;border-radius:6px;padding:8px 11px;font-size:14px;line-height:1.4;max-width:260px;opacity:0;transition:opacity .12s;box-shadow:0 6px 20px #0006}#tip b{display:block}
+.ph{position:relative;display:grid;align-items:end;min-height:clamp(260px,30vw,400px);padding:clamp(48px,8vw,120px) max(4vw,16px) clamp(34px,3.4vw,48px);overflow:hidden;background:var(--deep);isolation:isolate}
+.ph.tall{min-height:clamp(380px,40vw,540px)}.ph .in{width:100%;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px 48px;align-items:end}.ph p{max-width:60ch}.ph .soft{color:#d5e3f0}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;animation:zoom 1.8s ease-out}.ph::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#071c3200 0,#071c3259 30%,#071c32cc 62%,#071c32f5 100%),linear-gradient(90deg,#071c3299,#071c3233 75%)}
+@keyframes zoom{from{transform:scale(1.07)}}.cr{position:absolute;right:16px;bottom:8px;font-size:13px;color:#d5e3f0}
+.tape{display:flex;background:var(--bg);border-bottom:1px solid var(--line);overflow:hidden;font-size:14px;position:relative}#tape{display:flex;flex:none;animation:tape 90s linear infinite;width:max-content}.tape:hover #tape,#tape.off{animation-play-state:paused}#tape span.i{padding:10px 18px;white-space:nowrap;border-right:1px solid var(--line)}#tape b{font-weight:600}.tape button{position:absolute;right:0;top:0;bottom:0;background:var(--deep);padding:0 16px;border-left:1px solid var(--line);font-size:14px}@keyframes tape{to{transform:translateX(-50%)}}
+#strips{background:var(--deep)}
+.idx{display:flex;overflow-x:auto;background:var(--deep);border-top:1px solid var(--line);scrollbar-width:thin}
+.idx button{flex:1 0 148px;text-align:left;padding:14px 16px;border-right:1px solid var(--line);min-height:44px;transition:background .2s}
+.idx button:hover,.idx button[aria-pressed=true]{background:var(--panel)}.idx strong{display:block;font-weight:600;font-size:19px}.idx span{font-size:14px}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.four h3{font-size:20px;font-weight:600;padding-bottom:10px;border-bottom:1px solid var(--line)}.four h3 a{text-decoration:none}.four h3 a:hover{text-decoration:underline}
+.four li{padding:14px 0;border-bottom:1px solid var(--line);line-height:1.4}.four ul,.list{list-style:none;padding:0;margin:0}.four li a{text-decoration:none;font-weight:500}.four li a:hover{text-decoration:underline}.four small{display:block;color:var(--soft);font-size:14px;margin-top:4px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px 32px;flex-wrap:wrap;margin-bottom:24px}.head p{max-width:64ch;margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button,.btn{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:6px;transition:background .2s}.chips button:hover,.btn:hover{background:var(--panel)}.chips button[aria-pressed=true]{background:var(--up);border-color:var(--up);color:#0a2540;font-weight:600}
+.news{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+article{background:var(--panel);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,background .25s}article:hover{background:#153a60;transform:translateY(-3px)}
+.pic{overflow:hidden;aspect-ratio:16/9;background:var(--flat)}.pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}article:hover .pic img,.four .pic:hover img{transform:scale(1.05)}
+.tx{padding:14px 20px 20px;display:grid;gap:10px;align-content:start;flex:1}article h3{font-size:20px;line-height:1.25}article h3 a{text-decoration:none}article h3 a:hover{text-decoration:underline;text-underline-offset:3px}
+article.plain h3{font-size:27px;font-weight:400;line-height:1.16;letter-spacing:-.01em}article.plain{background:linear-gradient(160deg,#1a4a78,var(--panel) 70%)}
+article .why{color:var(--soft);border-top:1px solid var(--line);padding-top:10px}article .why b{color:#fff;font-weight:600}
+.meta{display:flex;align-items:center;gap:2px 10px;flex-wrap:wrap;font-size:14px;color:var(--soft)}.meta b{color:var(--up);font-weight:600}.meta button{margin-left:auto;min-height:44px;padding:0 8px;border-radius:6px;text-decoration:underline;text-underline-offset:3px}.meta button:hover{background:var(--bg)}
+article.lead,article.lead:hover{grid-column:1/-1;background:var(--up);color:#0a2540;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);transform:none}.lead .pic{aspect-ratio:auto;min-height:380px;position:relative}.lead .pic img{position:absolute;inset:0}.lead .tx{padding:clamp(18px,2.6vw,36px);align-content:center}
+.lead h3{font-weight:400;font-size:clamp(27px,2.9vw,38px);line-height:1.1;letter-spacing:-.015em}.lead .meta,.lead .why,.lead .meta b,.lead .why b{color:#0a2540}.lead .why{border-color:#0a254040}.lead .meta button:hover{background:#0a254018}.lead :focus-visible{outline-color:#0a2540}
+.four .pic{border-radius:8px;margin:14px 0 0}.four .pic a{display:block;height:100%}.four li:first-child{font-size:19px}summary{cursor:pointer;min-height:44px;padding:10px 0}#credits{columns:2;gap:40px;padding-left:18px}#credits li{break-inside:avoid;margin-bottom:6px}
+.alt{background:var(--deep)}.two{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:32px}
+.wl{max-height:690px;overflow-y:auto;border-top:1px solid var(--line)}.wl button{display:grid;grid-template-columns:minmax(0,1fr) 64px 74px;gap:10px;align-items:center;width:100%;text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);min-height:56px;line-height:1.3}.wl button:hover{background:var(--panel)}.wl button[aria-pressed=true]{background:var(--panel);box-shadow:inset 0 0 0 2px var(--up)}.wl small{display:block;font-size:13px;color:var(--soft)}.wl span:last-child{text-align:right}
+.dt{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 24px;align-items:start;margin-bottom:12px}.dt strong{font-weight:300;font-size:38px;line-height:1.1;letter-spacing:-.02em}.dt h3{font-size:22px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 28px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}.stats strong{display:block;font-size:20px;font-weight:600}.stats div>span{font-size:14px;color:var(--soft)}
+.meter{height:8px;border-radius:4px;background:var(--flat);position:relative;margin-top:8px}.meter i{position:absolute;top:-4px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--bg);transform:translateX(-50%)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}.pair h3,.sub{font-size:20px;margin-bottom:4px}.pair p{margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}th{text-align:left;font-weight:500;color:var(--soft);font-size:14px;vertical-align:bottom}th,td{padding:10px 8px;border-bottom:1px solid var(--line)}
+#picks tbody tr{cursor:pointer;transition:background .2s}#picks tbody tr:hover,#picks tr[aria-selected=true]{background:var(--panel)}#picks td button{text-align:left;font-weight:600;min-height:44px;padding:0}#picks small{display:block;font-weight:400;color:var(--soft);font-size:13px}
+.cell{display:inline-block;min-width:44px;text-align:center;border-radius:4px;padding:3px 6px}.sc{display:flex;align-items:center;gap:8px}.sc i{display:block;height:12px;border-radius:0 4px 4px 0;background:var(--up);transform-origin:left;animation:grow .7s ease-out}
+.verdict{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px 48px;margin-top:40px}.big{font-size:clamp(44px,6vw,68px);font-weight:300;line-height:1;letter-spacing:-.03em;margin:8px 0}
+.key{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px;color:var(--soft);align-items:center}.key i{display:inline-block;width:18px;height:3px;border-radius:2px;margin-right:7px;vertical-align:middle}.ramp{width:120px;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--down),var(--flat),var(--up))}
+footer{background:var(--deep);border-top:1px solid var(--line)}footer p{max-width:80ch;margin-bottom:10px}
+@media(max-width:1000px){.news{grid-template-columns:repeat(2,minmax(0,1fr))}.four{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.verdict{grid-template-columns:minmax(0,1fr)}.wl{max-height:330px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}header b{display:none}}
+@media(max-width:760px){.ph .in,.news,.pair,article.lead,article.lead:hover{grid-template-columns:minmax(0,1fr)}.lead .pic{min-height:210px}#credits{columns:1}.cr{left:16px;right:auto}.four{grid-template-columns:minmax(0,1fr)}#q{width:100%;margin-bottom:10px}nav{flex:1 0 100%}html{scroll-padding-top:130px}
+table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0 3px 9em}.stack td::before{content:attr(data-l);float:left;width:8.5em;margin-left:-9em;color:var(--soft)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.tape{overflow-x:auto}.tape button,#tape [aria-hidden]{display:none!important}}
+</style></head><body>
+<header><div class="in"><b><svg viewBox="0 0 26 22" width="26" height="22" aria-hidden="true"><path d="M1 13h5v8H1zM10 7h5v14h-5zM19 1h5v20h-5z" fill="var(--up)"/><path d="M1 8l11-6 12 6" fill="none" stroke="var(--down)" stroke-width="2.5"/></svg>Central News and Updates</b><nav aria-label="Sections">
+<a href="#today">Today</a><a href="#india">India</a><a href="#world">World</a><a href="#business">Business</a><a href="#tech">Tech and cyber</a><a href="#markets">Markets</a><a href="#saved">Saved</a></nav>
+<input id="q" type="search" placeholder="Search stories" aria-label="Search stories"></div></header>
+<div class="tape" aria-label="Latest prices"><div id="tape"></div><button type="button" id="tp" aria-pressed="false">Pause</button></div>
+<main>
+<div data-view="today">
+ <section class="ph tall"><img class="bg" src="img/mumbai.jpg" alt=""><div class="in"><h1 id="hl">Loading today's briefing</h1><div><p id="sf"></p><p class="soft small" id="when" style="margin-top:8px"></p></div></div><span class="cr" data-k="mumbai"></span></section>
+ <div id="strips"><svg id="s0" role="img" aria-label="Nifty 50, Brent crude and the US dollar in rupees over one year"></svg></div>
+ <section class="band"><div class="in"><h2 style="margin-bottom:24px">Top stories</h2><div class="four" id="tops"></div></div></section>
+ <section class="band alt"><div class="in"><div class="head"><div><h2>Today's top 10 shares by momentum</h2><p class="soft" id="pkline"></p></div><a class="btn" href="#markets" style="display:inline-flex;align-items:center;text-decoration:none">See the markets section</a></div><svg id="pkbars" role="img" aria-label="Momentum score of today's ten shares"></svg></div></section>
+</div>
+<div data-view="india" hidden></div><div data-view="world" hidden></div><div data-view="business" hidden></div><div data-view="tech" hidden></div><div data-view="saved" hidden></div><div data-view="search" hidden></div>
+<div data-view="markets" hidden>
+ <section class="ph"><img class="bg" src="img/ticker.jpg" alt=""><div class="in"><h2 id="mh"></h2><p id="mwhen"></p></div><span class="cr" data-k="ticker"></span></section>
+ <section class="band" style="padding-bottom:0"><div class="in"><div class="dt"><div><h3 id="ixn"></h3><strong id="ixv"></strong></div><div class="chips" id="ixr"></div></div><svg id="ixc" role="img" aria-label="Index price chart"></svg></div></section>
+ <div class="idx" id="idx"></div>
+ <section class="band"><div class="in"><div class="head"><div><h2>Where the money moved</h2><p class="soft">Each tile is one large NSE share. Size shows the value traded that day, and colour shows the price change. Shares on your lists open when clicked.</p></div><div><div class="chips" id="hmr"></div></div></div><svg id="hm" role="img" aria-label="Heat map of NSE shares by sector"></svg><div class="key" style="margin-top:12px"><span id="hl0"></span><span class="ramp"></span><span id="hl1"></span></div></div></section>
+ <section class="band alt" id="watch"><div class="in"><div class="head"><div><h2>Your long-term watchlist</h2><p class="soft">Fifteen sector leaders that stay the same from day to day, so you can learn how each one behaves.</p></div><div class="chips" id="wf"></div></div>
+  <div class="two"><div class="wl" id="wl"></div><div id="wd"></div></div></div></section>
+ <section class="band alt" style="padding-top:0"><div class="in pair"><div><h3>Return compared with the Nifty 50</h3><p class="soft small">Price change only, dividends excluded.</p><div class="chips" id="rr" style="margin-bottom:14px"></div><svg id="rb" role="img" aria-label="Watchlist returns"></svg></div>
+  <div><h3>Risk against one-year return</h3><p class="soft small">Further right means bigger daily swings (yearly volatility, from the last 60 sessions).</p><svg id="sp" role="img" aria-label="Volatility and one-year return"></svg></div></div></section>
+ <section class="band" id="top10"><div class="in"><div class="head"><div><h2>Ten to watch, picked by rule</h2><p class="soft" id="pkrule"></p></div></div>
+  <table class="stack" id="picks"><thead><tr><th>Share</th><th>Score</th><th>3-month return</th><th>1-month return</th><th>Trend</th><th>Volume surge</th><th>Day's move</th><th>Price</th><th id="sinceh"></th></tr></thead><tbody></tbody></table>
+  <div id="pd" style="margin-top:36px"></div>
+  <div class="verdict"><div><h3>Does the rule work?</h3><p class="big" id="btn"></p><p id="btt"></p></div><div><div class="key" style="margin-bottom:8px"><span><i style="background:var(--up)"></i>Daily top 10</span><span><i style="background:#fff"></i>Nifty 50</span></div><svg id="bt" role="img" aria-label="Back-test of the daily top 10 against the Nifty 50"></svg></div></div></div></section>
+</div>
+</main>
+<footer class="band"><div class="in soft small"><p>News is written from public feeds and the linked articles; open the source before relying on a story. Prices come from Yahoo Finance and may be delayed. Blue marks a rise and pink a fall.</p><p>The stock lists are for learning. They come from fixed rules and are not investment advice.</p><p id="fresh"></p><p>Photos illustrate the topic of a story and do not show the event itself.</p><details><summary>Photo credits</summary><ul id="credits"></ul></details></div></footer>
+<div id="tip" role="status"></div>
+<script src="photos.js"></script><script src="news.js"></script><script src="market.js"></script>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const url=u=>/^https:\/\//.test(u)?esc(u):'#';
+let N=window.NEWS,M=window.MARKET;const PH=window.PHOTOS||{};
+const SEC={india:['India','Ten things that happened at home: policy, courts, Parliament and major events.'],world:['World','Ten international stories, with what each one means for India.'],business:['Business and finance','Ten money stories a management student should be able to discuss.'],tech:['Tech, cybersecurity and AI','DPDP, breaches, vulnerabilities and AI, chosen for a future cybersecurity consultant.']};
+const fmt=(n,d=2)=>n==null?'–':n.toLocaleString('en-IN',{minimumFractionDigits:d,maximumFractionDigits:d});
+const pct=n=>n==null?'–':(n>0?'+':n<0?'−':'')+fmt(Math.abs(n),Math.abs(n)>=100?0:1)+'%';
+const chg=n=>`<span class="${n>0?'up':n<0?'down':''}">${pct(n)}</span>`;
+const MON='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
+const day=(s,y)=>{const[a,b,c]=s.split('-');return +c+' '+MON[b-1]+(y?' '+a:'')};
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const st=Object.assign({ix:'^NSEI',ixr:250,hm:'d1',w:'HDFCBANK',wf:'All',rr:'y1',p:null,tag:{},chart:{}},store.get('cnu-state',{}));
+let saved=store.get('cnu-saved',[]);if(!Array.isArray(saved))saved=[];
+const keep=()=>store.set('cnu-state',st);
+
+/* tooltip */
+const tip=$('tip');
+const show=(e,h)=>{tip.innerHTML=h;tip.style.opacity=1;const r=tip.getBoundingClientRect();let x=e.clientX+14,y=e.clientY-r.height-12;if(x+r.width>innerWidth-8)x=e.clientX-r.width-14;if(y<8)y=e.clientY+18;tip.style.left=Math.max(8,x)+'px';tip.style.top=y+'px'};
+const hide=()=>tip.style.opacity=0;
+addEventListener('scroll',hide,{passive:true});
+const hot=(svg,html)=>{svg.onpointermove=e=>{const t=e.target.closest('[data-i]');t?show(e,html(+t.dataset.i)):hide()};svg.onpointerleave=hide};
+const chips=(el,opts,cur,fn)=>{el.innerHTML=opts.map(([v,l])=>`<button type="button" aria-pressed="${v===cur}">${esc(l)}</button>`).join('');[...el.children].forEach((b,i)=>b.onclick=()=>fn(opts[i][0]))};
+
+/* chart helpers */
+const ticks=(a,b,n=4)=>{const r=(b-a)/n||1,p=10**Math.floor(Math.log10(r)),s=[1,2,2.5,5,10].map(k=>k*p).find(k=>k>=r),o=[];for(let v=Math.ceil(a/s)*s;v<=b+1e-9;v+=s)o.push(+v.toFixed(6));return o};
+const path=(v,x,y)=>{let d='',pen=0;v.forEach((k,i)=>{if(k==null){pen=0;return}d+=(pen?'L':'M')+x(i).toFixed(1)+' '+y(k).toFixed(1);pen=1});return d};
+const xlab=(ds,x,y,w)=>{const k=Math.max(2,Math.min(6,Math.floor(w/130)));let o='';for(let j=0;j<k;j++){const i=Math.round(j*(ds.length-1)/(k-1));o+=`<text x="${x(i)}" y="${y}" text-anchor="${j?j===k-1?'end':'middle':'start'}">${day(ds[i],ds.length>260||ds[0].slice(0,4)!==ds.at(-1).slice(0,4))}</text>`}return o};
+const size=(el,h)=>{const w=el.clientWidth;if(w){el.setAttribute('height',h);el.setAttribute('viewBox',`0 0 ${w} ${h}`)}return w};
+const cross=(el,n,x,top,bot,html)=>{const l=el.querySelector('.cx');el.onpointermove=e=>{const r=el.getBoundingClientRect(),p=e.clientX-r.left,a=x(0),b=x(n-1);const i=Math.max(0,Math.min(n-1,Math.round((p-a)/(b-a)*(n-1))));l.setAttribute('x1',x(i));l.setAttribute('x2',x(i));l.style.opacity=1;show(e,html(i))};el.onpointerleave=()=>{l.style.opacity=0;hide()}};
+const CX=(t,b)=>`<line class="cx" y1="${t}" y2="${b}" stroke="#fff" style="opacity:0"/>`;
+
+/* today: three strips on one time axis */
+function strips(){const el=$('s0'),nar=innerWidth<700,H=nar?[200,80,80]:[290,96,96],w=size(el,H[0]+H[1]+H[2]+30);if(!w)return;
+ const get=id=>M.indices.find(i=>i.id===id),nif=get('^NSEI');if(!nif)return;const ds=nif.series.map(r=>r[0]);
+ const al=s=>{let j=0,last=null;return ds.map(d=>{while(j<s.length&&s[j][0]<=d)last=s[j++][1];return last})};
+ const rows=[['^NSEI','Nifty 50',0],['BZ=F','Brent crude, $ a barrel',2],['INR=X','US dollar, ₹',2]].filter(r=>get(r[0])).map(r=>({n:r[1],dp:r[2],v:al(get(r[0]).series),last:get(r[0]).last}));
+ const pad=Math.max(16,w*.04),x=i=>i/(ds.length-1)*(w-pad-70)+0;let y0=0,o='';
+ rows.forEach((r,k)=>{const h=H[k],ok=r.v.filter(v=>v!=null),a=Math.min(...ok),b=Math.max(...ok),y=v=>y0+h-10-(v-a)/(b-a||1)*(h-(k?44:64)),d=path(r.v,x,y),c=k===0?'var(--up)':k===1?'var(--down)':'#fff',f=r.v.findIndex(v=>v!=null);
+  o+=`<path d="${d}L${x(ds.length-1)} ${y0+h}L${x(f)} ${y0+h}Z" fill="${c}" opacity="${k?.12:.22}"/><path class="draw" pathLength="1" d="${d}" fill="none" stroke="${c}" stroke-width="2"/><circle cx="${x(ds.length-1)}" cy="${y(r.v.at(-1))}" r="5" fill="${c}" stroke="var(--deep)" stroke-width="2"/><text class="v" x="${x(ds.length-1)+12}" y="${y(r.v.at(-1))+5}">${fmt(r.last,r.dp)}</text><text x="${pad}" y="${y0+22}" style="fill:#fff;font-weight:600;paint-order:stroke;stroke:var(--deep);stroke-width:4px">${r.n}</text><line x1="0" x2="${w}" y1="${y0+h}" y2="${y0+h}" stroke="var(--line)"/>`;y0+=h});
+ const px=i=>Math.max(pad,x(i));el.innerHTML=o+CX(0,y0)+xlab(ds,px,y0+20,w);
+ cross(el,ds.length,x,0,y0,i=>`<b>${day(ds[i],1)}</b>`+rows.map(r=>esc(r.n)+': '+fmt(r.v[i],r.dp)).join('<br>'))}
+
+/* bars of scores */
+function pkbars(){const el=$('pkbars'),P=M.picks,w=size(el,P.length*34);if(!w)return;const L=Math.min(230,w*.46),mx=100;
+ el.innerHTML=P.map((p,i)=>`<g data-i="${i}"><rect x="0" y="${i*34}" width="${w}" height="34" fill="transparent"/><text x="0" y="${i*34+21}" style="fill:#fff;font-size:15px">${esc(w<600?p.s:p.name.length>27?p.s:p.name)}</text><rect x="${L}" y="${i*34+9}" width="${(w-L-50)*p.score/mx}" height="16" rx="4" fill="var(--up)"/><rect x="${L}" y="${i*34+9}" width="5" height="16" fill="var(--up)"/><text class="v" x="${L+(w-L-50)*p.score/mx+8}" y="${i*34+22}">${Math.round(p.score)}</text></g>`).join('');
+ hot(el,i=>`<b>${esc(P[i].name)}</b>${esc(P[i].sector)}<br>3 months ${pct(P[i].m3)}, 1 month ${pct(P[i].m1)}<br>Day ${pct(P[i].d1)}`)}
+
+/* news */
+/* photo for a story: an explicit img key, else the first unused match on its title and tag */
+const RULES=[[/coal|miners|mine\b/i,'mine'],[/supreme court|high court|\bcourts?\b/i,'court'],[/\bRBI\b|repo rate/,'rbi'],[/\bfed\b|federal reserve/i,'fed'],[/\bUN\b|united nations/i,'un'],[/tanker|crude|\boil\b|hormuz|opec/i,'tanker'],[/navy|navies|warship|submarine|troops/i,'navy'],[/parliament|lok sabha|winter session|budget|DPDP|cabinet/i,'parliament'],[/japan|tokyo/i,'tokyo'],[/\bUK\b|brit(ain|ish)|london|house of lords/i,'london'],[/white house|trump|washington|us congress/i,'capitol'],[/highway|toll\b|expressway/i,'highway'],[/flood|el ni|cyclone|landslide|monsoon/i,'flood'],[/nifty|sensex|\bBSE\b|\bNSE\b|\bSEBI\b/i,'bse'],[/share trades|wall street|nasdaq|\bNYSE\b|S&P|US regulator/i,'nyse'],[/\bchips?\b|semicon|micron|nvidia/i,'chip'],[/pharma|drug ?maker|medicine|vaccine/i,'pharma'],[/trade deal|tariff|exports?\b|shipping/i,'port'],[/coding|malware|password|github|source code/i,'code'],[/under-18|social media|aadhaar|smartphone|\bapps?\b/i,'phone'],[/financial firms|stock market|\bshares\b/i,'screens'],[/\bbanks?\b|rupee|inflation|\bFDI\b/i,'rupee'],[/car ?maker|automotive|factory|manufactur|electric vehicle/i,'factory'],[/breach|servicenow|vmware|cloud|attack|ransom/i,'datacenter'],[/\bAI\b|flaw|vulnerab|server/i,'servers']];
+const photo=(a,used)=>{let k=PH[a.img]&&!used.has(a.img)?a.img:null;if(!k)k=RULES.find(([r,x])=>PH[x]&&!used.has(x)&&r.test(a.t+' | '+a.tag))?.[1];if(k)used.add(k);return k};
+const pic=(a,k)=>k?`<div class="pic"><a href="${url(a.u)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/${k}.jpg" alt="" loading="lazy"></a></div>`:'';
+const card=(a,lead,k)=>{const on=saved.some(s=>s.u===a.u);const body=`<h3><a href="${url(a.u)}" target="_blank" rel="noopener">${esc(a.t)}</a></h3>`;const why=`<p class="why"><b>Why it matters:</b> ${esc(a.why)}</p>`;
+ return `<article class="${lead?'lead':k?'':'plain'}" data-u="${esc(a.u)}">${pic(a,k)}<div class="tx"><div class="meta"><b>${esc(a.tag)}</b><span>${esc(a.src)}, ${esc(a.d)}</span><button type="button" aria-pressed="${on}">${on?'Saved':'Save'}</button></div>${body}<p>${esc(a.s)}</p>${why}</div></article>`};
+const cards=(L,lead)=>{const used=new Set();return L.map((a,i)=>{const l=lead&&i===0;return card(a,l,photo(a,used)||(l?HERO[lead]:null))}).join('')};
+const HERO={india:'mumbai',world:'earth',business:'nyse',tech:'datacenter'};
+const credit=k=>PH[k]?`Photo: ${esc(PH[k].by)}, ${esc(PH[k].lic)}`:'';
+const all=()=>Object.values(N.sections).flat();
+const view=k=>document.querySelector(`[data-view="${k}"]`);
+function bindSave(el){el.querySelectorAll('article .meta button').forEach(b=>b.onclick=()=>{const u=b.closest('article').dataset.u,i=saved.findIndex(s=>s.u===u);if(i>=0)saved.splice(i,1);else{const a=all().find(s=>s.u===u);if(a)saved.unshift(a)}store.set('cnu-saved',saved);const on=i<0;b.textContent=on?'Saved':'Save';b.setAttribute('aria-pressed',on);if(el.dataset.view!=='saved')savedView();else savedView(),Object.keys(SEC).forEach(newsView)})}
+function newsView(k){const L=N.sections[k]||[],tags=['All',...new Set(L.map(a=>a.tag))],t=tags.includes(st.tag[k])?st.tag[k]:'All',el=view(k);
+ el.innerHTML=`<section class="ph"><img class="bg" src="img/${HERO[k]}.jpg" alt=""><div class="in"><h2>${SEC[k][0]}</h2><p>${SEC[k][1]}</p></div><span class="cr">${credit(HERO[k])}</span></section><section class="band" style="padding-top:28px"><div class="in"><div class="chips" style="margin-bottom:24px"></div><div class="news">${cards(L,t==='All'?k:'')}</div></div></section>`;
+ el.querySelectorAll('article').forEach((c,i)=>c.hidden=t!=='All'&&L[i].tag!==t);el.querySelectorAll('article[hidden]').forEach(c=>c.style.display='none');
+ chips(el.querySelector('.chips'),tags.map(x=>[x,x]),t,v=>{st.tag[k]=v;keep();newsView(k)});bindSave(el)}
+function listView(k,h,p,L){const el=view(k);el.innerHTML=`<section class="band"><div class="in"><div class="head"><div><h2>${esc(h)}</h2><p class="soft">${esc(p)}</p></div></div><div class="news">${cards(L,'')}</div></div></section>`;bindSave(el)}
+const savedView=()=>listView('saved','Saved stories',saved.length?'Kept in this browser only, even after the daily edition changes.':'Nothing saved yet. Press Save on any story to keep it here.',saved);
+function search(){const q=$('q').value.trim().toLowerCase();if(!q){route();return}const L=all().filter(a=>(a.t+a.s+a.why+a.tag+a.src).toLowerCase().includes(q));listView('search',L.length?`${L.length} ${L.length===1?'story':'stories'} found`:'No stories found',`Searching today's edition for "${$('q').value.trim()}"`,L);open('search')}
+function tape(){const L=[...M.indices.map(i=>[i.name,i.unit+fmt(i.last,i.last>=1000?0:2),i.chg]),...M.watch.map(w=>[w.s,'₹'+fmt(w.price,w.price>=1000?0:2),w.d1])].map(([n,v,c])=>`<span class="i">${esc(n)} <b>${v}</b> ${chg(c)}</span>`).join('');$('tape').innerHTML=`<div style="display:flex">${L}</div><div style="display:flex" aria-hidden="true">${L}</div>`}
+function today(){tape();$('hl').textContent=N.headline;$('sf').textContent=N.standfirst;$('when').textContent=`${N.edition}. News updated ${N.updated.slice(11)}, prices ${M.built.slice(11)}.`;
+ const used=new Set(['mumbai']);$('tops').innerHTML=Object.keys(SEC).map(k=>`<div><h3><a href="#${k}">${SEC[k][0]}</a></h3>${N.sections[k]?.[0]?pic(N.sections[k][0],photo(N.sections[k][0],used)||HERO[k]):''}<ul>${(N.sections[k]||[]).slice(0,4).map(a=>`<li><a href="${url(a.u)}" target="_blank" rel="noopener">${esc(a.t)}</a><small>${esc(a.tag)}</small></li>`).join('')}</ul></div>`).join('');
+ $('pkline').textContent=`Scored out of 100 at the ${day(M.pickDate)} close, from ${M.poolSize} large NSE shares. A rule-based list, not advice.`}
+
+/* markets */
+function index(){const I=M.indices.find(i=>i.id===st.ix)||M.indices[0];
+ $('idx').innerHTML=M.indices.map(i=>`<button type="button" aria-pressed="${i===I}"><span class="soft">${esc(i.name)}</span><strong>${i.unit}${fmt(i.last,i.last>=1000?0:2)}</strong>${chg(i.chg)}</button>`).join('');
+ [...$('idx').children].forEach((b,j)=>b.onclick=()=>{st.ix=M.indices[j].id;keep();index()});
+ $('ixn').textContent=I.name;$('ixv').innerHTML=I.unit+fmt(I.last)+` <span style="font-size:20px;font-weight:500">${chg(I.chg)}</span>`;
+ chips($('ixr'),[[21,'1 month'],[63,'3 months'],[126,'6 months'],[250,'1 year']],st.ixr,v=>{st.ixr=v;keep();index()});
+ area($('ixc'),I.series.slice(-st.ixr),innerWidth<700?220:300,I.unit)}
+function area(el,S,H,unit){const w=size(el,H);if(!w||S.length<2)return;const v=S.map(r=>r[1]),a=Math.min(...v),b=Math.max(...v),g=(b-a)*.06||1,x=i=>i/(S.length-1)*(w-66),y=k=>H-28-(k-a+g)/(b-a+2*g)*(H-40),c=v.at(-1)>=v[0]?'var(--up)':'var(--down)',d=path(v,x,y);
+ el.innerHTML=ticks(a,b).map(t=>`<line x1="0" x2="${w-66}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${w-58}" y="${y(t)+4}">${fmt(t,b-a<8?1:0)}</text>`).join('')+`<path d="${d}L${x(S.length-1)} ${H-28}L0 ${H-28}Z" fill="${c}" opacity=".14"/><path class="draw" pathLength="1" d="${d}" fill="none" stroke="${c}" stroke-width="2"/>`+CX(0,H-28)+xlab(S.map(r=>r[0]),x,H-8,w);
+ cross(el,S.length,x,0,H,i=>`<b>${unit}${fmt(v[i])}</b>${day(S[i][0],1)}<br>${pct((v[i]/v[0]-1)*100)} since ${day(S[0][0])}`)}
+
+/* heat map */
+const mix=(t)=>{const A=[36,70,106],B=t<0?[255,92,138]:[143,211,255],k=Math.min(1,Math.abs(t));return`rgb(${A.map((a,i)=>Math.round(a+(B[i]-a)*k))})`};
+const inkOn=c=>{const L=c.match(/\d+/g).map(v=>(v/=255)<=.04045?v/12.92:((v+.055)/1.055)**2.4),l=.2126*L[0]+.7152*L[1]+.0722*L[2];return 1.05/(l+.05)>=(l+.05)/.0671?'#fff':'#0a2540'};
+function squar(it,x,y,w,h,out){const tot=it.reduce((s,i)=>s+i.v,0);if(!it.length)return;let rest=it.slice(),A=w*h/tot;
+ while(rest.length){const s=Math.min(w,h);let row=[],best=1e9,sum=0;while(rest.length){const n=rest[0].v*A,ns=sum+n,mx=Math.max(...row.map(r=>r.a),n),mn=Math.min(...row.map(r=>r.a),n),r=Math.max(s*s*mx/(ns*ns),ns*ns/(s*s*mn));if(r>best&&row.length)break;best=r;sum=ns;row.push({i:rest.shift(),a:n})}
+  const t=sum/s;let p=0;row.forEach(r=>{const l=r.a/t;out.push(w>=h?{i:r.i,x,y:y+p,w:t,h:l}:{i:r.i,x:x+p,y,w:l,h:t});p+=l});if(w>=h){x+=t;w-=t}else{y+=t;h-=t}}}
+function heat(){const el=$('hm'),H=innerWidth<700?1000:620,w=size(el,H);const F={d1:['Day',3],w1:['Week',7],m1:['Month',15]},[,mx]=F[st.hm];
+ chips($('hmr'),Object.entries(F).map(([k,v])=>[k,v[0]]),st.hm,v=>{st.hm=v;keep();heat()});$('hl0').textContent=`−${mx}% or more`;$('hl1').textContent=`+${mx}% or more`;if(!w)return;
+ const G={};M.map.forEach(m=>(G[m.sector]??=[]).push({m,v:Math.max(m.value,1)}));const gs=Object.entries(G).map(([k,l])=>({k,l:l.sort((a,b)=>b.v-a.v),v:l.reduce((s,i)=>s+i.v,0)})).sort((a,b)=>b.v-a.v),boxes=[],T=[];squar(gs,0,0,w,H,boxes);let o='';
+ boxes.forEach(b=>{const t=[];squar(b.i.l,b.x+2,b.y+22,Math.max(1,b.w-4),Math.max(1,b.h-24),t);if(b.w>b.i.k.length*7.4+6)o+=`<text x="${b.x+3}" y="${b.y+15}" style="fill:#fff;font-weight:600">${esc(b.i.k)}</text>`;
+  t.forEach(c=>{const m=c.i.m,v=m[st.hm],k=T.push(m)-1,q=v/mx,ink=inkOn(mix(q)),open=own(m.s),big=c.w>m.s.length*8.6+8&&c.h>22;
+   o+=`<g data-i="${k}" ${open?'style="cursor:pointer"':''}><rect x="${c.x+1}" y="${c.y+1}" width="${Math.max(0,c.w-2)}" height="${Math.max(0,c.h-2)}" rx="3" fill="${mix(q)}"/>${big?`<text x="${c.x+c.w/2}" y="${c.y+c.h/2+(c.h>42?-2:5)}" text-anchor="middle" style="fill:${ink};font-weight:600">${esc(m.s)}</text>${c.h>42?`<text x="${c.x+c.w/2}" y="${c.y+c.h/2+16}" text-anchor="middle" style="fill:${ink}">${pct(v)}</text>`:''}`:''}</g>`})});
+ el.innerHTML=o;hot(el,i=>{const m=T[i];return`<b>${esc(m.s)}</b>${esc(m.sector)}, ₹${fmt(m.price)}<br>Day ${pct(m.d1)}, week ${pct(m.w1)}, month ${pct(m.m1)}<br>₹${fmt(m.value,0)} crore traded`});
+ el.onclick=e=>{const g=e.target.closest('[data-i]');if(!g)return;const s=T[+g.dataset.i].s,k=own(s);if(!k)return;hide();if(k==='w'){st.w=s;st.wf='All';watch();$('watch').scrollIntoView({behavior:'smooth'})}else{st.p=s;picks();$('pd').scrollIntoView({behavior:'smooth',block:'center'})}keep()}}
+const own=s=>M.watch.some(w=>w.s===s)?'w':M.picks.some(p=>p.s===s)?'p':'';
+
+/* share detail, used by both lists */
+function detail(id,s){const c=st.chart[id]??={r:126,t:'candle'},el=$(id),R=[[21,'1M'],[63,'3M'],[126,'6M']];if(s.long)R.push([250,'1Y'],[0,'5Y']);if(!R.some(r=>r[0]===c.r))c.r=126;
+ const hi=(s.price-s.lo)/(s.hi-s.lo)*100,rs=s.rsi>70?'Stretched after a fast rise':s.rsi<30?'Heavily sold':'In the normal range';
+ const tr=s.price>s.m50&&s.m50>s.m200?'Rising':s.price<s.m50&&s.m50<s.m200?'Falling':'Mixed';
+ el.innerHTML=`<div class="dt"><div><h3>${esc(s.name)}</h3><p class="soft small">${esc(s.s)}, ${esc(s.sector)}</p></div><div><strong>₹${fmt(s.price)}</strong> ${chg(s.d1)}</div></div>${s.why?`<p style="margin-bottom:14px;max-width:68ch">${esc(s.why)}</p>`:''}<div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px"><div class="chips"></div><div class="chips"></div></div><div class="key" style="margin-bottom:8px"><span><i style="background:var(--up)"></i>Up</span><span><i style="background:var(--down)"></i>Down</span><span><i style="background:#fff"></i>50-day average</span><span><i style="background:#f2a600"></i>200-day average</span></div><svg role="img" aria-label="${esc(s.name)} price chart"></svg>
+ <div class="stats"><div><span>1 month</span><strong>${chg(s.m1)}</strong></div><div><span>3 months</span><strong>${chg(s.m3)}</strong></div><div><span>1 year</span><strong>${chg(s.y1)}</strong></div>${s.y3==null?`<div><span>Yearly volatility</span><strong>${fmt(s.vol,0)}%</strong></div>`:`<div><span>3 years</span><strong>${chg(s.y3)}</strong></div>`}
+ <div><span>52-week range</span><strong>${Math.round(hi)}% of the way up</strong><div class="meter"><i style="left:${Math.max(3,Math.min(97,hi))}%"></i></div><span>₹${fmt(s.lo,0)} to ₹${fmt(s.hi,0)}</span></div><div><span>RSI (14 days)</span><strong>${Math.round(s.rsi)}</strong><div class="meter"><i style="left:${s.rsi}%"></i></div><span>${rs}</span></div><div><span>Trend</span><strong>${tr}</strong><span>Price against its 50 and 200-day averages</span></div><div><span>Volume</span><strong>${fmt(s.relvol,1)}× usual</strong><span>Against the 20-day average</span></div></div>`;
+ const[a,b]=el.querySelectorAll('.chips');chips(a,R,c.r,v=>{c.r=v;keep();detail(id,s)});if(c.r)chips(b,[['candle','Candles'],['line','Line']],c.t,v=>{c.t=v;keep();detail(id,s)});
+ const svg=el.querySelector('svg');c.r?price(svg,s.ohlc.slice(-c.r),c.t):area(svg,s.long,390,'₹');ro.observe(svg);svg._d=()=>c.r?price(svg,s.ohlc.slice(-c.r),c.t):area(svg,s.long,390,'₹')}
+function price(el,S,t){const H=390,V=70,B=H-28-V,w=size(el,H);if(!w)return;const n=S.length,lo=Math.min(...S.map(r=>r[3])),hi=Math.max(...S.map(r=>r[2])),g=(hi-lo)*.05,bw=(w-66)/n,x=i=>(i+.5)*bw,y=k=>B-12-(k-lo+g)/(hi-lo+2*g)*(B-16),mv=Math.max(...S.map(r=>r[5]))||1;
+ let o=ticks(lo,hi).map(k=>`<line x1="0" x2="${w-66}" y1="${y(k)}" y2="${y(k)}" stroke="var(--line)"/><text x="${w-58}" y="${y(k)+4}">${fmt(k,hi-lo<8?1:0)}</text>`).join('');const b=Math.max(1,Math.min(14,bw*.68));
+ S.forEach((r,i)=>{const c=r[4]>=r[1]?'var(--up)':'var(--down)',h=r[5]/mv*(V-10);o+=`<rect x="${x(i)-b/2}" y="${H-28-h}" width="${b}" height="${h}" fill="${c}" opacity=".45"/>`;if(t==='candle'){const p=y(Math.max(r[1],r[4])),q=y(Math.min(r[1],r[4]));o+=`<line x1="${x(i)}" x2="${x(i)}" y1="${y(r[2])}" y2="${y(r[3])}" stroke="${c}"/><rect x="${x(i)-b/2}" y="${p}" width="${b}" height="${Math.max(1,q-p)}" fill="${c}"/>`}});
+ if(t==='line')o+=`<path class="draw" pathLength="1" d="${path(S.map(r=>r[4]),x,y)}" fill="none" stroke="var(--up)" stroke-width="2"/>`;
+ const clip=v=>v==null||v<lo-g||v>hi+g?null:v;o+=`<path d="${path(S.map(r=>clip(r[6])),x,y)}" fill="none" stroke="#fff" stroke-width="1.5"/><path d="${path(S.map(r=>clip(r[7])),x,y)}" fill="none" stroke="#f2a600" stroke-width="1.5"/><text x="0" y="${H-28-V+4}">Volume</text>`;
+ el.innerHTML=o+CX(0,H-28)+xlab(S.map(r=>r[0]),x,H-8,w);cross(el,n,x,0,H,i=>{const r=S[i];return`<b>₹${fmt(r[4])}</b>${day(r[0],1)}<br>Open ${fmt(r[1])}<br>High ${fmt(r[2])}, low ${fmt(r[3])}<br>${fmt(r[5]/1e5,1)} lakh shares`})}
+
+function watch(){const secs=['All',...new Set(M.watch.map(w=>w.sector))];chips($('wf'),secs.map(s=>[s,s]),st.wf,v=>{st.wf=v;const f=M.watch.find(w=>v==='All'||w.sector===v);if(v!=='All')st.w=f.s;keep();watch()});
+ const L=M.watch.filter(w=>st.wf==='All'||w.sector===st.wf),cur=M.watch.find(w=>w.s===st.w)||M.watch[0];
+ const top=$('wl').scrollTop;$('wl').innerHTML=L.map(w=>{const v=w.ohlc.slice(-63).map(r=>r[4]),a=Math.min(...v),b=Math.max(...v);return`<button type="button" aria-pressed="${w===cur}"><span><b>${esc(w.name)}</b><small>${esc(w.sector)}</small></span><svg viewBox="0 0 64 26" height="26" aria-hidden="true"><path d="${path(v,i=>i/62*64,k=>24-(k-a)/(b-a||1)*22)}" fill="none" stroke="${v.at(-1)>=v[0]?'var(--up)':'var(--down)'}" stroke-width="1.5"/></svg><span>${fmt(w.price,0)}<small>${chg(w.d1)}</small></span></button>`}).join('');$('wl').scrollTop=top;
+ [...$('wl').children].forEach((b,i)=>b.onclick=()=>{st.w=L[i].s;keep();watch()});detail('wd',cur)}
+function rets(){const O={m1:['1 month',21],m3:['3 months',63],y1:['1 year',248]};chips($('rr'),Object.entries(O).map(([k,v])=>[k,v[0]]),st.rr,v=>{st.rr=v;keep();rets()});
+ const ni=M.indices.find(i=>i.id==='^NSEI').series,nb=(ni.at(-1)[1]/ni[Math.max(0,ni.length-1-O[st.rr][1])][1]-1)*100,L=[...M.watch].filter(w=>w[st.rr]!=null).sort((a,b)=>b[st.rr]-a[st.rr]),rh=27,H=L.length*rh+26,el=$('rb'),w=size(el,H);if(!w)return;
+ const a=Math.min(0,nb,...L.map(l=>l[st.rr])),b=Math.max(0,nb,...L.map(l=>l[st.rr])),nl=104,x=v=>nl+54+(v-a)/(b-a||1)*(w-nl-54-58);
+ el.innerHTML=L.map((l,i)=>{const v=l[st.rr],p=x(Math.min(0,v)),q=x(Math.max(0,v)),c=v>=0?'var(--up)':'var(--down)';return`<g data-i="${i}"><rect width="${w}" height="${rh}" y="${i*rh}" fill="transparent"/><text x="0" y="${i*rh+18}" style="fill:#fff">${esc(l.s)}</text><rect x="${p}" y="${i*rh+6}" width="${Math.max(1,q-p)}" height="15" rx="3" fill="${c}"/><text class="v" x="${v>=0?q+6:p-6}" y="${i*rh+18}" text-anchor="${v>=0?'start':'end'}">${pct(v)}</text></g>`}).join('')+`<line x1="${x(nb)}" x2="${x(nb)}" y1="0" y2="${H-24}" stroke="#fff" stroke-width="1.5" stroke-dasharray="6 4"/><text x="${Math.min(x(nb),w-110)}" y="${H-6}" style="fill:#fff">Nifty 50 ${pct(nb)}</text>`;
+ hot(el,i=>`<b>${esc(L[i].name)}</b>${pct(L[i][st.rr])}, Nifty ${pct(nb)}`)}
+function scat(){const el=$('sp'),H=430,w=size(el,H),L=M.watch;if(!w)return;const xs=L.map(l=>l.vol),ys=L.map(l=>l.y1),x0=Math.min(...xs)-2,x1=Math.max(...xs)+2,a=Math.min(...ys,0)-8,b=Math.max(...ys)+8,x=v=>46+(v-x0)/(x1-x0)*(w-110),y=v=>H-44-(v-a)/(b-a)*(H-60),used=[];
+ let o=ticks(a,b).map(t=>`<line x1="46" x2="${w}" y1="${y(t)}" y2="${y(t)}" stroke="${t?'var(--line)':'var(--soft)'}"/><text x="0" y="${y(t)+4}">${fmt(t,0)}%</text>`).join('')+ticks(x0,x1).map(t=>`<text x="${x(t)}" y="${H-24}" text-anchor="middle">${fmt(t,0)}%</text>`).join('')+`<text x="${w}" y="${H-4}" text-anchor="end">Yearly volatility</text>`;
+ o+=L.map((l,i)=>{const X=x(l.vol),Y=y(l.y1),W=l.s.length*8.3,fit=[[X+10,Y+5],[X-10-W,Y+5],[X-W/2,Y-11],[X-W/2,Y+22]].find(([p,q])=>p>=46&&p+W<=w&&!used.some(u=>p<u[0]+u[2]&&p+W>u[0]&&Math.abs(q-u[1])<15)&&!L.some(m=>{const mx=x(m.vol),my=y(m.y1);return m!==l&&mx>p-7&&mx<p+W+7&&my>q-18&&my<q+6}));if(fit)used.push([...fit,W]);return`<g data-i="${i}"><circle cx="${X}" cy="${Y}" r="16" fill="transparent"/><circle cx="${X}" cy="${Y}" r="6" fill="${l.y1>=0?'var(--up)':'var(--down)'}" stroke="var(--deep)" stroke-width="2"/>${fit?`<text x="${fit[0]}" y="${fit[1]}" style="fill:#fff">${esc(l.s)}</text>`:''}</g>`}).join('');
+ el.innerHTML=o;hot(el,i=>`<b>${esc(L[i].name)}</b>1 year ${pct(L[i].y1)}<br>Volatility ${fmt(L[i].vol,0)}% a year`)}
+function picks(){const P=M.picks;$('sinceh').textContent=M.open?'Since picked':'RSI';
+ $('pkrule').innerHTML=`Every day this rule ranks ${M.poolSize} large NSE shares on ${M.parts.map(([n,w])=>esc(n.toLowerCase())+' ('+Math.round(w*100)+'%)').join(', ')}. Shares below their 50-day average or already overheated are left out. Chosen at the ${day(M.pickDate)} close. Cells show each share's rank from 0 to 100.`;
+ const cur=P.find(p=>p.s===st.p)||P[0],cell=v=>`<span class="cell" style="background:${mix(v/100)};color:${inkOn(mix(v/100))}">${v}</span>`,lab=[...document.querySelectorAll('#picks th')].map(t=>t.textContent);
+ const tb=document.querySelector('#picks tbody');tb.innerHTML=P.map(p=>`<tr aria-selected="${p===cur}">${[`<button type="button">${esc(p.name)}<small>${esc(p.sector)}</small></button>`,`<span class="sc"><i style="width:${p.score*.7}px"></i>${Math.round(p.score)}</span>`,...p.parts.map(cell),`₹${fmt(p.price)}<small>${chg(p.d1)}</small>`,M.open?chg(p.since):Math.round(p.rsi)].map((h,i)=>`<td data-l="${esc(lab[i])}">${h}</td>`).join('')}</tr>`).join('');
+ [...tb.rows].forEach((r,i)=>r.onclick=()=>{st.p=P[i].s;keep();picks();$('pd').scrollIntoView({behavior:'smooth',block:'nearest'})});if(cur)detail('pd',cur)}
+function back(){const B=M.backtest;if(!B.length)return;let p=100,n=100;const S=[['start',100,100],...B.map(b=>[b[0],p*=1+b[1]/100,n*=1+b[2]/100])],win=B.filter(b=>b[1]>b[2]).length;
+ $('btn').textContent=pct(p-100);const d=p-n;$('btt').innerHTML=`That is what the daily top 10 returned over the last ${B.length} sessions, against ${pct(n-100)} for the Nifty 50. It beat the index on ${win} of ${B.length} days. <b>${d<0?'So far, following this list daily would have done worse than holding the index.':'The lead is before costs and could reverse.'}</b><br><br><span class="soft small">Assumes equal amounts bought at one close and sold at the next. Brokerage, taxes and slippage are left out and would lower the result. The pool is today's large shares, which flatters the past slightly.</span>`;
+ const el=$('bt'),H=300,w=size(el,H);if(!w)return;const v=S.flatMap(s=>[s[1],s[2]]),a=Math.min(...v)-1,b=Math.max(...v)+1,x=i=>i/(S.length-1)*(w-56),y=k=>H-28-(k-a)/(b-a)*(H-40);
+ el.innerHTML=ticks(a,b).map(t=>`<line x1="0" x2="${w-56}" y1="${y(t)}" y2="${y(t)}" stroke="${t===100?'var(--soft)':'var(--line)'}"/><text x="${w-48}" y="${y(t)+4}">${pct(t-100).replace('.0','')}</text>`).join('')+[[2,'#fff'],[1,'var(--up)']].map(([k,c])=>`<path class="draw" pathLength="1" d="${path(S.map(s=>s[k]),x,y)}" fill="none" stroke="${c}" stroke-width="2"/><circle cx="${x(S.length-1)}" cy="${y(S.at(-1)[k])}" r="5" fill="${c}" stroke="var(--bg)" stroke-width="2"/>`).join('')+CX(0,H-28)+xlab(S.map((s,i)=>i?s[0]:B[0][0]),x,H-8,w);
+ cross(el,S.length,x,0,H,i=>i?`<b>${day(S[i][0],1)}</b>Top 10: ${pct(S[i][1]-100)}<br>Nifty 50: ${pct(S[i][2]-100)}`:'<b>Start</b>')}
+function markets(){const n=M.indices.find(i=>i.id==='^NSEI'),s=n.series,wk=(s.at(-1)[1]/s.at(-6)[1]-1)*100,up=M.map.filter(m=>m.d1>0).length;
+ $('mh').textContent=`Nifty ${n.chg>=0?'up':'down'} ${fmt(Math.abs(n.chg))}% on the day and ${wk>=0?'up':'down'} ${fmt(Math.abs(wk))}% over five sessions`;
+ $('mwhen').textContent=`${M.open?'The market is open.':'The market is closed; these are closing prices.'} NSE prices are from ${day(M.asOf,1)}, refreshed ${M.built.slice(11)}. ${up} of ${M.map.length} tracked shares rose.`;index();heat();watch();rets();scat();picks();back()}
+
+/* views */
+function open(k){document.querySelectorAll('[data-view]').forEach(v=>v.hidden=v.dataset.view!==k);document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+k){a.setAttribute('aria-current','page');a.scrollIntoView({block:'nearest',inline:'nearest'})}else a.removeAttribute('aria-current')});hide()}
+const route=()=>{const k=location.hash.slice(1);open([...document.querySelectorAll('nav a')].some(a=>a.hash==='#'+k)?k:'today')};
+const draws={s0:strips,pkbars,ixc:index,hm:heat,rb:rets,sp:scat,bt:back};
+const ro=new ResizeObserver(es=>es.forEach(({target:t,contentRect:r})=>{const w=Math.round(r.width);if(!w||t._w===w)return;t._w=w;(t._d||draws[t.id])?.()}));
+function fresh(){const t=s=>new Date(s.slice(0,10)+'T'+s.slice(11,16)+':00+05:30'),h=d=>{const m=Math.max(0,Math.round((Date.now()-d)/6e4));return m<60?m+' minutes':m<2880?Math.round(m/60)+' hours':Math.round(m/1440)+' days'};$('fresh').textContent=`News was updated ${h(t(N.updated))} ago and prices ${h(t(M.built))} ago. News refreshes at 9 am and 9 pm. Prices refresh then too, and every hour while the NSE is open.`}
+function render(){today();Object.keys(SEC).forEach(newsView);savedView();strips();pkbars();markets();fresh()}
+document.querySelectorAll('.cr[data-k]').forEach(c=>c.innerHTML=credit(c.dataset.k));$('credits').innerHTML=Object.values(PH).map(p=>`<li><a href="${url(p.page)}" target="_blank" rel="noopener">${esc(p.title)}</a>, ${esc(p.by)}, ${esc(p.lic)}. Resized.</li>`).join('');
+$('tp').onclick=()=>{const p=$('tape').classList.toggle('off');$('tp').textContent=p?'Play':'Pause';$('tp').setAttribute('aria-pressed',p)};
+if(N&&M){render();Object.keys(draws).forEach(i=>ro.observe($(i)));setInterval(fresh,6e4)}else $('hl').textContent="Today's data did not load. Refresh the page.";
+addEventListener('hashchange',()=>{$('q').value='';route();scrollTo(0,0)});document.querySelector('nav').onclick=e=>{if(e.target.hash&&e.target.hash===location.hash){$('q').value='';route()}};
+$('q').oninput=search;addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==$('q')){e.preventDefault();$('q').focus()}});
+window.claude?.hot?.snapshot?.(()=>({q:$('q').value}));const boot=d=>{route();if(d?.q){$('q').value=d.q;search()}};window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);route();
+/* local copy (scripts/serve.py): pick up new prices without a reload */
+if(location.hostname==='localhost'||location.hostname==='127.0.0.1')setInterval(async()=>{try{const t=await(await fetch('market.js')).text(),m=JSON.parse(t.slice(14,t.lastIndexOf(';')));if(m.built!==M.built){M=m;today();pkbars();strips();markets();fresh()}}catch{}},6e4);
+}</script></body></html>
