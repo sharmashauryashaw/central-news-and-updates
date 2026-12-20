@@ -394,5 +394,113 @@ window.PHOTOS={
   "lic": "CC0",
   "page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_sunset_skyline_(Unsplash).jpg",
   "title": "Eiffel Tower sunset skyline (Unsplash)"
+ },
+ "fireengine": {
+  "by": "Kavali Chandrakanth KCK",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fire_Engine_Vehicle_at_Victoria_Maternity_Hospital,_Hyderabad.jpg",
+  "title": "Fire Engine Vehicle at Victoria Maternity Hospital, Hyderabad"
+ },
+ "pnb": {
+  "by": "Meet.arpit99",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:PNB_Head_Office.jpg",
+  "title": "PNB Head Office"
+ },
+ "datepalm": {
+  "by": "Dinesh Valke",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Phoenix_sylvestris_255498788.jpg",
+  "title": "Phoenix sylvestris 255498788"
+ },
+ "evm": {
+  "by": "Shagil Kannur",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Contr_Unit_of_Electronic_Voting_Machine_2.jpg",
+  "title": "Contr Unit of Electronic Voting Machine 2"
+ },
+ "srinagar": {
+  "by": "Suhail Skindar Sofi",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dal_Lake_Hazratbal_Srinagar.jpg",
+  "title": "Dal Lake Hazratbal Srinagar"
+ },
+ "telaviv": {
+  "by": "Ynhockey",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Skyline_02.jpg",
+  "title": "Tel Aviv Skyline 02"
+ },
+ "belgrade": {
+  "by": "Janos Guljas",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pobednik_monument,_Kalemegdan,_Belgrade.jpg",
+  "title": "Pobednik monument, Kalemegdan, Belgrade"
+ },
+ "dhaka": {
+  "by": "Tarunno",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyline_View_of_the_City_of_Dhaka_on_a_Cloudy_Day.jpg",
+  "title": "Skyline View of the City of Dhaka on a Cloudy Day"
+ },
+ "kyiv": {
+  "by": "Suicasmo",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_20190505-3.jpg",
+  "title": "Maidan Nezalezhnosti 20190505-3"
+ },
+ "wheatfield": {
+  "by": "Satpal Dandiwal",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wheat_in_Punjab,_India.jpg",
+  "title": "Wheat in Punjab, India"
+ },
+ "havana": {
+  "by": "Hmaglione10",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hotel_Nacional_y_Malecon_de_La_Habana.jpg",
+  "title": "Hotel Nacional y Malecon de La Habana"
+ },
+ "hongkong": {
+  "by": "WiNG",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Island_Skyline_2009.jpg",
+  "title": "Hong Kong Island Skyline 2009"
+ },
+ "coppermine": {
+  "by": "Diego Delso",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mina_de_Chuquicamata,_Calama,_Chile,_2016-02-01,_DD_110-112_PAN.JPG",
+  "title": "Mina de Chuquicamata, Calama, Chile, 2016-02-01, DD 110-112 PAN"
+ },
+ "freighttrain": {
+  "by": "Belur Ashok from Secunderabad, India",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:PUNE_WDG_-_4_(33885768526).jpg",
+  "title": "PUNE WDG - 4 (33885768526)"
+ },
+ "canberra": {
+  "by": "Thennicke",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Parliament_House_at_dusk,_Canberra_ACT.jpg",
+  "title": "Parliament House at dusk, Canberra ACT"
+ },
+ "ottawa": {
+  "by": "Saffron Blaze",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
+  "title": "Centre Block - Parliament Hill"
+ },
+ "chalkboard": {
+  "by": "Jérémy Barande",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CMAP_-_Centre_de_Math%C3%A9matiques_Appliqu%C3%A9es_de_l%27Ecole_polytechnique.jpg",
+  "title": "CMAP - Centre de Mathématiques Appliquées de l'Ecole polytechnique"
+ },
+ "smartphone": {
+  "by": "Yuri Samoilov",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Facebook_app_icon_on_smartphone_screen_(perspective_render)_(49896915791).jpg",
+  "title": "Facebook app icon on smartphone screen (perspective render) (49896915791)"
  }
 };
