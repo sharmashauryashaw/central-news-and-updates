@@ -502,5 +502,41 @@ window.PHOTOS={
   "lic": "CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Facebook_app_icon_on_smartphone_screen_(perspective_render)_(49896915791).jpg",
   "title": "Facebook app icon on smartphone screen (perspective render) (49896915791)"
+ },
+ "jaipur": {
+  "by": "Wander-earth",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hawa_Mahal_in_Jaipur_India.jpg",
+  "title": "Hawa Mahal in Jaipur India"
+ },
+ "male": {
+  "by": "Shahee Ilyas",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Male-total.jpg",
+  "title": "Male-total"
+ },
+ "offshorerig": {
+  "by": "Thanhvinhnguyen",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:On_Sea.jpg",
+  "title": "On Sea"
+ },
+ "sellafield": {
+  "by": "Reading Tom",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sellafield.jpg",
+  "title": "Sellafield"
+ },
+ "tehran": {
+  "by": "No machine-readable author provided. Shervinafshar assumed (based on copyright c",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tehran-Alborz-March_2006.jpg",
+  "title": "Tehran-Alborz-March 2006"
+ },
+ "beirut": {
+  "by": "Dominik Tefert",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Pigeons_Rock01.JPG",
+  "title": "Pigeons Rock01"
  }
 };
