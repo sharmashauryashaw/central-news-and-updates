@@ -586,5 +586,59 @@ window.PHOTOS={
   "lic": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Gran_Santiago_Tower,_Views_from_San_Crit%C3%B3bal_Hill_-_Santiago_-_Chile_04.jpg",
   "title": "Gran Santiago Tower, Views from San Critóbal Hill - Santiago - Chile 04"
+ },
+ "gaganyaan": {
+  "by": "Dean Sumith",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Actual_crew_module_used_during_the_Pad_Abort_Test_(PAT)_of_Crew_Escape_System_(CES).jpg",
+  "title": "Actual crew module used during the Pad Abort Test (PAT) of Crew Escape System (CES)"
+ },
+ "quantum": {
+  "by": "D-Wave Systems, Inc.",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:DWave_128chip.jpg",
+  "title": "DWave 128chip"
+ },
+ "cauvery": {
+  "by": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaveri_Atmaveda_Upstream_Srirangapatna_Jul22_A7C_02116.jpg",
+  "title": "Kaveri Atmaveda Upstream Srirangapatna Jul22 A7C 02116"
+ },
+ "coastguard": {
+  "by": "BellaNYork",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Indian_Coast_Guard_Ship_at_sea_in_action.jpg",
+  "title": "Indian Coast Guard Ship at sea in action"
+ },
+ "camel": {
+  "by": "Alexandr frolov",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camelus_bactrianus_in_western_Mongolia_06.jpg",
+  "title": "Camelus bactrianus in western Mongolia 06"
+ },
+ "goldjewellery": {
+  "by": "Syed Sajidul Islam",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bridal_gold_jewellery_in_Bangladeshi_wedding.jpg",
+  "title": "Bridal gold jewellery in Bangladeshi wedding"
+ },
+ "eurostar": {
+  "by": "0x010C",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2016-02_Eurostar_trains.jpg",
+  "title": "2016-02 Eurostar trains"
+ },
+ "evcharger": {
+  "by": "Syced",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Electric_charging_of_Tokyo_Gas_car_2.jpg",
+  "title": "Electric charging of Tokyo Gas car 2"
+ },
+ "gazacoast": {
+  "by": "Obaida alnakhala",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gaza_sea_port.jpg",
+  "title": "Gaza sea port"
  }
 };
