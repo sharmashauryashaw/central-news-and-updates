@@ -538,5 +538,53 @@ window.PHOTOS={
   "lic": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:Pigeons_Rock01.JPG",
   "title": "Pigeons Rock01"
+ },
+ "vidhanasoudha": {
+  "by": "Moheen Reeyad",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vidhana_Soudha,_front_(01).jpg",
+  "title": "Vidhana Soudha, front (01)"
+ },
+ "krabi": {
+  "by": "Wolfgang Holzem",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:16.Ko_Hong_Island_-_Andaman_Sea_-_Krabi_Province,_Thailand.jpg",
+  "title": "16.Ko Hong Island - Andaman Sea - Krabi Province, Thailand"
+ },
+ "pipeline": {
+  "by": "jasonwoodhead23",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pipeline_right_of_ways_(25224881585).jpg",
+  "title": "Pipeline right of ways (25224881585)"
+ },
+ "snowroad": {
+  "by": "Haljackey",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Snowy_Higddhway_4012.jpg",
+  "title": "Snowy Higddhway 4012"
+ },
+ "delhismog": {
+  "by": "wili hybrid Original uploader was Lokantha at en.wikipedia. Later version(s) wer",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Smog_in_the_skies_of_Delhi,_India.jpg",
+  "title": "Smog in the skies of Delhi, India"
+ },
+ "sebi": {
+  "by": "Jimmy vikas",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:SEBI_Bhavan.jpg",
+  "title": "SEBI Bhavan"
+ },
+ "itamaraty": {
+  "by": "Fwsbsb",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Itamaraty_6.jpg",
+  "title": "Palácio do Itamaraty 6"
+ },
+ "santiago": {
+  "by": "3BRBS",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gran_Santiago_Tower,_Views_from_San_Crit%C3%B3bal_Hill_-_Santiago_-_Chile_04.jpg",
+  "title": "Gran Santiago Tower, Views from San Critóbal Hill - Santiago - Chile 04"
  }
 };
