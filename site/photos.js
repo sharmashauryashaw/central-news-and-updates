@@ -706,5 +706,65 @@ window.PHOTOS={
   "lic": "CC0",
   "page": "https://commons.wikimedia.org/wiki/File:Aluminum_ingots_loaded_on_truck.jpg",
   "title": "Aluminum ingots loaded on truck"
+ },
+ "microphone": {
+  "by": "Will Fisher from Richmond, VA, United States",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Neumann_U87_Condenser_Microphone_-_Studio_A,_In_Your_Ear_Studios.jpg",
+  "title": "Neumann U87 Condenser Microphone - Studio A, In Your Ear Studios"
+ },
+ "siang": {
+  "by": "Gurtej Chauhan",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Siang_River.jpg",
+  "title": "Siang River"
+ },
+ "zaporizhzhia": {
+  "by": "Anatoliy Volkov",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%BE%D1%82%D0%B8%D1%80%D0%B8%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82_%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%96_%D0%BD%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82,_%D1%89%D0%BE_%D0%B1%D1%83%D0%B4%D1%83%D1%94%D1%82%D1%8C%D1%81%D1%8F_(%D1%84%D0%BE%D1%82%D0%BE_Anatoliy_Volkov,_2016).jpg",
+  "title": "Чотириарковий міст Преображенського і новий міст, що будується (фото Anatoliy Volkov, 2016)"
+ },
+ "riyadh": {
+  "by": "B.alotaby",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+  "title": "Riyadh Skyline"
+ },
+ "panama": {
+  "by": "Eric Titcombe",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panama_City_Skyline_180107.jpg",
+  "title": "Panama City Skyline 180107"
+ },
+ "abuja": {
+  "by": "Mr Trinity001",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Abuja_City_Gate_07.jpg",
+  "title": "Abuja City Gate 07"
+ },
+ "goldbars": {
+  "by": "Szaaman",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Gold_Ingots_on_white_background.jpg",
+  "title": "Gold Ingots on white background"
+ },
+ "weatherradar": {
+  "by": "IM3847",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Doppler_Weather_Radar_Station_on_Kailasagiri_(May_2019).jpg",
+  "title": "Doppler Weather Radar Station on Kailasagiri (May 2019)"
+ },
+ "brisbane": {
+  "by": "Chris Olszewski",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Brisbane_Sign_and_Skyline_of_Brisbane_CBD,_Queensland_in_Feb_2020.jpg",
+  "title": "Brisbane Sign and Skyline of Brisbane CBD, Queensland in Feb 2020"
+ },
+ "router": {
+  "by": "Mk2010",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wireless_router,_internal_components_(LevelOne_WBR-6002).jpg",
+  "title": "Wireless router, internal components (LevelOne WBR-6002)"
  }
 };
