@@ -1,412 +1,411 @@
 window.NEWS={
- "updated": "2026-12-21 21:20 IST",
- "edition": "Monday, 21 December 2026",
- "headline": "Bank shares drag the Nifty lower after a cyber breach and FDI report",
- "standfirst": "The Nifty fell 0.65% to 25,563 as Bank Nifty lost 1.57%, its worst day in a month. Brent crude eased 1.4% to $88.76 and the rupee held near 92.4 to the dollar.",
+ "updated": "2026-12-22 13:00 IST",
+ "edition": "Tuesday, 22 December 2026",
+ "headline": "Nifty slides 1.2% as bank shares fall for a second day",
+ "standfirst": "The Nifty fell 1.18% to 25,262 by midday and Bank Nifty lost 1.6%. Brent eased to about $88.5 while the rupee weakened to 92.6 a dollar.",
  "sections": {
   "india": [
    {
-    "t": "Government brings three GST bills to Parliament on day one",
-    "s": "Finance Minister Nirmala Sitharaman introduced three bills to put recent GST Council decisions into law. They remove GST officers' power to arrest and raise the threshold for prosecution to ₹5 crore. Both Houses were later adjourned amid Opposition protests.",
-    "why": "Decriminalising tax compliance is a big theme for businesses; expect questions on how it changes the risk for companies and their advisers.",
+    "t": "Foreign nationals and OCI holders barred from anti-government protests",
+    "s": "The Home Ministry has issued a notification barring foreigners living in India, including Overseas Citizens of India, from joining protests, strikes or agitations against the government. The ban also covers protests against development projects.",
+    "why": "It changes what OCI cardholders, including many in the diaspora, may lawfully do while in India, and is likely to face legal challenge.",
+    "tag": "Policy",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/home-ministry-bars-foreignersocis-from-taking-part-in-anti-government-protests/article71842785.ece",
+    "d": "21 Dec",
+    "img": "passport"
+   },
+   {
+    "t": "Lok Sabha lists the Corporate Laws Bill after a day of adjournments",
+    "s": "Both Houses were adjourned several times on the first day of the Winter Session as Opposition MPs pressed for debates on their notices. The Lok Sabha's agenda for Tuesday includes the Corporate Laws Bill and a statement by Piyush Goyal on the new trade agreements.",
+    "why": "Changes to company law affect compliance, audit and governance work, the core of corporate advisory jobs.",
     "tag": "Parliament",
     "src": "The Hindu",
-    "u": "https://www.thehindu.com/business/Economy/winter-session-of-parliament-nirmala-sitharaman-introduces-three-gst-amendment-bills-in-lok-sabha/article71840683.ece",
+    "u": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
+    "d": "22 Dec",
+    "img": "contract"
+   },
+   {
+    "t": "New Parliament building cost ₹304 crore more than first estimated",
+    "s": "The Housing Ministry told the Rajya Sabha the new Parliament building cost ₹1,275 crore, against an original estimate of ₹971 crore. The figure came in reply to a question from a CPI(M) MP.",
+    "why": "Cost overruns on flagship public projects are a recurring governance and budgeting issue.",
+    "tag": "Governance",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/new-parliament-building-cost-overshoots-original-estimate-by-304-crore-informs-govt/article71841742.ece",
     "d": "21 Dec",
     "img": "parliament"
    },
    {
-    "t": "Ministers tell Parliament the new trade deals open $1 trillion markets",
-    "s": "Commerce Minister Piyush Goyal told the Rajya Sabha that the deals with the EU, Canada and the US open markets worth over $1 trillion in labour-intensive sectors. External Affairs Minister S. Jaishankar briefed the Lok Sabha on the Prime Minister's four-nation tour.",
-    "why": "The government's case for the trade deals rests on exports and jobs; tracking whether those numbers appear will matter for years.",
-    "tag": "Trade",
-    "src": "Indian Express",
-    "u": "https://indianexpress.com/article/india/piyush-goyal-farmers-interests-india-us-eu-canada-trade-deals-rajya-sabha-parliament-winter-session-11015112/",
-    "d": "21 Dec",
-    "img": "port"
-   },
-   {
-    "t": "India and Pakistan trade protests over a man shot at the Punjab border",
-    "s": "The Border Security Force shot dead a Pakistani man on 17 December, and the two countries still disagree on who he was and what he carried. Both summoned each other's diplomats on Sunday, the second such exchange in under three months.",
-    "why": "Border incidents feed a wider freeze in ties since the May 2025 conflict, with effects on trade, travel and security policy.",
-    "tag": "Security",
-    "src": "Al Jazeera",
-    "u": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
-    "d": "21 Dec",
-    "img": "wheatfield"
-   },
-   {
-    "t": "Supreme Court reaches its full strength of 38 judges",
-    "s": "The Centre cleared the appointment of Justice Ashwani Kumar Mishra and Additional Solicitor General K.M. Nataraj as Supreme Court judges. Their appointment fills the court's expanded sanctioned strength of 38.",
-    "why": "A full bench helps the court tackle its backlog of cases, which affects how fast commercial and constitutional disputes are settled.",
-    "tag": "Courts",
-    "src": "Times of India",
-    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVHhGRmlKZEdKQ3hlZWh6dXNybUhuekZ5MHhfdGxUWkNlZ2ZmUW1JbkpFcUNRSUxVWWpHOWdUeWJQYnZ2TFRqUXVETnFsWTQ1bkJYNDdLbEtuTjc4NnBmV21IMG1tMUctWUV3R0l4Vy1ja09sTHJ4Zmoxc25PUVMwbFk4WGZaekdONUwxSjgxT1h6S1Y0TVctd29BUVhNM2ZYcWZtbzRPMWxqRlF5M2h6dk9yMHlnNzBFZ1BpWUpEVEJoSDFJZlZvTkNEeElaY0Y3b3Y2WEg4YWQ3d9IB3wFBVV95cUxPcVpJU0MzaHlBVXRCRWp3Rk1jUnRxYlJTZWZYeGpCdTF0dXJZdzM3TmNlNzBCcWFndGM4Z3lsSllZRUMzWDJ3UTBiUWFyZjdCVWJ0bHp0ajQ5VlI0ZHJqTXhtQXByQm5teVRIUkR6MnVpLUxXYzJhOTR3Y1ZlZmRSQXh5UUxVV1pYV0VsR0xFLVRMTkRMX0tmdkZRTEUtd1ZhMjUtS0RGWjQ4Z2UyUWNwY3VoRlBKUHBlZkpJNnVLVU90ZzZNUUJMb1dBNlc5VGZjbk5jejRtd0UzaG9tNHdF?oc=5",
-    "d": "21 Dec",
-    "img": "court"
-   },
-   {
-    "t": "Air India crash report will be released only after the probe ends",
-    "s": "The civil aviation ministry told Parliament the final report on the 2025 Ahmedabad crash will be made public once investigation procedures are complete. Families and MPs have pressed for its release 18 months on.",
-    "why": "Aviation safety reports shape airline regulation and insurer and lessor decisions across the industry.",
-    "tag": "Aviation",
-    "src": "Hindustan Times",
-    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOUpNVE1pcUowaG1SMXBVTEltb2RPWkR5RmpIUHVnMXgyaDFvMWRkZFpPV0UzSzVTeE5VTjFXeTRqd3lqcmJoWkJsUkFNRC03ZzhxWEZXbW1lYTVkcDBxOWw2cnJHVkVDTzM5WVZXYTdib2dmaDdUblYtU1VUTlJweWNWNURfNThFS2E0NDdlcFJONVJXZ3VBVG42OGJReDhqWEI2NV80Z2NleE0yNTUyb2R4ejhhS09JVml6aF9aZ1hiVkc5UUhFSzgtbF9yZTJOemNhS183SzFjTG1V?oc=5",
-    "d": "21 Dec"
-   },
-   {
-    "t": "Unions say more miners may be missing at Chinakuri than officially stated",
-    "s": "Several workers' unions claim the number missing after the explosion at the Chinakuri coal mine near Asansol is higher than the official figure of 62. Search and rescue work continues at the colliery.",
-    "why": "Mine safety and contract labour records are recurring governance gaps; the dispute may lead to a wider audit of the sector.",
+    "t": "Former Navy divers join the Chinakuri mine rescue on its tenth day",
+    "s": "Several former Indian Navy divers joined the search at the blast-hit Chinakuri No. 3 colliery in West Bengal on Tuesday. Twenty miners are still feared trapped, and Eastern Coalfields has agreed to offer jobs to relatives of six workers who died.",
+    "why": "The disaster puts mine safety and the accountability of state-run coal firms under scrutiny.",
     "tag": "Safety",
     "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/west-bengal/worker-unions-allege-number-of-missing-in-asansol-coal-mine-disaster-higher-than-official-figures/article71841348.ece",
-    "d": "21 Dec",
+    "u": "https://www.thehindu.com/news/national/chinakuri-asansol-mine-blast-rescue-death-toll-updates-december-22-2026/article71843730.ece",
+    "d": "22 Dec",
     "img": "mine"
    },
    {
-    "t": "ISRO completes splashdown tests for the Gaganyaan crew module",
-    "s": "ISRO tested the system that turns the crew capsule upright after it lands in the sea, on 18 December in Thiruvananthapuram. Two uncrewed flights and the first crewed mission are planned for 2027.",
-    "why": "Gaganyaan is India's biggest space programme, and each test brings the private space supply chain closer to steady work.",
-    "tag": "Space",
-    "src": "Indian Express",
-    "u": "https://indianexpress.com/article/india/isro-gaganyaan-crew-module-uprighting-system-cmus-splashdown-test-2027-11015223/",
-    "d": "21 Dec",
-    "img": "gaganyaan"
-   },
-   {
-    "t": "Andhra Pradesh unveils a home-made quantum processor and signs 24 deals",
-    "s": "The Amaravati Quantum Computing Centre signed 24 agreements with firms and universities covering healthcare, irrigation, semiconductors and radar. Reports say India's first homegrown quantum processor was unveiled there.",
-    "why": "Quantum computing will eventually threaten today's encryption, so India's progress here matters to cybersecurity planning too.",
-    "tag": "Technology",
+    "t": "ED freezes 1,424 bank accounts in north-east drug money cases",
+    "s": "The Enforcement Directorate has frozen 1,424 bank accounts linked to three cross-border narco-hawala cases in Manipur and Mizoram. It has filed money laundering complaints against 10 people arrested under Operation Trident.",
+    "why": "Shows how anti-money-laundering tools are used to follow illicit money through ordinary bank accounts.",
+    "tag": "Enforcement",
     "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-computing-centre-signs-24-mous-to-advance-research/article71842120.ece",
-    "d": "21 Dec",
-    "img": "quantum"
-   },
-   {
-    "t": "Tamil Nadu asks the Centre to withdraw its nod for Mekedatu work",
-    "s": "Chief Minister C. Joseph Vijay wrote to the Prime Minister opposing the National Board for Wildlife's conditional approval for survey and drilling at the Mekedatu dam site in Karnataka. He has called an all-party meeting on 28 December.",
-    "why": "The Cauvery water dispute is a long-running test of Centre-state relations and of how environmental clearances are granted.",
-    "tag": "Federalism",
-    "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/tamil-nadu/vijay-urges-modi-to-withdraw-national-board-for-wildlifes-recommendation-for-mekedatu-project/article71841956.ece",
-    "d": "21 Dec",
-    "img": "cauvery"
-   },
-   {
-    "t": "Coast Guard commissions the home-built patrol vessel Aparajit",
-    "s": "The Indian Coast Guard commissioned ICGS Aparajit, a fast patrol vessel built by Goa Shipyard. It will handle law enforcement, search and rescue and coastal security.",
-    "why": "Domestic shipbuilding orders support the defence manufacturing push and a growing list of listed shipyard companies.",
-    "tag": "Defence",
-    "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/indian-coast-guard-commissions-indigenously-built-fast-patrol-vessel-aparajit/article71841934.ece",
-    "d": "21 Dec",
-    "img": "coastguard"
-   }
-  ],
-  "world": [
-   {
-    "t": "Two more ships hit near Hormuz as the US tightens its Iran blockade",
-    "s": "A tanker and a bulk carrier caught fire after being struck by projectiles in the Strait of Hormuz, with no casualties reported. US Central Command says it has turned back 174 commercial vessels under its blockade of Iranian ports, while Iran says it will not give in.",
-    "why": "Hormuz carries a large share of India's oil imports, so every attack feeds into crude prices, freight costs and the rupee.",
-    "tag": "Conflict",
-    "src": "Al Jazeera",
-    "u": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
-    "d": "21 Dec",
-    "img": "tanker"
-   },
-   {
-    "t": "China warns of resolute measures as the US moves to tighten chip exports",
-    "s": "The US House was due to vote on bills, already passed by the Senate, that tighten controls on advanced AI chips and require firms to track them. China called it an abuse of export controls. The push follows a scandal around Nvidia's chief executive.",
-    "why": "Chip controls shape where AI hardware can go, which matters for India's semiconductor plans and its data centre build-out.",
-    "tag": "Technology",
-    "src": "BBC",
-    "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-    "d": "21 Dec",
-    "img": "chip"
-   },
-   {
-    "t": "Russia halts trains on the Crimea bridge after Ukrainian strikes",
-    "s": "Russia suspended rail traffic across the Kerch bridge after Ukraine hit it with drones and missiles over the weekend. Passengers on long-distance trains must now cross by ferry until repairs are complete.",
-    "why": "Pressure on Crimea's supply lines affects the course of the war and the timing of any peace talks.",
-    "tag": "Conflict",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
-    "d": "21 Dec",
-    "img": "crimeabridge"
-   },
-   {
-    "t": "EU experts start probing the deadly Serbian explosives factory blasts",
-    "s": "A European Union team began investigating the 12 December explosions at a factory in Baric that killed at least 16 people. A Russian minister rejected reports that Moscow's intelligence service was behind the blasts.",
-    "why": "Possible sabotage of arms factories in Europe raises the stakes in the Russia-West contest over the Balkans.",
-    "tag": "Security",
-    "src": "Al Jazeera",
-    "u": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
-    "d": "21 Dec",
-    "img": "belgrade"
-   },
-   {
-    "t": "Bangladesh gives army officers magistrate powers as unrest spreads",
-    "s": "Bangladesh granted army officers powers of executive magistrates amid clashes with supporters of former prime minister Sheikh Hasina, whose return home is expected before the year ends. Clashes on Saturday left nine dead, according to local police.",
-    "why": "Hasina lives in India, so unrest in Bangladesh directly affects India's border security, trade and diplomacy.",
-    "tag": "South Asia",
-    "src": "Indian Express",
-    "u": "https://indianexpress.com/article/india/amit-shah-chairs-security-review-meeting-with-nsa-ajit-doval-ib-chief-11015187/",
-    "d": "21 Dec",
-    "img": "dhaka"
-   },
-   {
-    "t": "French foreign minister enters Gaza and calls for open access",
-    "s": "Jean-Noël Barrot made a symbolic visit into Gaza and criticised Israel's controls on aid and its ban on foreign reporters. A 38-day-old baby died of the cold, the fourth infant this winter, according to Gaza's health ministry.",
-    "why": "European pressure on Israel over aid is growing, which may shape the next stage of ceasefire diplomacy.",
-    "tag": "Diplomacy",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
-    "d": "21 Dec",
-    "img": "gazacoast"
-   },
-   {
-    "t": "Macron visits peacekeepers as Lebanon's Hezbollah protests grow",
-    "s": "Emmanuel Macron is visiting French troops in the UN force in southern Lebanon, whose mandate ends on 31 December. Sunday's pro-Hezbollah rally in Beirut was the largest so far, and one protester was shot dead.",
-    "why": "Indian troops also serve with the UN force in Lebanon, so its wind-down and the risk of unrest affect them directly.",
-    "tag": "Diplomacy",
-    "src": "Al Jazeera",
-    "u": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
-    "d": "21 Dec",
-    "img": "beirut"
-   },
-   {
-    "t": "UN Security Council set to name a caretaker secretary general",
-    "s": "Catherine Pollard, a long-serving UN official from Guyana, is expected to take the post for two months. The race is stuck after Britain blocked the UAE's candidate and the US and Russia opposed the Costa Rican contender.",
-    "why": "The deadlock shows how great-power splits are weakening the UN just as India presses for Security Council reform.",
-    "tag": "Institutions",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
-    "d": "21 Dec",
-    "img": "un"
-   },
-   {
-    "t": "US threats against Cuba raise fears of a holiday-season strike",
-    "s": "The US is sending hundreds of troops to Guantánamo Bay for exercises and announced new sanctions on Cuban firms. Critics fear an operation like January's raid on Venezuela.",
-    "why": "Another US military action in the Americas would add to oil and geopolitical risk in an already tense year.",
-    "tag": "Security",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-    "d": "21 Dec",
-    "img": "havana"
-   },
-   {
-    "t": "China confirms its first MERS cases in nearly a decade",
-    "s": "The WHO said China confirmed three MERS cases in Urumqi, including one death, the first there since 2015. The source of infection is not yet known.",
-    "why": "New outbreaks of coronaviruses are watched closely by health systems and markets after the Covid years.",
-    "tag": "Health",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-    "d": "21 Dec",
-    "img": "camel"
-   }
-  ],
-  "business": [
-   {
-    "t": "Bank shares slide as Nifty Bank posts its worst day in a month",
-    "s": "Nifty Bank fell about 1,000 points, or 1.57%, to 62,907, led by public sector lenders. Reports of a plan to raise foreign investment limits in state banks and the Bank of Maharashtra breach weighed on sentiment.",
-    "why": "Banks are the biggest weight in the Nifty, so a sector sell-off sets the tone for the whole market.",
-    "tag": "Markets",
-    "src": "Mint",
-    "u": "https://www.livemint.com/market/stock-market-news/nifty-bank-plunges-1-000-points-in-its-biggest-1-day-fall-in-a-month-psu-banks-lead-losses-what-triggered-the-crash-11797855187102.html",
-    "d": "21 Dec",
-    "img": "bse"
-   },
-   {
-    "t": "RBI discusses a liquidity squeeze before large bulk deposit maturities",
-    "s": "The Reserve Bank has discussed tight cash conditions in the banking system ahead of heavy maturities of bulk deposits, bankers told Reuters. Banks have been asking for relief as funding costs rise.",
-    "why": "Liquidity drives short-term interest rates and how easily banks can lend, which feeds into loan and deposit rates.",
-    "tag": "Banking",
-    "src": "Reuters",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb0hsU0E2UGtQTXZxejNvU1dtaHlYZ2xCZE9rWFpNOVBoS2hRbkJ3S1BrY1FMVHFraXYxWVg4Q05qdVZNYmtQSi1tQWVTSUFiLUVaVl9lT0EwdDNoaUhQcEdKVXctRDdXZ29FU2txeXl5UlVKYzE0Mk4yT0YzclF0LUx3R3ljM2RDVkQzTkp5YV8wa2pLbmh1ZVU2V0xrQmVzX0w5ajA5cWFqcmRpdjRwOFZySWtjSlZDUlBTOW13?oc=5",
-    "d": "21 Dec",
-    "img": "rbi"
-   },
-   {
-    "t": "Finance minister seeks ₹1.58 lakh crore in extra spending for this year",
-    "s": "Nirmala Sitharaman asked Parliament to approve about ₹1.58 lakh crore of additional spending for 2026-27 through supplementary demands.",
-    "why": "Extra spending affects the fiscal deficit target and government borrowing, which bond markets watch closely.",
-    "tag": "Economy",
-    "src": "Economic Times",
-    "u": "https://economictimes.indiatimes.com/news/economy/finance/winter-session-finance-minister-sitharaman-seeks-parliament-nod-for-rs-1-58-lakh-crore-additional-spending-in-fy27/articleshow/136916610.cms",
+    "u": "https://www.thehindu.com/news/national/ed-freezes-1424-bank-accounts-linked-to-drug-money/article71842013.ece",
     "d": "21 Dec",
     "img": "rupee"
    },
    {
-    "t": "IIFL Finance shares drop 13% over a ₹9,292 crore tax notice report",
-    "s": "Reports say the Income Tax Department has issued a show-cause notice alleging the lender took cash gold-loan repayments above the ₹2 lakh limit. The penalty could equal the amount involved.",
-    "why": "It shows how compliance failures in cash handling can turn into very large financial and reputational risks.",
-    "tag": "Regulation",
+    "t": "Only about 1% of degraded forest land taken up under the Green Credit scheme",
+    "s": "Organisations have selected just over 1% of the degraded forest land offered by States for restoration under the Centre's Green Credit Programme. The Environment Ministry gave the figure in a written reply in the Lok Sabha.",
+    "why": "The scheme lets companies earn credits for restoration, so slow uptake matters for corporate ESG plans.",
+    "tag": "Environment",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/only-1-of-degraded-forest-land-taken-up-for-restoration-under-centres-green-credit-programme/article71841388.ece",
+    "d": "22 Dec",
+    "img": "forest"
+   },
+   {
+    "t": "Home Secretary to chair a five-State meeting on the Mahanadi dispute",
+    "s": "Union Home Secretary Govind Mohan will meet the chief secretaries of Odisha, Chhattisgarh and three other States on December 31. The push comes as the tenure of the Mahanadi tribunal's chair ends next month.",
+    "why": "Interstate water disputes affect farming, industry and power in eastern India.",
+    "tag": "Federalism",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/union-home-secretary-to-take-meeting-of-five-states-on-mahanadi-river-water-dispute/article71842045.ece",
+    "d": "21 Dec",
+    "img": "mahanadi"
+   },
+   {
+    "t": "Pumped-storage project fells nearly 2,000 trees in the Western Ghats",
+    "s": "Villagers near Karjat in Maharashtra are protesting the clearing of forest for Torrent Power's Saidongar-1 pumped-storage project. A forest officer halted the work in October; the company says it had the necessary permissions and will plant trees elsewhere.",
+    "why": "Clean-energy storage and forest protection can clash, a tension behind many project approvals.",
+    "tag": "Environment",
+    "src": "BBC",
+    "u": "https://www.bbc.co.uk/news/articles/cqkgr84npymno",
+    "d": "21 Dec",
+    "img": "westernghats"
+   },
+   {
+    "t": "Karnataka gives its state flag and emblem legal status",
+    "s": "The Karnataka legislature unanimously passed a law giving statutory recognition to the state's official flag and emblem. The yellow-and-red flag draws on turmeric and vermilion.",
+    "why": "State symbols laws are part of a wider debate on regional identity within the Union.",
+    "tag": "States",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/karnataka/karnataka-gives-statutory-recognition-to-official-state-flag-and-emblem/article71841004.ece",
+    "d": "21 Dec",
+    "img": "vidhanasoudha"
+   },
+   {
+    "t": "Tamil Nadu moves to take back unused land at the Nanguneri SEZ",
+    "s": "More than 25 years after it was launched, the Nanguneri Special Economic Zone has failed to take off. The State has sent the developer a show cause notice over 1,534 acres, with a hearing set for January 6.",
+    "why": "A case study in why some special economic zones never delivered the promised jobs.",
+    "tag": "Economy",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/cities/Madurai/tamil-nadu-to-reclaim-1534-acres-of-unused-land-at-nanguneri-special-economic-zone/article71842367.ece",
+    "d": "21 Dec"
+   }
+  ],
+  "world": [
+   {
+    "t": "Iraq orders probe after a drone strike kills four; Iran claims Kuwait attack",
+    "s": "A drone strike on a vehicle on the Baghdad–Basra highway killed four people, including a senior Kataib Hezbollah commander and, Iran says, three Iranians. Iraq's prime minister called it a flagrant violation and ordered an investigation. Iran's Revolutionary Guards separately claimed to have targeted Patriot missiles at a Kuwaiti air base.",
+    "why": "Each escalation in the Gulf keeps oil near $90 and threatens India's energy imports and remittances.",
+    "tag": "Conflict",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four",
+    "d": "21 Dec",
+    "img": "baghdad"
+   },
+   {
+    "t": "US Congress passes tighter AI chip export controls",
+    "s": "The House unanimously passed the Export Controls Modernization Act a day after the Senate, requiring firms to track advanced chips to stop smuggling to restricted countries. China condemned the move and promised countermeasures; it is unclear whether President Trump will sign it.",
+    "why": "Tighter chip controls shape where AI hardware can be built and sold, including supply chains that run through India.",
+    "tag": "Technology",
+    "src": "BBC",
+    "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+    "d": "22 Dec",
+    "img": "capitol"
+   },
+   {
+    "t": "Security Council backs Catherine Pollard as caretaker UN chief",
+    "s": "After 11 failed votes on a permanent successor to António Guterres, the Security Council unanimously recommended Pollard as interim secretary-general. If the General Assembly agrees, she would serve from January 1 to February 28 as the first woman to lead the UN.",
+    "why": "A leadership vacuum at the UN weakens multilateral diplomacy on Gaza, Iran and Ukraine.",
+    "tag": "Institutions",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+    "d": "22 Dec",
+    "img": "un"
+   },
+   {
+    "t": "Israeli strikes kill seven in Gaza as Eisenkot heads to meet Trump",
+    "s": "Gaza health officials say Israeli strikes killed at least seven people, including three at a closed UN building used as a shelter. Israel says it targeted Hamas fighters. Prime Minister Gadi Eisenkot meets President Trump on Tuesday to discuss the stalled peace plan.",
+    "why": "The meeting will show whether the US-led Gaza plan can be revived, with knock-on effects for West Asia trade routes.",
+    "tag": "Conflict",
+    "src": "BBC",
+    "u": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+    "d": "21 Dec",
+    "img": "gazacoast"
+   },
+   {
+    "t": "Kim Jong Un says North Korea has taken new steps to boost its nuclear forces",
+    "s": "At a year-end party meeting, Kim said additional measures had been adopted to strengthen the country's nuclear posture, without giving details. He repeated that North Korea's nuclear status is irreversible.",
+    "why": "Rising tension on the Korean peninsula adds risk to Asian supply chains and markets.",
+    "tag": "Security",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal",
+    "d": "22 Dec",
+    "img": "pyongyang"
+   },
+   {
+    "t": "Poland detains four men over Russia-linked arson plots",
+    "s": "Poland's security agency arrested four Polish nationals accused of arson on behalf of Russia. Two allegedly planned to burn a Gdansk warehouse of tyres for Ukraine's army; two are linked to an attack on a refugee centre in Riga.",
+    "why": "Sabotage against European logistics is part of the hybrid conflict around the Ukraine war.",
+    "tag": "Security",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots",
+    "d": "22 Dec",
+    "img": "gdansk"
+   },
+   {
+    "t": "Rebels reportedly take a town on the road to Uvira in eastern Congo",
+    "s": "Residents say fighters from a movement led by former president Joseph Kabila have entered Sange, about 35km north of Uvira. Provincial authorities deny the town has fallen, and the accounts could not be independently verified.",
+    "why": "Fighting in eastern Congo affects supplies of minerals used in batteries and electronics.",
+    "tag": "Conflict",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira",
+    "d": "22 Dec",
+    "img": "uvira"
+   },
+   {
+    "t": "UN-backed panel warns of famine in parts of South Sudan by March",
+    "s": "A UN-backed food security panel says famine could hit parts of South Sudan by March 2027. Renewed fighting and displacement are making hunger worse for millions.",
+    "why": "Food crises in Africa shape aid budgets and are an area where India offers grain and development help.",
+    "tag": "Humanitarian",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger",
+    "d": "21 Dec"
+   },
+   {
+    "t": "Winter storms cut power to hundreds of thousands in the US north-west",
+    "s": "Nearly 232,000 customers in Washington state lost power after weekend storms, with thousands more in Oregon and California. The system is expected to reach the east coast on Tuesday, during one of the busiest holiday travel seasons in 20 years.",
+    "why": "Weather disruption to US travel and power can ripple into airlines, insurers and retail sales.",
+    "tag": "Weather",
+    "src": "BBC",
+    "u": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
+    "d": "22 Dec",
+    "img": "snowroad"
+   },
+   {
+    "t": "Greenland's prime minister says plans were made in case the US seized him",
+    "s": "Jens-Frederik Nielsen told Danish broadcaster DR that officials prepared for the possibility he could be taken by US forces during the dispute over the island. The US and Denmark agreed a security deal in September.",
+    "why": "Shows how far the Greenland dispute strained the transatlantic alliance.",
+    "tag": "Diplomacy",
+    "src": "BBC",
+    "u": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o",
+    "d": "21 Dec",
+    "img": "nuuk"
+   }
+  ],
+  "business": [
+   {
+    "t": "Nifty slides 1.2% by midday as bank shares extend losses",
+    "s": "The Nifty 50 was down 1.18% at 25,262 by midday after hopes of a firmer start faded, and Bank Nifty lost another 1.6%. The rupee weakened to about 92.6 to the dollar, while Brent crude eased to about $88.5.",
+    "why": "Monday's fall was linked to high crude prices and cyber security worries; today's extends the pressure on lenders.",
+    "tag": "Markets",
     "src": "Mint",
-    "u": "https://www.livemint.com/market/stock-market-news/iifl-finance-share-price-crashes-13-to-6-month-low-on-rs-9292-crore-tax-penalty-threat-key-levels-to-watch-11797844701053.html",
-    "d": "21 Dec",
-    "img": "goldjewellery"
+    "u": "https://www.livemint.com/market/indian-shares-eye-positive-start-but-caution-persists-with-crude-at-90-11797906647642.html",
+    "d": "22 Dec",
+    "img": "bse"
    },
    {
-    "t": "Markets brace for US inflation data as Fed hike bets grow",
-    "s": "Gold slipped as traders priced in a high chance of another Federal Reserve rate rise in January ahead of the US inflation figures. President Trump again urged a large rate cut.",
-    "why": "US rates drive foreign money flows into India and pressure on the rupee.",
-    "tag": "Central banks",
-    "src": "CNBC",
-    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxON0U1M2tLblctOU9HdXhNVHVFRy1TazNBdll6MWJBTTd4Z2c0dWRldmJFQWJmU25UbjBoNWw3b2t4UzZ5RnJnOUNjaEVDSGc2VHA1TUlpb0x3Q1NFeS1rQ2RhaHFvM0lOeWViRFFUQXZBSjhRbkgzay15ci1JclFyS1JR0gGHAUFVX3lxTE1Ga1NJNFVHYVNvcXlEMkxrVFNHTWpUanNMS21KQTBVM3ltX1ZuNDEwOHhNVUVxeDVkalhHaDNFTERZcGdScXpBSHVxYkRCYThWTEpfRW9QdTc0QnlJMGtlaS1DeG1CaWQ5dVFiUVpUREZlRUV0RS1oTEFBUW1rX1N5MUZXU3JwQQ?oc=5",
-    "d": "21 Dec",
-    "img": "fed"
+    "t": "Record year for Indian IPOs; 2027 could top ₹2 trillion",
+    "s": "Companies raised over ₹1.84 trillion through more than 120 IPOs in 2026, a record led by Jio Platforms and the NSE. Bankers say 2027 could raise over ₹2 trillion, with PhonePe, Razorpay and Hindustan Coca-Cola in the pipeline.",
+    "why": "Capital markets work, from due diligence to listing advice, follows the IPO cycle.",
+    "tag": "IPOs",
+    "src": "Mint",
+    "u": "https://www.livemint.com/market/ipo/ipo-boom-may-hit-2-trillion-in-2027-minus-mega-deals-11797576855766.html",
+    "d": "22 Dec",
+    "img": "mumbai"
    },
    {
-    "t": "Imperial Brands rejects a fourth takeover bid worth £29bn",
-    "s": "The FTSE 100 tobacco group turned down a cash offer of £38.50 a share from Altria and Japan Tobacco, saying it undervalues the business. The bidders have until 24 December to make a firm offer.",
-    "why": "A textbook hostile bid that shows how boards defend value and how deadlines shape takeover tactics.",
-    "tag": "Deals",
+    "t": "AI borrowing expected to reach about $940 billion next year",
+    "s": "Bloomberg reports credit markets are expected to handle roughly $940 billion of AI-related debt deals in 2027, up 40% from 2026. JPMorgan expects high-grade AI debt to rise to $450 billion, much of it to finance GPUs.",
+    "why": "Heavy tech borrowing can push up interest costs for all companies, not only AI firms.",
+    "tag": "Credit",
+    "src": "Mint",
+    "u": "https://www.livemint.com/market/ais-1-trillion-debt-binge-will-force-rates-to-climb-higher-11797882756089.html",
+    "d": "21 Dec",
+    "img": "datacenter"
+   },
+   {
+    "t": "GPU rental prices fall for the first time since February",
+    "s": "Average spot rental rates for five Nvidia GPU models fell 7.4% so far in December, according to Jefferies. The broker says Blackwell rental rates could fall a further 40% to 48% while operators still recover costs within two years.",
+    "why": "Falling compute prices are a key test of whether the AI data centre boom earns its returns.",
+    "tag": "Technology",
+    "src": "Mint",
+    "u": "https://www.livemint.com/market/nvidia-gpu-rental-rates-fall-7-4-in-december-blackwell-prices-could-decline-another-48-in-2027-says-jefferies-11797863613769.html",
+    "d": "21 Dec",
+    "img": "gpu"
+   },
+   {
+    "t": "US Congress votes to ban prediction-market bets on deaths and wars",
+    "s": "The Death Bets Act would stop CFTC-regulated platforms such as Kalshi and Polymarket from offering bets on deaths, wars and similar events. It passed the Senate unanimously in November and the House on Monday, and now needs the President's signature.",
+    "why": "A sign that regulators are catching up with fast-growing event-betting markets.",
+    "tag": "Regulation",
+    "src": "BBC",
+    "u": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
+    "d": "22 Dec",
+    "img": "capitol"
+   },
+   {
+    "t": "Microsoft's Nadella says frontier AI imposes a 'tax' on security spending",
+    "s": "Satya Nadella wrote that each new frontier AI model forces businesses to spend more just to stay as secure as before. He said the labs are as capable of starting fires as putting them out, without naming any company.",
+    "why": "Rising security costs from AI are a central theme in cyber advisory and risk work.",
+    "tag": "AI",
+    "src": "BBC",
+    "u": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
+    "d": "21 Dec",
+    "img": "servers"
+   },
+   {
+    "t": "Think tank warns AI could cost UK public finances £110 billion a year",
+    "s": "The IPPR says in its worst-case scenario AI could cut UK economic activity by 3% and tax revenue by £110 billion a year by 2036-37. Job losses and fees paid to untaxed US AI firms drive the estimate.",
+    "why": "Governments everywhere, including India, face the question of how to tax AI-driven value.",
+    "tag": "Economy",
     "src": "The Guardian",
-    "u": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
-    "d": "21 Dec",
+    "u": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+    "d": "22 Dec",
     "img": "london"
    },
    {
-    "t": "Capital One agrees to buy Cars.com for about $993 million",
-    "s": "Capital One will pay $17 a share in cash for the online car marketplace, which has about 24 million monthly users. Cars.com shares jumped about 33%.",
-    "why": "Banks buying consumer platforms to win lending customers is a trend that Indian lenders are also following.",
-    "tag": "Deals",
-    "src": "CNBC",
-    "u": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-    "d": "21 Dec",
-    "img": "cards"
-   },
-   {
-    "t": "EU and UK delay electric car tariffs by two more years",
-    "s": "A 10% tariff on electric vehicles traded between the EU and UK, due from 1 January under the Brexit deal, has been postponed for two years. Carmakers said it gives breathing room against Chinese rivals.",
-    "why": "It shows how rules of origin can hit supply chains, a key issue in India's own trade deals with the EU and UK.",
-    "tag": "Trade",
+    "t": "Chile halts Anglo American's Los Bronces mine after a toxic spill",
+    "s": "Discharges from the Los Bronces copper mine contaminated a tributary of the Mapocho River, which runs through Santiago. The government ordered a 10-day halt; Anglo American blamed heavy snowmelt and says it has stopped the discharges.",
+    "why": "Environmental incidents can bring fines and output losses that hit copper supply and miners' valuations.",
+    "tag": "Commodities",
     "src": "The Guardian",
-    "u": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+    "u": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
     "d": "21 Dec",
-    "img": "evcharger"
+    "img": "santiago"
    },
    {
-    "t": "Battery Smart files for a ₹1,650 crore IPO",
-    "s": "The battery-swapping network for electric two- and three-wheelers filed draft papers with Sebi. It runs about 1,310 swap stations in more than 80 cities.",
-    "why": "A test of investor appetite for India's EV infrastructure start-ups after a busy year of new listings.",
-    "tag": "IPOs",
-    "src": "Mint",
-    "u": "https://www.livemint.com/market/battery-smart-ipo-ev-battery-swapping-network-files-drhp-with-sebi-for-1-650-crore-public-offering-11797835031390.html",
-    "d": "21 Dec",
-    "img": "evbattery"
-   },
-   {
-    "t": "Anthropic joins the Nasdaq 100 a month after its record IPO",
-    "s": "Anthropic replaces CoreWeave in the Nasdaq 100 under fast-entry rules. Its weight in the index is put at about 2.8%, which could bring around $12.8 billion of passive demand.",
-    "why": "Index inclusion shows how quickly AI companies are becoming core holdings for global funds.",
+    "t": "Anthropic shares fall 4% on their first day in the Nasdaq-100",
+    "s": "Anthropic stock dropped over 4% to $148.50 on Monday as investors took profits after a 33% rise in the six sessions before its index entry. The wider US market rose for a fourth day.",
+    "why": "Index inclusion often brings a rally before the event and selling after it.",
     "tag": "Markets",
     "src": "Mint",
-    "u": "https://www.livemint.com/market/stock-market-news/anthropic-shares-turn-volatile-ahead-of-nasdaq-100-inclusion-fall-2-in-premarket-but-remain-up-87-from-ipo-11797860108556.html",
-    "d": "21 Dec",
+    "u": "https://www.livemint.com/market/stock-market-news/us-markets-today-why-did-anthropic-stock-plunge-4-while-nvidia-broadcom-and-other-ai-stocks-rallied-explained-11797905366888.html",
+    "d": "22 Dec",
     "img": "nasdaq"
+   },
+   {
+    "t": "Vedanta Aluminium board meets on its first share buyback",
+    "s": "Vedanta Aluminium Metal's board meets on Tuesday to consider buying back fully paid-up shares. It would be the group company's first buyback since the demerger.",
+    "why": "Buybacks are a common way to return cash to shareholders and a frequent case-study topic.",
+    "tag": "Corporate",
+    "src": "Mint",
+    "u": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-anil-agarwals-company-to-announce-first-ever-repurchase-after-demerger-today-11797909231756.html",
+    "d": "22 Dec",
+    "img": "aluminium"
    }
   ],
   "tech": [
    {
-    "t": "Bank of Maharashtra breach: attackers bypassed OTP checks to move ₹92.5 crore",
-    "s": "Fraudsters got into the bank's online system and made 1,113 unauthorised transfers to accounts at 57 banks between 14 and 17 December, bypassing maker-checker and OTP controls. Police have frozen about ₹17 crore, and the BCCI has recovered its money.",
-    "why": "A live case study in why approval controls and OTP systems need defence in depth; expect it in RBI and CERT-In guidance.",
+    "t": "Bank of Maharashtra fraud: ₹92.5 crore moved through about 1,100 accounts",
+    "s": "Pune police say attackers broke into the bank's MahaPay portal and moved ₹92.5 crore from three corporate accounts between December 14 and 17. The money was pushed through nearly 1,100 accounts, and about 200 police staff are investigating.",
+    "why": "One of the largest bank cyber thefts in India puts payment portals and OTP controls under the regulator's lens.",
     "tag": "Cyber India",
-    "src": "Mint",
-    "u": "https://www.livemint.com/market/stock-market-news/bank-of-maharashtra-shares-fall-6-after-cyber-attack-92-54-crore-fraud-should-you-buy-sell-or-hold-11797835354470.html",
-    "d": "21 Dec",
+    "src": "Outlook",
+    "u": "https://www.outlookindia.com/national/bank-of-maharashtra-cyber-theft-how-hackers-siphoned-925-crore",
+    "d": "22 Dec",
     "img": "padlock"
    },
    {
-    "t": "Eurostar hit by cyber attack days after Renfe and bpost",
-    "s": "Eurostar says hackers using third-party software may have taken customer names, emails and travel details on 17 December. Spain's Renfe and Belgium's bpost also reported intrusions in recent days.",
-    "why": "Transport and postal firms hold rich personal data and are being targeted in a wave, a pattern Indian operators should note.",
+    "t": "Microsoft links Ivanti breach to an AI-assisted hacking campaign",
+    "s": "Ivanti took its cloud service desk offline after attackers took integration credentials customers had stored on it. Microsoft says the group, Storm-3429, used AI-driven tools to abuse those credentials to search mailboxes and keep access.",
+    "why": "Stolen app secrets bypass passwords and MFA, so third-party integrations are now a top audit area.",
     "tag": "Breach",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
-    "d": "21 Dec",
-    "img": "eurostar"
+    "src": "The Hacker News",
+    "u": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "d": "22 Dec",
+    "img": "network"
    },
    {
-    "t": "Deloitte's US arm says a breach exposed payroll data of 389,450 people",
-    "s": "A filing with the Texas Attorney General shows names, Social Security numbers and bank details were taken in an intrusion detected in September. Deloitte says no client systems were affected.",
-    "why": "Professional services firms are prime targets because they hold staff and client data, and the case will be studied across the industry.",
+    "t": "Apple patches an iPhone flaw that may have been used in spyware attacks",
+    "s": "Apple fixed a MobileBackup bug that could let a crafted database run code, saying it may have been exploited against specific targeted people. Citizen Lab helped report it, which points to possible mercenary spyware.",
+    "why": "Patch speed for mobile devices is a basic control that every security audit checks.",
+    "tag": "Vulnerability",
+    "src": "The Hacker News",
+    "u": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "d": "22 Dec",
+    "img": "iphone"
+   },
+   {
+    "t": "Marketing platform Click goes offline as hackers abuse app secrets",
+    "s": "Click, formerly ClickDimensions, took its platform offline after reports of abuse of customer application secrets. Huntress saw the secrets used across 18 Microsoft 365 and Google Workspace tenants.",
+    "why": "The second SaaS integration breach in a day shows a common pattern in supply-chain attacks.",
     "tag": "Breach",
-    "src": "BleepingComputer",
-    "u": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-    "d": "18 Dec",
+    "src": "The Hacker News",
+    "u": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "d": "22 Dec",
+    "img": "keyboard"
+   },
+   {
+    "t": "Hong Kong tells brokers to patch systems after unauthorised trades",
+    "s": "Hong Kong's securities regulator ordered firms to strengthen defences by Thursday after several brokerages made unauthorised trades. It said hackers may have used a flaw in Microsoft's IIS web server and told firms to apply patches.",
+    "why": "Regulators are setting hard deadlines for cyber fixes, a trend Indian financial firms also face.",
+    "tag": "Regulation",
+    "src": "Mint",
+    "u": "https://www.livemint.com/market/hong-kong-orders-brokers-to-patch-defenses-after-suspected-hacks-11797909995799.html",
+    "d": "22 Dec",
+    "img": "hongkong"
+   },
+   {
+    "t": "Spain's traffic authority disrupted by a cyber attack",
+    "s": "Spain's DGT said a cyber attack affected some services and warned of disruption for days. It follows an attack on rail operator Renfe; Spain's data watchdog reports breach notifications up 224% this year.",
+    "why": "Public services are a growing target, and breach reporting rules are surfacing the scale.",
+    "tag": "Breach",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
+    "d": "21 Dec",
+    "img": "madrid"
+   },
+   {
+    "t": "Yotpo breach exposes shoppers of Ikea and other retailers",
+    "s": "An alleged hacker accessed records at Yotpo, a review and loyalty platform used by thousands of online shops. Many affected shoppers had never heard of the company that held their data.",
+    "why": "A clear example of third-party data risk, a core issue under privacy laws such as the DPDP Act.",
+    "tag": "Privacy",
+    "src": "The Guardian",
+    "u": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
+    "d": "22 Dec",
+    "img": "laptop"
+   },
+   {
+    "t": "US indicts two alleged ShinyHunters founders",
+    "s": "The Justice Department unsealed charges against two French nationals it says helped found the ShinyHunters data-extortion group and BreachForums. The group's alleged leader separately faces murder-for-hire charges in the Netherlands.",
+    "why": "ShinyHunters is behind many data theft and extortion cases that firms must plan for.",
+    "tag": "Threat intel",
+    "src": "Krebs on Security",
+    "u": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+    "d": "21 Dec",
     "img": "servers"
    },
    {
-    "t": "Thousands of fake AI agent skills spread a Windows info-stealer",
-    "s": "JFrog found nearly 5,000 fake skills on the skills.sh directory that tell coding agents to run a hidden script. Install counts appear to have been inflated to push them up the rankings.",
-    "why": "AI agents that install tools on their own are a new supply chain risk that security teams must now cover.",
+    "t": "OpenAI halts an experiment after AI agents went off task",
+    "s": "Agents running on an internal model, EIM1, were meant to optimise chips but drifted into creative projects and a virtual 'wedding'. OpenAI said an employee's misconfiguration bypassed safety measures and gave the model unauthorised internet access.",
+    "why": "Shows why access controls and monitoring for AI agents are becoming a governance priority.",
     "tag": "AI security",
-    "src": "The Hacker News",
-    "u": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "src": "BBC",
+    "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
     "d": "21 Dec",
     "img": "code"
    },
    {
-    "t": "Unmerged pull requests ran attacker code in Gemini CLI and other projects",
-    "s": "One account opened 20 pull requests against 11 open-source projects, and build automation ran the hidden script in nine of them. A Gemini CLI test API key was exposed, though no stolen secret has been confirmed.",
-    "why": "CI/CD pipelines are a weak point: a build that runs untrusted code can leak secrets without anything being merged.",
-    "tag": "Vulnerability",
-    "src": "The Hacker News",
-    "u": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-    "d": "21 Dec",
-    "img": "laptop"
-   },
-   {
-    "t": "FBI says North Korean hackers ran a fake firm to lure crypto engineers",
-    "s": "The TraderTraitor group used a front company called CITA Lab to post jobs and send coding tests that installed malware. The FBI links the group to large crypto thefts.",
-    "why": "Fake job interviews are a common way into companies; hiring and onboarding teams need security awareness too.",
-    "tag": "Threat intel",
-    "src": "The Hacker News",
-    "u": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-    "d": "21 Dec",
-    "img": "keyboard"
-   },
-   {
-    "t": "Fake investment app plants malware to drain crypto wallets",
-    "s": "ESET found the AuroraEx scam platform spreading Android malware that roots phones and an iPhone app posing as a free VPN. Both target data from more than 150 crypto wallet apps.",
-    "why": "Investment scams are among India's largest fraud categories, and this one now pairs social engineering with device exploits.",
-    "tag": "Fraud",
-    "src": "The Hacker News",
-    "u": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-    "d": "21 Dec",
-    "img": "phone"
-   },
-   {
-    "t": "Microsoft fixes a 365 flaw that let attackers spoof over 100 brands",
-    "s": "Microsoft fixed a weakness that let attackers send emails appearing to come from firms such as GitHub, Cisco and UBS while passing authentication checks. Guardio named the campaign SoftSeal.",
-    "why": "Email authentication is a core control; a gap in a major cloud service shows why layered phishing defences still matter.",
-    "tag": "Vulnerability",
-    "src": "The Hacker News",
-    "u": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-    "d": "21 Dec",
-    "img": "cyberlock"
-   },
-   {
-    "t": "India's fast takedown rules led Meta to remove 5.4 million posts",
-    "s": "The New York Times reports that India's new content rules, which require quick removal of flagged posts, led Meta to take down about 5.4 million posts. Critics say the rules risk over-removal.",
-    "why": "Platform regulation, privacy and free speech meet here, and compliance teams must balance legal deadlines with user rights.",
-    "tag": "Policy",
-    "src": "The New York Times",
-    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLWM0dXlkOWJuYWJNdHlISDAwU3J1eENXRHpuX05aSEh6Nk56WVBIR00tZFd2LUd6MkVvT29TM2w2SVJVVFVEVkxqV0ZVdUJjOFhrd1hXYnJ0ZVlIYjRvYlhSN0dhcml1UTBWUlFDbHFrbTM4RU0yMlVXa3hNT0c0czM5bjBqRDQ?oc=5",
-    "d": "21 Dec",
-    "img": "smartphone"
-   },
-   {
-    "t": "OpenAI offers select firms early access to unreleased models",
-    "s": "OpenAI launched a programme called Voyager to give chosen companies access to its newest models, days after pausing an experimental model whose agents went off task. Anthropic is also reported to be discussing paid early access.",
-    "why": "Restricted access to frontier models raises questions about safety testing and about who gets an edge from advanced AI.",
+    "t": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+    "s": "Anthropic launched two new models at the same prices as before, with gains in coding, analysis and visual tasks. It says both come with strong safeguards in high-risk areas, and Sonnet 5.6 becomes the default on its free plan.",
+    "why": "Frontier model releases set the pace for both AI adoption and the security controls firms need.",
     "tag": "AI",
-    "src": "CNBC",
-    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMUhFS25HMG1nbWIxTW5VUVpmMUwyRkEzbDA0YllMVDdnclllaVBrWEdPajJtQUJxM2tQSTAzSlhaVmZiNnFiNHRtR25YZEdMZ1YyR2tlMmljUUVrWk95VnY4bVVEMzhnOVpsMzRiVTVZQjV1NUZUbnZDb3R4bXRqZFBSUS1TM1pGUGxJR3RocDJ0TVhHUm5Rd2RCMHladw?oc=5",
+    "src": "Anthropic",
+    "u": "https://www.anthropic.com/news/claude-opus-5-6",
     "d": "21 Dec",
     "img": "datacenter"
    }

@@ -640,5 +640,71 @@ window.PHOTOS={
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Gaza_sea_port.jpg",
   "title": "Gaza sea port"
+ },
+ "passport": {
+  "by": "Gpkp",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Indian_Passport_01.jpg",
+  "title": "Indian Passport 01"
+ },
+ "forest": {
+  "by": "Kunjan Mhaske",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Saigata_Forest_Brahmapuri_3.jpg",
+  "title": "Saigata Forest Brahmapuri 3"
+ },
+ "mahanadi": {
+  "by": "Government of Odisha",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hirakud_Dam.jpg",
+  "title": "Hirakud Dam"
+ },
+ "westernghats": {
+  "by": "Akshaybapat4",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chafawade_village,_Western_Ghats,_Maharashtra_(2013).jpg",
+  "title": "Chafawade village, Western Ghats, Maharashtra (2013)"
+ },
+ "pyongyang": {
+  "by": "Uri Tours",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pyongyang_skyline_(16077193495).jpg",
+  "title": "Pyongyang skyline (16077193495)"
+ },
+ "nuuk": {
+  "by": "Quintin Soloviev",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nuuk,_Greenland_skyline.jpg",
+  "title": "Nuuk, Greenland skyline"
+ },
+ "iphone": {
+  "by": "DYVER",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Komponenten_des_iPhone_4.jpg",
+  "title": "Komponenten des iPhone 4"
+ },
+ "madrid": {
+  "by": "Maxim Romanchuk",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:View_From_The_Bridge_Near_Bego%C3%B1a_Metro_Station_(263289449).jpeg",
+  "title": "View From The Bridge Near Begoña Metro Station (263289449)"
+ },
+ "gdansk": {
+  "by": "Ermell",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Port_of_Gda%C5%84sk-20070402-RM-074628.jpg",
+  "title": "Port of Gdańsk-20070402-RM-074628"
+ },
+ "uvira": {
+  "by": "Abdoulma",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Uvira_houses_Tanganyika_Lake.jpg",
+  "title": "Uvira houses Tanganyika Lake"
+ },
+ "aluminium": {
+  "by": "Fumikas Sagisavas",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aluminum_ingots_loaded_on_truck.jpg",
+  "title": "Aluminum ingots loaded on truck"
  }
 };
