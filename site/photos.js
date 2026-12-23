@@ -814,5 +814,71 @@ window.PHOTOS={
   "lic": "CC BY-SA 2.0 fr",
   "page": "https://commons.wikimedia.org/wiki/File:Petrol_pump_mp3h0355.jpg",
   "title": "Petrol pump mp3h0355"
+ },
+ "solarroof": {
+  "by": "Biswarup Ganguly",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Solar_Panel_Mounted_Main_Auditorium_Lower_Rooftop_-_Convention_Centre_Complex_-_Science_City_-_Calcutta_1996-10-11_867.JPG",
+  "title": "Solar Panel Mounted Main Auditorium Lower Rooftop - Convention Centre Complex - Science City - Calcutta 1996-10-11 867"
+ },
+ "borderroad": {
+  "by": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Darcha_Padum_Road_Below_Shinku_La_Lahaul_Oct22_A7C_03533.jpg",
+  "title": "Darcha Padum Road Below Shinku La Lahaul Oct22 A7C 03533"
+ },
+ "ankur": {
+  "by": "Anirvan Shukla",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:HAL_HTT-40_model.JPG",
+  "title": "HAL HTT-40 model"
+ },
+ "ebus": {
+  "by": "Kool Nerd 123",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:DMRC_Electric_Feeder_Bus_-_Side_view.jpg",
+  "title": "DMRC Electric Feeder Bus - Side view"
+ },
+ "beijing": {
+  "by": "N509FZ",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907074131).jpg",
+  "title": "Skyline of Beijing CBD from the southeast (20210907074131)"
+ },
+ "damascus": {
+  "by": "Wesamt",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kafarsouseh_Skyline.jpg",
+  "title": "Kafarsouseh Skyline"
+ },
+ "kabul": {
+  "by": "Unknown",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kabul_Skyline.jpg",
+  "title": "Kabul Skyline"
+ },
+ "puno": {
+  "by": "Omar Vega Ramos",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vista_de_la_ciudad_de_Puno_y_el_lago_Titicaca_15.jpg",
+  "title": "Vista de la ciudad de Puno y el lago Titicaca 15"
+ },
+ "nairobi": {
+  "by": "Cynthia Omondi",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Nairobi_05.jpg",
+  "title": "Skyline of Nairobi 05"
+ },
+ "lngcarrier": {
+  "by": "Gordon Leggett",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2023-05-20_01_LNG_tanker,_GULF_ENERGY_-_IMO_7390143.jpg",
+  "title": "2023-05-20 01 LNG tanker, GULF ENERGY - IMO 7390143"
+ },
+ "delhicolony": {
+  "by": "Sasha India",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sasha_India,_View_from_rooftop_in_Majnu-ka-tilla.jpg",
+  "title": "Sasha India, View from rooftop in Majnu-ka-tilla"
  }
 };
