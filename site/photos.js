@@ -766,5 +766,53 @@ window.PHOTOS={
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Wireless_router,_internal_components_(LevelOne_WBR-6002).jpg",
   "title": "Wireless router, internal components (LevelOne WBR-6002)"
+ },
+ "madrashc": {
+  "by": "Suresh Babunair",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Madras_high_court,_chennai_-_panoramio.jpg",
+  "title": "Madras high court, chennai - panoramio"
+ },
+ "sharavathi": {
+  "by": "Unknown",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Linganamakki_dam.jpg",
+  "title": "Linganamakki dam"
+ },
+ "colombo": {
+  "by": "T Chamika",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Colombo_skyline_2024.jpg",
+  "title": "Colombo skyline 2024"
+ },
+ "sanaa": {
+  "by": "Matt May",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_City_Sana%27a_skyline.jpg",
+  "title": "Old City Sana'a skyline"
+ },
+ "pacific": {
+  "by": "ISS Expedition 34 Crew Image Science & Analysis Laboratory, NASA Johnson Space C",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:ISS034E016601_-_Stratocumulus_Clouds_-_Pacific_Ocean.jpg",
+  "title": "ISS034E016601 - Stratocumulus Clouds - Pacific Ocean"
+ },
+ "electronicscity": {
+  "by": "Ramesh NG from Bangalore, INDIA",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wipro_Electronic_City_Campus_(13945543164).jpg",
+  "title": "Wipro Electronic City Campus (13945543164)"
+ },
+ "starship": {
+  "by": "Steve Jurvetson",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_before_IFT-5.jpg",
+  "title": "SpaceX Starship before IFT-5"
+ },
+ "fuelnozzle": {
+  "by": "Rama",
+  "lic": "CC BY-SA 2.0 fr",
+  "page": "https://commons.wikimedia.org/wiki/File:Petrol_pump_mp3h0355.jpg",
+  "title": "Petrol pump mp3h0355"
  }
 };
