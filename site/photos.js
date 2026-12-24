@@ -880,5 +880,53 @@ window.PHOTOS={
   "lic": "CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Sasha_India,_View_from_rooftop_in_Majnu-ka-tilla.jpg",
   "title": "Sasha India, View from rooftop in Majnu-ka-tilla"
+ },
+ "nuclearplant": {
+  "by": "Reetesh Chaurasia",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kudankulam_Nuclear_Power_Plant_Unit_1_and_2.jpg",
+  "title": "Kudankulam Nuclear Power Plant Unit 1 and 2"
+ },
+ "appleorchard": {
+  "by": "Ashish Gupta from Noida, India",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Apple_orchards_in_Kotgarh_(21487239943).jpg",
+  "title": "Apple orchards in Kotgarh (21487239943)"
+ },
+ "manhole": {
+  "by": "Matti Blume",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Manhole_cover,_Berlin_(IMG_20190806_094407).jpg",
+  "title": "Manhole cover, Berlin (IMG 20190806 094407)"
+ },
+ "nubra": {
+  "by": "Lianguanlun",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sand_dunes_and_poplars_Nubra_Valley_Ladakh.jpg",
+  "title": "Sand dunes and poplars Nubra Valley Ladakh"
+ },
+ "yokohama": {
+  "by": "Tokumeigakarinoaoshima",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NISSAN_GLOBAL_HEADQUARTERS_(1).jpg",
+  "title": "NISSAN GLOBAL HEADQUARTERS (1)"
+ },
+ "powerlines": {
+  "by": "Ali Rizvi",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Transmission_Tower,_Kalindi_Kunj_-_panoramio.jpg",
+  "title": "Transmission Tower, Kalindi Kunj - panoramio"
+ },
+ "petronas": {
+  "by": "James Kerwin from Tbilisi",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Twins_SE_Asia_2019_(49171985716).jpg",
+  "title": "The Twins SE Asia 2019 (49171985716)"
+ },
+ "satdish": {
+  "by": "Biswarup Ganguly",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Satellite_Dish_Antenna_With_Overclouded_Sky_-_Nalban_Waterbody_-_Kolkata_2018-05-02_0328.JPG",
+  "title": "Satellite Dish Antenna With Overclouded Sky - Nalban Waterbody - Kolkata 2018-05-02 0328"
  }
 };
