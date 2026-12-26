@@ -928,5 +928,53 @@ window.PHOTOS={
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Satellite_Dish_Antenna_With_Overclouded_Sky_-_Nalban_Waterbody_-_Kolkata_2018-05-02_0328.JPG",
   "title": "Satellite Dish Antenna With Overclouded Sky - Nalban Waterbody - Kolkata 2018-05-02 0328"
+ },
+ "boi": {
+  "by": "DesiBoy101",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bank_of_India,_Mumbai_main_branch_as_viewed_from_right_side.jpg",
+  "title": "Bank of India, Mumbai main branch as viewed from right side"
+ },
+ "khartoum": {
+  "by": "AbhiSuryawanshi",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Khartoum_aerial_view_from_Corinthia_Hotel.JPG",
+  "title": "Khartoum aerial view from Corinthia Hotel"
+ },
+ "laguardia": {
+  "by": "Nielsoncaetanosalmeron",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Delta_Airbus_A321_LaGuardia_Airport_May_2026.jpg",
+  "title": "Delta Airbus A321 LaGuardia Airport May 2026"
+ },
+ "smartglasses": {
+  "by": "CCadio",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg",
+  "title": "Ray-Ban Meta Gen 1 smart glasses with charging case"
+ },
+ "tobacco": {
+  "by": "Antonio Kless",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bonus_Cigarettes.jpg",
+  "title": "Bonus Cigarettes"
+ },
+ "dollars": {
+  "by": "Milad Mosapoor",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:US_Dollar_banknotes_I.jpg",
+  "title": "US Dollar banknotes I"
+ },
+ "printer": {
+  "by": "Shixart1985",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Servicing_the_old_office_printer.jpg",
+  "title": "Servicing the old office printer"
+ },
+ "kinshasa": {
+  "by": "Karin Lakeman",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2010-03-07-Kinshasa_depuis_Brazzaville.jpg",
+  "title": "2010-03-07-Kinshasa depuis Brazzaville"
  }
 };
