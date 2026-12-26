@@ -976,5 +976,41 @@ window.PHOTOS={
   "lic": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:2010-03-07-Kinshasa_depuis_Brazzaville.jpg",
   "title": "2010-03-07-Kinshasa depuis Brazzaville"
+ },
+ "helsinki": {
+  "by": "JIP",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Helsinki_as_seen_from_the_Erottaja_fire_station.jpg",
+  "title": "Skyline of Helsinki as seen from the Erottaja fire station"
+ },
+ "interpol": {
+  "by": "Massimiliano Mariani",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ICPO-Interpol_Lione.JPG",
+  "title": "ICPO-Interpol Lione"
+ },
+ "islamabad": {
+  "by": "Shahzada Hatim",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Faisal_Mosque_and_hazy_Islamabad_skyline.jpg",
+  "title": "Faisal Mosque and hazy Islamabad skyline"
+ },
+ "nse": {
+  "by": "312user",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Stock_Exchange.jpg",
+  "title": "National Stock Exchange"
+ },
+ "tollplaza": {
+  "by": "TeshTesh",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Road_Toll_Plaza_National_Highway_11_India_March_2015.jpg",
+  "title": "Road Toll Plaza National Highway 11 India March 2015"
+ },
+ "lakechad": {
+  "by": "Axelspace Corporation",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lake_Chad_by_Hodoyoshi-1.jpg",
+  "title": "Lake Chad by Hodoyoshi-1"
  }
 };
