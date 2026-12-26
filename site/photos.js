@@ -1012,5 +1012,17 @@ window.PHOTOS={
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Lake_Chad_by_Hodoyoshi-1.jpg",
   "title": "Lake Chad by Hodoyoshi-1"
+ },
+ "vandebharat": {
+  "by": "খাঁ শুভেন্দু",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Howrah%E2%80%93Puri_Vande_Bharat_Express_at_Balasore_railway_station_1.jpg",
+  "title": "Howrah–Puri Vande Bharat Express at Balasore railway station 1"
+ },
+ "pune": {
+  "by": "Randy Breese",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Pune_city_as_seen_from_The_Westin_Koregaon_Park.jpg",
+  "title": "Skyline of Pune city as seen from The Westin Koregaon Park"
  }
 };
