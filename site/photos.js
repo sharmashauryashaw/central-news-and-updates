@@ -1048,5 +1048,29 @@ window.PHOTOS={
   "lic": "CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Bitcoin_on_Laptop_Keyboard.jpg",
   "title": "Bitcoin on Laptop Keyboard"
+ },
+ "tndrought": {
+  "by": "Thiyagu Ganesh",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pond_in_Porpanaikkottai.jpg",
+  "title": "Pond in Porpanaikkottai"
+ },
+ "charminar": {
+  "by": "TheAafi",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Charminar,_Hyderabad,_11-12-2022.jpg",
+  "title": "Charminar, Hyderabad, 11-12-2022"
+ },
+ "vodafone": {
+  "by": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kalverstraat_Vodafone_store,_Amsterdam_(2021)_02.jpg",
+  "title": "Kalverstraat Vodafone store, Amsterdam (2021) 02"
+ },
+ "yaounde": {
+  "by": "Kateregga1",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Views_of_Yaounde_Cameroon_03.jpg",
+  "title": "Views of Yaounde Cameroon 03"
  }
 };

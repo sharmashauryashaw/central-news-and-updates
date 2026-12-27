@@ -1,10 +1,30 @@
 window.NEWS={
- "updated": "2026-12-27 20:37 IST",
+ "updated": "2026-12-27 21:20 IST",
  "edition": "Sunday, 27 December 2026",
- "headline": "Nifty enters the last week of 2026 at 25,280, down 1.7%",
- "standfirst": "Oil has eased to about $88 a barrel, but the rupee is weaker at around 92.9 to the dollar. Fed minutes are due on Wednesday, and markets expect another US rate rise in January.",
+ "headline": "Nifty slips to 25,280 as foreign investors keep selling",
+ "standfirst": "Foreign investors sold ₹13,805 crore of Indian shares last week, and domestic funds bought nearly as much. Fed minutes are due on Wednesday, and markets expect another US rate rise in January.",
  "sections": {
   "india": [
+   {
+    "t": "Lok Sabha to debate tribal rights on Monday, the only item listed",
+    "s": "The government agreed to the discussion after opposition protests disrupted the first two days of the Winter Session. The BJP has issued a three-line whip telling its members to attend all day. Tribal Affairs Minister Jual Oram will reply.",
+    "why": "Land and forest rights affect mining, power and road projects, so any new commitment would matter to business too.",
+    "tag": "Politics",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-debate-on-tribal-rights/article71862146.ece",
+    "d": "27 Dec",
+    "img": "parliament"
+   },
+   {
+    "t": "Record Himalayan snow and rain leave at least 10 dead",
+    "s": "More than a dozen avalanches and landslides have been reported in the western Himalayas. The Jammu-Srinagar highway is disrupted and Srinagar flights were cancelled. Railways ran special trains between Srinagar and Katra to move stranded passengers.",
+    "why": "When road and air links failed together, the new rail line became the backup, a good example of resilience.",
+    "tag": "Weather",
+    "src": "BBC",
+    "u": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+    "d": "27 Dec",
+    "img": "srinagar"
+   },
    {
     "t": "Mine regulator is short of inspectors, MPs warn after Bengal blast",
     "s": "A parliamentary panel says vacancies at the mine safety regulator reduce how often and how well mines are inspected. The Chinakuri explosion on December 13 killed at least 42 people. Around 20 workers are still feared trapped as the rescue enters its 14th day.",
@@ -14,35 +34,6 @@ window.NEWS={
     "u": "https://www.thehindu.com/news/national/west-bengal/parliamentary-panel-warns-about-dgms-staff-shortage-two-weeks-after-chinakuri-mine-blast/article71861388.ece",
     "d": "27 Dec",
     "img": "mine"
-   },
-   {
-    "t": "Kashmir cut off for a second day by heaviest snow in a decade",
-    "s": "Srinagar had its heaviest one-day snowfall in more than ten years, close to a foot in places. Flights were cancelled until at least 11 am on Sunday and the highway to Jammu was closed. Power was cut in many areas.",
-    "why": "Kashmir depends on one main highway and one main airport, a clear example of weak backup routes.",
-    "tag": "Weather",
-    "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/jammu-and-kashmir/srinagar-snowfall-highest-in-20-years-flight-disruptions-safety/article71861258.ece",
-    "d": "27 Dec",
-    "img": "srinagar"
-   },
-   {
-    "t": "Meghalaya mine blast: families question where bodies were kept",
-    "s": "Assam officials say the bodies of at least 10 miners have been brought home. One family says they were found in a godown almost four hours from the site. Meghalaya police have not confirmed a toll and have set up a special investigation team.",
-    "why": "Two states are giving different pictures of the same disaster, which shows why early incident reporting matters.",
-    "tag": "Safety",
-    "src": "The Indian Express",
-    "u": "https://indianexpress.com/article/india/assam-family-mourns-miner-killed-in-meghalaya-blast-11022165/",
-    "d": "27 Dec"
-   },
-   {
-    "t": "Ten pilgrims die in crash on the Bengaluru-Mysuru highway",
-    "s": "Three children were among the dead when an SUV hit a divider near Bidadi at about 1.30 am on Sunday. The group was returning from Tirupati. Police suspect the driver was speeding and may have fallen asleep.",
-    "why": "Night driving and fatigue remain a large and preventable part of India's road safety problem.",
-    "tag": "Safety",
-    "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/karnataka/nine-killed-as-car-with-two-families-returning-from-tirupati-crashes-on-bengalurumysuru-highway/article71861260.ece",
-    "d": "27 Dec",
-    "img": "highway"
    },
    {
     "t": "PM says India is now free of Maoist violence",
@@ -55,14 +46,23 @@ window.NEWS={
     "img": "bastar"
    },
    {
-    "t": "Congress alleges Bihar voters are also registered in Uttar Pradesh",
-    "s": "The party cited a media report on rising voter numbers in 20 Uttar Pradesh seats near the Bihar border. It accused the BJP and the Election Commission of collusion and asked for an impartial inquiry. These are allegations and have not been proved.",
-    "why": "Duplicate records are a data quality problem as well as a political one, and public trust depends on how they are checked.",
-    "tag": "Politics",
+    "t": "Tamil Nadu declares 24 of its 38 districts drought-hit",
+    "s": "The northeast monsoon normally brings about half of the state's yearly rain. By December 26 it had delivered 31 cm against an expected 44 cm, a shortfall of 29%.",
+    "why": "Weak rain hits farm incomes first, then food prices and city water supply.",
+    "tag": "Climate",
     "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/one-voter-multiple-elections-congress-slams-bjp-ec-collusion-says-bihar-voters-listed-in-up-as-well/article71861371.ece",
+    "u": "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece",
     "d": "27 Dec",
-    "img": "evm"
+    "img": "tndrought"
+   },
+   {
+    "t": "Meghalaya mine blast: families question where bodies were kept",
+    "s": "Assam officials say the bodies of at least 10 miners have been brought home. One family says they were found in a godown almost four hours from the site. Meghalaya police have not confirmed a toll and have set up a special investigation team.",
+    "why": "Two states are giving different pictures of the same disaster, which shows why early incident reporting matters.",
+    "tag": "Safety",
+    "src": "The Indian Express",
+    "u": "https://indianexpress.com/article/india/assam-family-mourns-miner-killed-in-meghalaya-blast-11022165/",
+    "d": "27 Dec"
    },
    {
     "t": "Delhi's unauthorised colonies get legal protection until 2030",
@@ -75,6 +75,16 @@ window.NEWS={
     "img": "delhicolony"
    },
    {
+    "t": "Hyderabad's cybercrime cases jump 47% in a year",
+    "s": "City police recorded 5,484 cybercrime cases in 2026, up from 3,735 in 2025. Overall crime rose 7% to 40,885 cases, and crimes against women rose 19%.",
+    "why": "Cybercrime is growing far faster than other crime, which shapes demand for both police skills and company controls.",
+    "tag": "Safety",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/telangana/cybercrime-cases-rise-47-and-ndps-cases-increase-39-drug-seizures-show-a-shift-in-the-quantities-of-substances-recovered-while-road-accident-deaths-fall-16/article71861511.ece",
+    "d": "27 Dec",
+    "img": "charminar"
+   },
+   {
     "t": "Campus hiring slows across Tamil Nadu's engineering colleges",
     "s": "Experts say only 15 to 20 of the state's 650-plus engineering colleges attract more than 500 companies. Mid-tier and smaller colleges are hit hardest. AI is one reason firms expect to need fewer new graduates.",
     "why": "It is a useful view of the entry-level job market, and of how employers are betting on AI before it is proven.",
@@ -85,30 +95,30 @@ window.NEWS={
     "img": "electronicscity"
    },
    {
-    "t": "Railways ends 2026 with 170 Vande Bharat services",
-    "s": "That includes six sleeper services, which carried over 6.3 lakh passengers between January 22 and November 30. The year also brought more Amrit Bharat trains, wider use of the Kavach safety system and progress on the bullet train.",
-    "why": "Sleeper trains running above 100% occupancy suggest demand is ahead of supply on premium routes.",
-    "tag": "Transport",
-    "src": "The Indian Express",
-    "u": "https://indianexpress.com/article/india/indian-railways-2026-vande-bharat-bullet-train-kavach-11022424/",
-    "d": "27 Dec",
-    "img": "vandebharat"
-   },
-   {
-    "t": "Easy doorstep loans leave many Odisha women deep in debt",
-    "s": "Some borrowers owe several microfinance firms and private moneylenders at once, and take new loans to repay old ones. Nearly 65% of the state's gram panchayats have no bank branch. Activists blame weak regulation and harsh recovery methods.",
-    "why": "It shows the risk when access to credit grows faster than checks on what borrowers can repay.",
-    "tag": "Economy",
+    "t": "Congress alleges Bihar voters are also registered in Uttar Pradesh",
+    "s": "The party cited a media report on rising voter numbers in 20 Uttar Pradesh seats near the Bihar border. It accused the BJP and the Election Commission of collusion and asked for an impartial inquiry. These are allegations and have not been proved.",
+    "why": "Duplicate records are a data quality problem as well as a political one, and public trust depends on how they are checked.",
+    "tag": "Politics",
     "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/odisha/easy-loans-endless-debt/article71845101.ece",
+    "u": "https://www.thehindu.com/news/national/one-voter-multiple-elections-congress-slams-bjp-ec-collusion-says-bihar-voters-listed-in-up-as-well/article71861371.ece",
     "d": "27 Dec",
-    "img": "rupee"
+    "img": "evm"
    }
   ],
   "world": [
    {
+    "t": "Hasina faces immediate arrest if she returns to Bangladesh on Monday",
+    "s": "The chief prosecutor gave the warning a day before her planned crossing from India at Benapole. The former prime minister, who faces a death sentence, says she is determined to go home. Security at the border has been stepped up.",
+    "why": "India has hosted her since 2024, so the outcome will affect ties with Dhaka and trade through the busiest land crossing.",
+    "tag": "Diplomacy",
+    "src": "The Guardian",
+    "u": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+    "d": "27 Dec",
+    "img": "dhaka"
+   },
+   {
     "t": "Israel kills Hezbollah's military chief as Beirut airport shuts",
-    "s": "Bilal Abu Issa died in an air strike south of Beirut, and Hezbollah confirmed his death. Separately, flights at Beirut airport are suspended until midday on Monday because Hezbollah protesters have blocked the roads. The group opposes a government move to disarm it.",
+    "s": "Bilal Abu Issa died in an air strike south of Beirut, and Hezbollah confirmed his death. Israel has since launched strikes on the Bekaa Valley in the east. Flights at Beirut airport are suspended until midday on Monday because protesters blocked the roads.",
     "why": "A wider conflict would put more pressure on oil prices and on Indians working in the region.",
     "tag": "Conflict",
     "src": "BBC",
@@ -117,14 +127,14 @@ window.NEWS={
     "img": "beirut"
    },
    {
-    "t": "Border on alert as Hasina plans to return to Bangladesh on Monday",
-    "s": "Bangladesh has put up checkposts, bunkers and drones around Benapole. Its clearing agents have suspended trade there for two days. The Indian side at Petrapole was still working on Saturday, with extra barriers in place.",
-    "why": "About 60% of the two countries' land trade is said to use this crossing, so a long closure would hurt exporters.",
-    "tag": "Diplomacy",
-    "src": "The Indian Express",
-    "u": "https://indianexpress.com/article/india/benapole-petrapole-border-point-braces-for-sheikh-hasina-return-11022218/",
+    "t": "At least 27 sailors killed as Iran war hits Hormuz shipping",
+    "s": "The count covers the period since the US-Israeli war on Iran began. Vessels in the strait are still coming under attack. Oman is tracking oil spills and pollution from damaged ships along its coast.",
+    "why": "Many Indian sailors and much of India's oil pass through this route, so risk here feeds into freight, insurance and fuel costs.",
+    "tag": "Conflict",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz",
     "d": "27 Dec",
-    "img": "dhaka"
+    "img": "tanker"
    },
    {
     "t": "Missile debris kills two in Riyadh; Indians among 24 injured",
@@ -157,6 +167,16 @@ window.NEWS={
     "img": "telaviv"
    },
    {
+    "t": "Kabul calls Pakistan's demands unacceptable but stays in talks",
+    "s": "Foreign Minister Amir Khan Muttaqi told Al Jazeera that he welcomes mediation by Qatar, Turkey and Saudi Arabia. Days earlier, Afghan officials said Pakistani attacks killed at least 12 people. Pakistan said 19 fighters died.",
+    "why": "A long conflict on this border affects regional trade routes and India's own security planning.",
+    "tag": "Diplomacy",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable",
+    "d": "27 Dec",
+    "img": "kabul"
+   },
+   {
     "t": "Poland says a Russian drone crossed into its airspace",
     "s": "The military believes it came down south of Hrubieszow, near Ukraine. Early findings suggest Ukrainian signal jamming pushed it off course. Finland is also investigating a suspected violation by a Russian military plane on Friday.",
     "why": "Even accidental crossings into NATO countries raise the risk of a wrong response.",
@@ -167,24 +187,14 @@ window.NEWS={
     "img": "warsaw"
    },
    {
-    "t": "Dominican Republic seizes diesel bound for Cuba with US help",
-    "s": "Officials took 10 containers holding about 265,740 litres from a ship at the port of Haina. The US has blocked nearly all oil imports into Cuba since January. The island faces severe fuel shortages and long blackouts.",
-    "why": "It shows how sanctions pressure can reach shipping firms and ports in other countries.",
-    "tag": "Trade",
-    "src": "Al Jazeera",
-    "u": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment",
+    "t": "Crowd crush before a concert in Cameroon kills at least 21",
+    "s": "Another 31 people were injured on Saturday night at the entrance to a military stadium in Yaoundé. About 15,000 people were expected, but more turned up. The authorities have opened an investigation.",
+    "why": "Narrow gates and slow ticket checks are known risks, so this is a failure of planning as much as of crowd behaviour.",
+    "tag": "Safety",
+    "src": "BBC",
+    "u": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
     "d": "27 Dec",
-    "img": "havana"
-   },
-   {
-    "t": "Pakistan closes Al Jazeera's Islamabad bureau",
-    "s": "The government cites missing paperwork. The closure followed official anger over the network's coverage of a separatist attack on the Reko Diq mining project, in which eight people were killed. Al Jazeera wants the decision reversed.",
-    "why": "Less independent reporting makes it harder to judge security and investment risk next door.",
-    "tag": "Media",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-    "d": "26 Dec",
-    "img": "islamabad"
+    "img": "yaounde"
    },
    {
     "t": "El Niño rains kill at least 17 in Ecuador as Peru's toll rises",
@@ -195,27 +205,17 @@ window.NEWS={
     "u": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
     "d": "26 Dec",
     "img": "puno"
-   },
-   {
-    "t": "Crush at a Christmas food handout in Nigeria kills 21",
-    "s": "Thousands had gathered at the Bauchi state government house on Saturday. At least 19 people died in two similar crushes in Calabar a day earlier. Amnesty International partly blames rising poverty and food prices.",
-    "why": "It is a stark sign of how inflation can turn into a public safety problem.",
-    "tag": "Economy",
-    "src": "BBC",
-    "u": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
-    "d": "26 Dec",
-    "img": "abuja"
    }
   ],
   "business": [
    {
-    "t": "Nifty starts the last week of 2026 after a 1.7% fall",
-    "s": "The index closed at 25,280 on Thursday, near the week's low. An Economic Times market column expects a subdued start on Monday and sees 25,000 as the level to watch. Brent crude fell about 3% on Thursday to around $88 a barrel.",
-    "why": "Cheaper oil helps India's import bill, so the fall in shares needs another explanation. That is a good discussion point.",
+    "t": "Foreign investors sold ₹13,805 crore of Indian shares last week",
+    "s": "The Nifty 50 closed at 25,280 on Thursday, down 1.74% for the week. Domestic institutions bought about ₹13,358 crore, nearly matching the foreign selling. US Fed minutes, India's factory output data and oil prices are the main events this week.",
+    "why": "Local funds absorbed almost all the selling and the index still fell, which is a good point to discuss.",
     "tag": "Markets",
-    "src": "The Economic Times",
-    "u": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms",
-    "d": "26 Dec",
+    "src": "Mint",
+    "u": "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html",
+    "d": "27 Dec",
     "img": "bse"
    },
    {
@@ -227,6 +227,16 @@ window.NEWS={
     "u": "https://www.tradingview.com/news/binance_news:e7e0bf91b094b:0-federal-reserve-to-reshuffle-2027-fomc-voting-roster-as-four-hawkish-members-lose-voting-rights/",
     "d": "26 Dec",
     "img": "fed"
+   },
+   {
+    "t": "Indian IT firms turn to AI companies to revive slow growth",
+    "s": "New AI tools from Anthropic alarmed investors in February, and firms are now partnering with it and OpenAI. In the September quarter TCS grew 2.8% and Infosys 1.5% in constant currency. Infosys has cut its full-year growth forecast to 1-2%.",
+    "why": "The old model sold hours of work. The question is what clients will pay for when AI does part of it.",
+    "tag": "Industry",
+    "src": "Mint",
+    "u": "https://www.livemint.com/market/anthropic-spooked-indian-its-investors-now-it-and-openai-are-part-of-the-fix-as-ai-eats-into-core-business-11798375099915.html",
+    "d": "27 Dec",
+    "img": "electronicscity"
    },
    {
     "t": "India's forex reserves slip to $700.87 billion",
@@ -259,6 +269,16 @@ window.NEWS={
     "img": "phone"
    },
    {
+    "t": "YES Bank's board to consider raising funds on Wednesday",
+    "s": "The bank told the exchanges it may issue shares or equity-linked securities, including through a preferential allotment. It has not given an amount or a price. Any plan would still need regulatory approval.",
+    "why": "Fresh capital supports lending but dilutes existing owners, a trade-off worth being able to explain.",
+    "tag": "Banking",
+    "src": "Mint",
+    "u": "https://www.livemint.com/market/stock-market-news/yes-bank-fundraising-plan-board-to-meet-soon-to-explore-preferential-allotment-other-routes-to-raise-funds-11798380224632.html",
+    "d": "27 Dec",
+    "img": "rupee"
+   },
+   {
     "t": "Cement makers add capacity while profits shrink",
     "s": "The industry is set to add 30 to 34 million tonnes of capacity this financial year. ICRA expects volume growth to slow to 6-7% and operating earnings per tonne to fall 8-14%. High fuel costs and weak pricing are to blame.",
     "why": "It is a classic strategy case: each firm expands to protect its share, and the whole industry earns less.",
@@ -287,29 +307,19 @@ window.NEWS={
     "u": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
     "d": "26 Dec",
     "img": "port"
-   },
-   {
-    "t": "Ford to end 100 years of carmaking in Cologne",
-    "s": "Vehicle production at the German plant stops in June 2028, with 2,300 jobs lost. The closure will cost about €2 billion. German carmakers are cutting jobs as Chinese rivals gain ground.",
-    "why": "It shows how costly it is to leave a market, and how fast Chinese competition is changing the car industry.",
-    "tag": "Industry",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
-    "d": "26 Dec",
-    "img": "factory"
-   },
-   {
-    "t": "Report: India may curb raw human hair exports",
-    "s": "The Economic Times cites people familiar with the plan. The minimum export price could rise from $65 to over $100 a kg, along with an export duty. Indian processors say under-priced shipments are starving them of supply.",
-    "why": "It is a small but clear case of a trade-off: a ban protects local factories but may encourage smuggling.",
-    "tag": "Trade",
-    "src": "The Economic Times",
-    "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/govt-weighs-raw-hair-export-curbs-amid-shortages/articleshow/137068981.cms",
-    "d": "26 Dec",
-    "img": "rupee"
    }
   ],
   "tech": [
+   {
+    "t": "Saraswat Bank takes its digital services offline after cyber incident",
+    "s": "The Mumbai-based cooperative lender paused mobile and internet banking and its website as a precaution. It says no customer account is affected and services will return shortly. It has not said what happened.",
+    "why": "Several Indian banks have reported incidents this month, so expect closer questions about monitoring and disclosure.",
+    "tag": "Cyber India",
+    "src": "The Economic Times",
+    "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/cyber-scare-at-saraswat-bank-mumbai-based-lender-suspends-mobile-internet-banking-and-website/articleshow/137081014.cms",
+    "d": "27 Dec",
+    "img": "mumbai"
+   },
    {
     "t": "Rajasthan restores 60% of digital services after cyberattack",
     "s": "More than 300 sites and applications were running again by Saturday evening. CERT-In is analysing the system logs, and a national team is checking each application before it returns. The state says no data was stolen and has given no date for full recovery.",
@@ -321,14 +331,14 @@ window.NEWS={
     "img": "jaipur"
    },
    {
-    "t": "At least four Indian banks have reported cyber incidents this month",
-    "s": "Indian Bank was hit by bot traffic, CSB Bank by unauthorised transactions and Bank of Maharashtra by a ₹92.54 crore fraud. Bank of India paused transfers after suspecting stolen logins. Reports differ on whether its services are fully back.",
-    "why": "The four cases need different controls, so banks cannot treat this as one problem with one fix.",
+    "t": "Pune police arrest couple in ₹92.54 crore bank fraud",
+    "s": "Police say fraudsters tampered with Bank of Maharashtra's maker-checker approvals and one-time passwords to reach corporate accounts. The money left in 1,113 transactions to 57 banks. Phones, bank cards and cash were seized in raids on Sunday.",
+    "why": "Maker-checker is a basic control in every bank. If one attacker can change both sides, it protects nothing.",
     "tag": "Cyber India",
-    "src": "IBTimes India",
-    "u": "https://www.ibtimes.co.in/indian-bank-cyberattack-net-banking-restored-after-bot-attacks-bank-india-suspends-digital-909469",
-    "d": "26 Dec",
-    "img": "boi"
+    "src": "The Federal (PTI)",
+    "u": "https://thefederal.com/category/states/west/maharashtra/rs-9254-cr-bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-cards-seized-267609",
+    "d": "27 Dec",
+    "img": "pune"
    },
    {
     "t": "PaperCut servers under attack, with fixes due on Monday",
@@ -341,14 +351,24 @@ window.NEWS={
     "img": "printer"
    },
    {
-    "t": "Google finds a hidden backdoor in a Linux scheduling tool",
-    "s": "Code added to Debian's anacron package in December 2025 could let an attacker run a chosen file with full control. Ubuntu 26.10 also shipped an affected version. It has been removed in version 2.3-53.1, and using it generally needs local access.",
-    "why": "It sat unnoticed for a year in trusted software, which is why supply chain checks matter.",
+    "t": "Vodafone says a breach exposed data on some UK customers",
+    "s": "The attack on December 22 reached limited parts of its systems. The company says fewer than 25,000 customers are affected, all of them have been contacted, and phone services were not disrupted.",
+    "why": "Taking systems offline and contacting customers directly are the steps a breach plan should already contain.",
+    "tag": "Breach",
+    "src": "The Guardian",
+    "u": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+    "d": "27 Dec",
+    "img": "vodafone"
+   },
+   {
+    "t": "Apple fixes an iPhone flaw used in a targeted attack",
+    "s": "The flaw is in the part of iOS that handles backups. Apple says it may have been used in an extremely sophisticated attack on specific people. The fix is in iOS and iPadOS 27.3.1.",
+    "why": "Firms that let staff use their own phones need a way to check that updates like this are installed.",
     "tag": "Vulnerability",
-    "src": "The Hacker News",
-    "u": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-    "d": "25 Dec",
-    "img": "code"
+    "src": "Malwarebytes",
+    "u": "https://malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update",
+    "d": "21 Dec",
+    "img": "iphone"
    },
    {
     "t": "Japan's citizen services portal may have leaked 300,000 people's data",
@@ -361,24 +381,14 @@ window.NEWS={
     "img": "tokyo"
    },
    {
-    "t": "Bunnings warns all its online customers about a data breach",
-    "s": "The Australian hardware chain says names, addresses and order details may have been accessed. Separately, Electrolux says a card-stealing script sat on its Australian sites from September 1. It was placed using a supplier's access and may affect 18,000 customers.",
-    "why": "Both cases test how quickly and clearly a company can tell customers what it does not yet know.",
-    "tag": "Breach",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
-    "d": "27 Dec",
-    "img": "laptop"
-   },
-   {
-    "t": "Card-stealing code found on over 300 payment pages",
-    "s": "Researchers at Guardio link pages in eight countries to one operation. They include sites for parking fines, utility bills, property taxes and social security. Attackers hid the code in shared checkout forms and scripts.",
-    "why": "One compromised supplier can expose hundreds of sites, so payment scripts need constant monitoring.",
-    "tag": "Breach",
+    "t": "Google finds a hidden backdoor in a Linux scheduling tool",
+    "s": "Code added to Debian's anacron package in December 2025 could let an attacker run a chosen file with full control. Ubuntu 26.10 also shipped an affected version. It has been removed in version 2.3-53.1, and using it generally needs local access.",
+    "why": "It sat unnoticed for a year in trusted software, which is why supply chain checks matter.",
+    "tag": "Vulnerability",
     "src": "The Hacker News",
-    "u": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-    "d": "24 Dec",
-    "img": "cards"
+    "u": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "d": "25 Dec",
+    "img": "code"
    },
    {
     "t": "Coinbase says hackers used a deposit bug to take company money",
@@ -389,16 +399,6 @@ window.NEWS={
     "u": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
     "d": "25 Dec",
     "img": "bitcoin"
-   },
-   {
-    "t": "Interpol fraud operation blocks 163,000 bank accounts",
-    "s": "Police identified 5,760 suspects and seized about $142 million between July and November. The cases covered voice phishing, investment scams and fake business emails. Fifty crypto wallets were also frozen.",
-    "why": "Freezing accounts quickly is often the only way to get money back, so banks and police need fast links.",
-    "tag": "Fraud",
-    "src": "The Hacker News",
-    "u": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-    "d": "26 Dec",
-    "img": "interpol"
    },
    {
     "t": "Chatbots drop safe medical advice when users argue, study finds",
