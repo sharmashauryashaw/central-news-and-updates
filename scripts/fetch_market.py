@@ -30,6 +30,21 @@ WATCH = [
     ("HINDUNILVR", "Hindustan Unilever", "Consumer", "Household staples; shows volume growth and rural recovery."),
     ("BHARTIARTL", "Bharti Airtel", "Telecom", "Mobile and broadband; revenue per user is the number to follow."),
 ]
+# Listed companies whose main business includes cybersecurity, largest first by market value on
+# 24 December 2026. TechD Cybersecurity is left out: the price source has no history for it.
+# (symbol with exchange, name, board, FY26 revenue in crore, what it does, what to know)
+CYBER = [
+    ("EMUDHRA.NS", "eMudhra", "NSE and BSE", 702, "Digital signatures, identity and encryption. Security made up 76% of its enterprise segment's revenue in FY26.",
+     "In October 2026 eight of its certificate keys were found to be guessable. Browsers withdrew trust and the share price fell sharply before recovering."),
+    ("IVALUE.NS", "iValue Infosolutions", "NSE and BSE", 1056, "Distributes and integrates other firms' security and data-centre products. Cybersecurity was about half of its gross sales in FY26.",
+     "It is mainly a distributor, not a maker of security software. Listed in September 2025, so its history is short."),
+    ("QUICKHEAL.NS", "Quick Heal Technologies", "NSE and BSE", 261, "Antivirus for consumers and Seqrite security software for businesses.",
+     "It made a loss in FY26 as consumer antivirus sales fell. The share price more than doubled between 1 and 17 December 2026, then fell about 5% a day for the next five sessions."),
+    ("TAC.NS", "TAC Infosec", "NSE Emerge (SME)", 57, "Finds and ranks security weaknesses for clients through its own platforms.",
+     "It trades on the small-company board, where lots are larger and it can be harder to sell."),
+    ("SATTRIX.BO", "Sattrix Information Security", "BSE SME", 61, "Monitors and manages security for clients, mostly banks and financial firms.",
+     "More than half of its revenue comes from selling and installing other firms' software. Very few shares change hands on many days."),
+]
 # The wider pool the daily screen chooses from (large, liquid NSE shares).
 POOL = {
     "Banking": "HDFCBANK ICICIBANK SBIN KOTAKBANK AXISBANK INDUSINDBK BANKBARODA PNB CANBK FEDERALBNK",
@@ -142,7 +157,7 @@ def clean(m):
 def main():
     sector = {s: k for k, v in POOL.items() for s in v.split()}
     watch = [w[0] for w in WATCH]
-    jobs = [(s + ".NS", "5y" if s in watch else "2y") for s in sector] + [(i[0], "1y") for i in INDICES]
+    jobs = [(s + ".NS", "5y" if s in watch else "2y") for s in sector] + [(i[0], "1y") for i in INDICES] + [(c[0], "5y") for c in CYBER]
     with ThreadPoolExecutor(6) as ex:
         got = dict(zip([j[0] for j in jobs], ex.map(lambda j: fetch(*j), jobs)))
     pool = {s: got[s + ".NS"] for s in sector if got.get(s + ".NS")}
@@ -185,6 +200,10 @@ def main():
         "watch": [{"s": s, "name": n, "sector": k, "why": w, **clean(metrics(pool[s])),
                    "ohlc": with_averages(pool[s], 250), "long": [[r[0], r[4]] for r in pool[s][::5]] + [[pool[s][-1][0], pool[s][-1][4]]]}
                   for s, n, k, w in WATCH],
+        "cyber": [{"s": y.split(".")[0], "name": n, "sector": "Cybersecurity", "board": b, "rev": r, "why": w, "note": k, "date": got[y][-1][0],
+                   "traded": round(st.median(q[4] * q[5] / 1e7 for q in got[y][-60:]), 2), **clean(metrics(got[y])),
+                   "ohlc": with_averages(got[y], 250), "long": [[q[0], q[4]] for q in got[y][::5]] + [[got[y][-1][0], got[y][-1][4]]]}
+                  for y, n, b, r, w, k in CYBER if got.get(y) and len(got[y]) > 100],
         "picks": [{"s": s, "name": names[s], "sector": sector[s], "score": round(sc, 1), "parts": [round(x) for x in p],
                    **clean(M[s]), "since": round((M[s]["price"] / closes[s][pick_date] - 1) * 100, 2),
                    "ohlc": with_averages(pool[s], 125)} for sc, s, p in picks],
@@ -195,7 +214,7 @@ def main():
     tmp = ROOT / "data" / "market.tmp"
     tmp.write_text("window.MARKET=" + json.dumps(out, separators=(",", ":"), ensure_ascii=False) + ";\n")
     tmp.replace(ROOT / "site" / "market.js")
-    print("As of", last, "open" if is_open else "closed", "| pool", len(M), "| picks", [p[1] for p in picks])
+    print("As of", last, "open" if is_open else "closed", "| pool", len(M), "| picks", [p[1] for p in picks], "| cyber", [c["s"] for c in out["cyber"]])
 
 
 if __name__ == "__main__":
