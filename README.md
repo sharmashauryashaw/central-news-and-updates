@@ -8,7 +8,7 @@ A daily briefing dashboard: ten stories each on India, the world, business, and 
 
 - **News**: 40 stories a day, each with a summary, a note on why it matters, and a link to the source. Search, topic filters and saved stories.
 - **Markets**: index charts, a heat map of about 80 large NSE shares sized by value traded, a fixed 15-share watchlist with candle charts, moving averages and RSI, and a risk and return plot.
-- **Cybersecurity companies**: five listed Indian firms with security at the core of their business, with the same charts, plus how easily each one trades and what to be careful about. Edit `CYBER` in `scripts/fetch_market.py` to change them.
+- **Cybersecurity companies**: twelve listed Indian firms, with the same charts, plus how easily each one trades and what to be careful about. A fixed rule ranks a top five at every close (3-month return, trend, steadiness, 1-month return and ease of trading), and the page shows how that rule would have done against the Nifty 50. `python3 scripts/cyber_top5.py` prints the ranking. Edit `CYBER` in `scripts/fetch_market.py` to change the companies.
 - **Daily top 10**: a rule ranks shares on 3-month return (30%), 1-month return (25%), trend (20%), volume surge (15%) and the day's move (10%). A 60-session back-test compares it with the Nifty 50, whether or not the result is flattering.
 
 ## How it works

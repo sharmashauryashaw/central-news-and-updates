@@ -30,20 +30,34 @@ WATCH = [
     ("HINDUNILVR", "Hindustan Unilever", "Consumer", "Household staples; shows volume growth and rural recovery."),
     ("BHARTIARTL", "Bharti Airtel", "Telecom", "Mobile and broadband; revenue per user is the number to follow."),
 ]
-# Listed companies whose main business includes cybersecurity, largest first by market value on
-# 24 December 2026. TechD Cybersecurity is left out: the price source has no history for it.
-# (symbol with exchange, name, board, FY26 revenue in crore, what it does, what to know)
+# Monitored companies: first those whose main business includes cybersecurity, then IT and
+# telecom firms that also sell it. TechD Cybersecurity is left out: the price source has no history for it.
+# (symbol with exchange, name, board, FY26 revenue in crore, what it does, what to know, main business?)
 CYBER = [
     ("EMUDHRA.NS", "eMudhra", "NSE and BSE", 702, "Digital signatures, identity and encryption. Security made up 76% of its enterprise segment's revenue in FY26.",
-     "In October 2026 eight of its certificate keys were found to be guessable. Browsers withdrew trust and the share price fell sharply before recovering."),
+     "In October 2026 eight of its certificate keys were found to be guessable. Browsers withdrew trust and the share price fell sharply before recovering.", True),
     ("IVALUE.NS", "iValue Infosolutions", "NSE and BSE", 1056, "Distributes and integrates other firms' security and data-centre products. Cybersecurity was about half of its gross sales in FY26.",
-     "It is mainly a distributor, not a maker of security software. Listed in September 2025, so its history is short."),
+     "It is mainly a distributor, not a maker of security software. Listed in September 2025, so its history is short.", True),
     ("QUICKHEAL.NS", "Quick Heal Technologies", "NSE and BSE", 261, "Antivirus for consumers and Seqrite security software for businesses.",
-     "It made a loss in FY26 as consumer antivirus sales fell. The share price more than doubled between 1 and 17 December 2026, then fell about 5% a day for the next five sessions."),
+     "It made a loss in FY26 as consumer antivirus sales fell. The share price more than doubled between 1 and 17 December 2026, then fell about 5% a day for the next five sessions.", True),
     ("TAC.NS", "TAC Infosec", "NSE Emerge (SME)", 57, "Finds and ranks security weaknesses for clients through its own platforms.",
-     "It trades on the small-company board, where lots are larger and it can be harder to sell."),
+     "It trades on the small-company board, where lots are larger and it can be harder to sell.", True),
     ("SATTRIX.BO", "Sattrix Information Security", "BSE SME", 61, "Monitors and manages security for clients, mostly banks and financial firms.",
-     "More than half of its revenue comes from selling and installing other firms' software. Very few shares change hands on many days."),
+     "More than half of its revenue comes from selling and installing other firms' software. Very few shares change hands on many days.", True),
+    ("KRATIKAL.BO", "Kratikal Tech", "BSE SME", None, "Sells AI-driven, subscription-based cybersecurity software and services.",
+     "Listed in July 2026 at ₹135, so it has too little price history to be ranked yet. Few shares change hands.", True),
+    ("TATACOMM.NS", "Tata Communications", "NSE and BSE", 24803, "Runs global networks and cloud services, and sells managed security such as threat detection and response.",
+     "Security is one of many services here, so its share price mostly follows the network and digital business.", False),
+    ("BBOX.NS", "Black Box", "NSE and BSE", 6322, "Builds and runs IT and data-centre networks, and offers managed threat detection and identity services.",
+     "Security is a small part of what it does; data-centre and networking demand matter more.", False),
+    ("HAPPSTMNDS.NS", "Happiest Minds", "NSE and BSE", 2315, "IT services firm whose work includes managed security and security monitoring centres.",
+     "Security is one of several service lines, so IT spending by overseas clients matters more.", False),
+    ("ADSL.NS", "Allied Digital Services", "NSE and BSE", 968, "Manages IT infrastructure, cloud and cybersecurity for companies and cities.",
+     "A small company; it doesn't report cybersecurity revenue in the sources checked.", False),
+    ("ORIENTTECH.NS", "Orient Technologies", "NSE and BSE", 865, "Sets up and manages IT infrastructure, cloud and cybersecurity for businesses.",
+     "Services were about half of FY26 revenue; the rest is mostly reselling equipment.", False),
+    ("INSPIRISYS.NS", "Inspirisys Solutions", "NSE and BSE", 476, "IT services, cloud and cybersecurity consulting.",
+     "Very few shares change hands, so it can be hard to buy or sell at a fair price.", False),
 ]
 # The wider pool the daily screen chooses from (large, liquid NSE shares).
 POOL = {
@@ -63,6 +77,7 @@ INDICES = [("^NSEI", "Nifty 50", ""), ("^BSESN", "Sensex", ""), ("^NSEBANK", "Ba
            ("^INDIAVIX", "India VIX", ""), ("INR=X", "US dollar", "₹"), ("BZ=F", "Brent crude", "$"),
            ("GC=F", "Gold (oz)", "$"), ("^GSPC", "S&P 500", ""), ("^IXIC", "Nasdaq", ""),
            ("^N225", "Nikkei 225", ""), ("^FTSE", "FTSE 100", ""), ("BTC-USD", "Bitcoin", "$")]
+CYBER_PARTS = [("3-month return", .30), ("Trend", .25), ("Steadiness", .20), ("1-month return", .15), ("Ease of trading", .10)]
 PARTS = [("3-month return", .30), ("1-month return", .25), ("Trend", .20), ("Volume surge", .15), ("Day's move", .10)]
 
 
@@ -144,6 +159,69 @@ def screen(pool, date):
     return sorted(out, reverse=True)[:10], M
 
 
+def cyber_screen(data, date):
+    """Every monitored cybersecurity company that can be ranked on `date`, best first, and why others can't."""
+    M, out = {}, []
+    for s, rows in data.items():
+        sub = [r for r in rows or [] if r[0] <= date]
+        c = [r[4] for r in sub[-64:]]
+        traded = st.median(r[4] * r[5] / 1e7 for r in sub[-60:]) if sub else 0
+        if not sub or sub[-1][0] != date:
+            out.append((s, "did not trade that day"))
+        elif len(sub) < 200:
+            out.append((s, "listed for under 200 sessions"))
+        elif traded < 1:
+            out.append((s, "under ₹1 crore traded a day"))
+        elif sub[-1][2] == sub[-1][3]:
+            out.append((s, "price was stuck at one level all day"))
+        elif any(abs(c[i] / c[i - 1] - 1) > .22 for i in range(1, len(c))):
+            out.append((s, "a one-day jump distorts its returns"))
+        else:
+            m = metrics(sub[-260:])
+            if m["rsi"] > 75:
+                out.append((s, "overheated after a fast rise"))
+            else:
+                M[s] = {**m, "traded": traded}
+    if len(M) < 2:
+        return [], out
+    def rank(f):
+        order = sorted(M, key=lambda s: f(M[s]))
+        return {s: i / (len(order) - 1) * 100 for i, s in enumerate(order)}
+    cols = [rank(lambda m: m["m3"]), rank(lambda m: m["price"] / m["m50"] + m["price"] / m["m200"]),
+            rank(lambda m: -m["vol"]), rank(lambda m: m["m1"]), rank(lambda m: m["traded"])]
+    ranked = [(sum(col[s] * w for col, (_, w) in zip(cols, CYBER_PARTS)), s, [col[s] for col in cols], M[s]) for s in M]
+    return sorted(ranked, key=lambda r: (-r[0], r[1])), out
+
+
+def cyber_top(got, nifty, date):
+    """The day's top five, how it moved since the session before, and a 60-session check of the rule."""
+    data = {c[0].split(".")[0]: got.get(c[0]) for c in CYBER}
+    name = {c[0].split(".")[0]: c[1] for c in CYBER}
+    days = [r[0] for r in nifty if r[0] <= date][-61:]
+    lists = {d: cyber_screen(data, d) for d in days}
+    ranked, out = lists[date]
+    before = [r[1] for r in lists[days[-2]][0][:5]]
+    close = {s: {r[0]: r[4] for r in rows or []} for s, rows in data.items()}
+    idx, top, every, n = {r[0]: r[4] for r in nifty}, 1, 1, 0
+    for a, b in zip(days, days[1:]):
+        g = [close[r[1]][b] / close[r[1]][a] - 1 for r in lists[a][0] if b in close[r[1]]]
+        five = [close[r[1]][b] / close[r[1]][a] - 1 for r in lists[a][0][:5] if b in close[r[1]]]
+        if five:
+            top, every, n = top * (1 + st.mean(five)), every * (1 + st.mean(g)), n + 1
+    rows = [{"s": s, "score": round(sc, 1), "parts": [round(x) for x in p], "up": m["price"] > m["m50"],
+             "was": before.index(s) + 1 if s in before else None} for sc, s, p, m in ranked[:5]]
+    now = [r["s"] for r in rows]
+    return {"date": date, "parts": CYBER_PARTS, "rows": rows, "gone": [name[s] for s in before if s not in now],
+            "rest": [name[r[1]] for r in ranked[5:]], "out": [[name[s], w] for s, w in out], "ranked": len(ranked),
+            "bt": {"n": n, "top": round((top - 1) * 100, 1), "all": round((every - 1) * 100, 1),
+                   "nifty": round((idx[days[-1]] / idx[days[0]] - 1) * 100, 1)}}
+
+
+def market_open(last):
+    now = datetime.now(IST)
+    return last == now.strftime("%Y-%m-%d") and now.weekday() < 5 and now.hour * 60 + now.minute < 15 * 60 + 45
+
+
 def with_averages(rows, n):
     c = [r[4] for r in rows]
     avg = lambda i, k: round(st.mean(c[i + 1 - k:i + 1]), 2) if i + 1 >= k else None
@@ -166,8 +244,7 @@ def main():
         raise SystemExit("Too much data missing; site/market.js left unchanged.")
     days = [r[0] for r in nifty]
     last = max(set(r[-1][0] for r in pool.values()), key=[r[-1][0] for r in pool.values()].count)
-    now = datetime.now(IST)
-    is_open = last == now.strftime("%Y-%m-%d") and now.weekday() < 5 and now.hour * 60 + now.minute < 15 * 60 + 45
+    is_open = market_open(last)
     # While the market is open, the list stays the one chosen at the previous close.
     pick_date = max(r[0] for r in pool[watch[0]] if r[0] < last) if is_open else last
     picks, _ = screen(pool, pick_date)
@@ -200,10 +277,11 @@ def main():
         "watch": [{"s": s, "name": n, "sector": k, "why": w, **clean(metrics(pool[s])),
                    "ohlc": with_averages(pool[s], 250), "long": [[r[0], r[4]] for r in pool[s][::5]] + [[pool[s][-1][0], pool[s][-1][4]]]}
                   for s, n, k, w in WATCH],
-        "cyber": [{"s": y.split(".")[0], "name": n, "sector": "Cybersecurity", "board": b, "rev": r, "why": w, "note": k, "date": got[y][-1][0],
+        "cyber": [{"s": y.split(".")[0], "name": n, "sector": "Cybersecurity", "board": b, "main": x, "rev": r, "why": w, "note": k, "date": got[y][-1][0],
                    "traded": round(st.median(q[4] * q[5] / 1e7 for q in got[y][-60:]), 2), **clean(metrics(got[y])),
                    "ohlc": with_averages(got[y], 250), "long": [[q[0], q[4]] for q in got[y][::5]] + [[got[y][-1][0], got[y][-1][4]]]}
-                  for y, n, b, r, w, k in CYBER if got.get(y) and len(got[y]) > 100],
+                  for y, n, b, r, w, k, x in CYBER if got.get(y) and len(got[y]) > 100],
+        "cyberTop": cyber_top(got, nifty, pick_date),
         "picks": [{"s": s, "name": names[s], "sector": sector[s], "score": round(sc, 1), "parts": [round(x) for x in p],
                    **clean(M[s]), "since": round((M[s]["price"] / closes[s][pick_date] - 1) * 100, 2),
                    "ohlc": with_averages(pool[s], 125)} for sc, s, p in picks],
@@ -214,7 +292,7 @@ def main():
     tmp = ROOT / "data" / "market.tmp"
     tmp.write_text("window.MARKET=" + json.dumps(out, separators=(",", ":"), ensure_ascii=False) + ";\n")
     tmp.replace(ROOT / "site" / "market.js")
-    print("As of", last, "open" if is_open else "closed", "| pool", len(M), "| picks", [p[1] for p in picks], "| cyber", [c["s"] for c in out["cyber"]])
+    print("As of", last, "open" if is_open else "closed", "| pool", len(M), "| picks", [p[1] for p in picks], "| cyber", len(out["cyber"]), [r["s"] for r in out["cyberTop"]["rows"]])
 
 
 if __name__ == "__main__":
