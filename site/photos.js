@@ -1024,5 +1024,29 @@ window.PHOTOS={
   "lic": "CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Pune_city_as_seen_from_The_Westin_Koregaon_Park.jpg",
   "title": "Skyline of Pune city as seen from The Westin Koregaon Park"
+ },
+ "warsaw": {
+  "by": "Quintin Soloviev",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Warsaw,_Poland.jpg",
+  "title": "Skyline of Warsaw, Poland"
+ },
+ "stethoscope": {
+  "by": "Jacek Halicki",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2023_Stetoskop.jpg",
+  "title": "2023 Stetoskop"
+ },
+ "bastar": {
+  "by": "Iamg (talk) (Uploads)",
+  "lic": "CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Chitrakot_watter_fall2.JPG",
+  "title": "Chitrakot watter fall2"
+ },
+ "bitcoin": {
+  "by": "Satheesh Sankaran",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bitcoin_on_Laptop_Keyboard.jpg",
+  "title": "Bitcoin on Laptop Keyboard"
  }
 };
