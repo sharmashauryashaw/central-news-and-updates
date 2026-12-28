@@ -299,12 +299,6 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:Premium_G10_manufactured_by_GVM.jpg",
   "title": "Premium G10 manufactured by GVM"
  },
- "crimeabridge": {
-  "by": "Росавтодор",
-  "lic": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0_(1).jpg",
-  "title": "Крымский мост 13 сентября 2019 года (1)"
- },
  "tejas": {
   "by": "Bikash Das from bangalore, india",
   "lic": "CC BY 2.0",
@@ -322,12 +316,6 @@ window.PHOTOS={
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:State_Bank_of_India,_Jhunir_branch.jpg",
   "title": "State Bank of India, Jhunir branch"
- },
- "constanta": {
-  "by": "Trecătorul răcit",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Constan%C8%9Ba_port_10.jpg",
-  "title": "Constanța port 10"
  },
  "seoul": {
   "by": "Flickr - Laurie Nevay https://www.flickr.com/photos/laurienevay/",
@@ -376,12 +364,6 @@ window.PHOTOS={
   "lic": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:IDBI_Bank,_Paravur.jpg",
   "title": "IDBI Bank, Paravur"
- },
- "cookingoil": {
-  "by": "Netojinn",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Many_types_of_Oils.jpg",
-  "title": "Many types of Oils"
  },
  "eiffel": {
   "by": "Pedro Kümmel pedrokummel",
@@ -1078,5 +1060,23 @@ window.PHOTOS={
   "lic": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:High_Court_Building_Chandigarh.jpg",
   "title": "High Court Building Chandigarh"
+ },
+ "stockton": {
+  "by": "Quintin Soloviev",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Stockton,_California_skyline.jpg",
+  "title": "Aerial view of Stockton, California skyline"
+ },
+ "krakow": {
+  "by": "Ingo Mehling",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Krakow_-_Cloth_Hall_from_Basilica_-_1.jpg",
+  "title": "Krakow - Cloth Hall from Basilica - 1"
+ },
+ "iveco": {
+  "by": "Matti Blume",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Iveco,_IAA_2024,_Hanover_(P1190964).jpg",
+  "title": "Iveco, IAA 2024, Hanover (P1190964)"
  }
 };
