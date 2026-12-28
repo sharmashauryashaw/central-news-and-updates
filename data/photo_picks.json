@@ -580,17 +580,6 @@
   "dl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Singha_Durbar.JPG/960px-Singha_Durbar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "added": "2026-12-19"
  },
- "baghdad": {
-  "title": "File:Tigris river from Al Shohada' bridge.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tigris_river_from_Al_Shohada%27_bridge.jpg/330px-Tigris_river_from_Al_Shohada%27_bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Tigris_river_from_Al_Shohada%27_bridge.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Tigris_river_from_Al_Shohada%27_bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-  "lic": "CC BY-SA 4.0",
-  "by": "Samir Al-Ibrahem",
-  "year": "2016-11-19 09:52:03",
-  "dl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tigris_river_from_Al_Shohada%27_bridge.jpg/960px-Tigris_river_from_Al_Shohada%27_bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "added": "2026-12-19"
- },
  "whitehouse": {
   "title": "File:The White House June 2024.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/The_White_House_June_2024.jpg/330px-The_White_House_June_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1921,5 +1910,27 @@
   "year": "2022-08-26 15:03:06",
   "dl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Views_of_Yaounde_Cameroon_03.jpg/960px-Views_of_Yaounde_Cameroon_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "added": "2026-12-27"
+ },
+ "singapore": {
+  "title": "File:Skylines of the Central Business District, Singapore at dusk.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Skylines_of_the_Central_Business_District%2C_Singapore_at_dusk.jpg/330px-Skylines_of_the_Central_Business_District%2C_Singapore_at_dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Skylines_of_the_Central_Business_District,_Singapore_at_dusk.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Skylines_of_the_Central_Business_District%2C_Singapore_at_dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "lic": "CC BY-SA 4.0",
+  "by": "Basile Morin",
+  "year": "2018-06-10 18:28:35",
+  "dl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Skylines_of_the_Central_Business_District%2C_Singapore_at_dusk.jpg/960px-Skylines_of_the_Central_Business_District%2C_Singapore_at_dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "added": "2026-12-28"
+ },
+ "chandigarhhc": {
+  "title": "File:High Court Building Chandigarh.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/High_Court_Building_Chandigarh.jpg/330px-High_Court_Building_Chandigarh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:High_Court_Building_Chandigarh.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/High_Court_Building_Chandigarh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "lic": "CC BY-SA 3.0",
+  "by": "Shanmugamp7",
+  "year": "2016-08-07 19:09:39",
+  "dl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/High_Court_Building_Chandigarh.jpg/960px-High_Court_Building_Chandigarh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "added": "2026-12-28"
  }
 }

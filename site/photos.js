@@ -341,12 +341,6 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:Singha_Durbar.JPG",
   "title": "Singha Durbar"
  },
- "baghdad": {
-  "by": "Samir Al-Ibrahem",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Tigris_river_from_Al_Shohada%27_bridge.jpg",
-  "title": "Tigris river from Al Shohada' bridge"
- },
  "whitehouse": {
   "by": "DJTechYT",
   "lic": "CC BY-SA 4.0",
@@ -1072,5 +1066,17 @@ window.PHOTOS={
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Views_of_Yaounde_Cameroon_03.jpg",
   "title": "Views of Yaounde Cameroon 03"
+ },
+ "singapore": {
+  "by": "Basile Morin",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Skylines_of_the_Central_Business_District,_Singapore_at_dusk.jpg",
+  "title": "Skylines of the Central Business District, Singapore at dusk"
+ },
+ "chandigarhhc": {
+  "by": "Shanmugamp7",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:High_Court_Building_Chandigarh.jpg",
+  "title": "High Court Building Chandigarh"
  }
 };
