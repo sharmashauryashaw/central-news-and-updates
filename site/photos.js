@@ -281,24 +281,6 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:Seismogram_at_Weston_Observatory.JPG",
   "title": "Seismogram at Weston Observatory"
  },
- "reichstag": {
-  "by": "Jörg Braukmann",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg",
-  "title": "Reichstagsgebäude von Westen"
- },
- "nikestore": {
-  "by": "Shabai Liu from Gaithersburg, USA",
-  "lic": "CC BY-SA 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Nike_Factory_Store_(6407818089).jpg",
-  "title": "Nike Factory Store (6407818089)"
- },
- "evbattery": {
-  "by": "Techbla",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Premium_G10_manufactured_by_GVM.jpg",
-  "title": "Premium G10 manufactured by GVM"
- },
  "tejas": {
   "by": "Bikash Das from bangalore, india",
   "lic": "CC BY 2.0",
@@ -323,23 +305,11 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:Skyline_view_from_Seoul_City_(South_Korea).jpg",
   "title": "Skyline view from Seoul City (South Korea)"
  },
- "kathmandu": {
-  "by": "Ashim nep",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Singha_Durbar.JPG",
-  "title": "Singha Durbar"
- },
  "whitehouse": {
   "by": "DJTechYT",
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:The_White_House_June_2024.jpg",
   "title": "The White House June 2024"
- },
- "drought": {
-  "by": "H.dav.are",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Dry_Soil_near_Chacas_Lagoon_in_Juliaca,_Peru.jpg",
-  "title": "Dry Soil near Chacas Lagoon in Juliaca, Peru"
  },
  "tripoli": {
   "by": "Jaw101ie",
@@ -347,29 +317,11 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:Tripoli_CBD.JPG",
   "title": "Tripoli CBD"
  },
- "nasdaq": {
-  "by": "Luca Marfè at Italia all'ONU",
-  "lic": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:NASDAQ_Market_Site_201506.jpg",
-  "title": "NASDAQ Market Site 201506"
- },
  "scaffolding": {
   "by": "Acabashi",
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Building_construction,_The_Roundway,_Tottenham,_London_01.jpg",
   "title": "Building construction, The Roundway, Tottenham, London 01"
- },
- "idbi": {
-  "by": "Arunvrparavur",
-  "lic": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:IDBI_Bank,_Paravur.jpg",
-  "title": "IDBI Bank, Paravur"
- },
- "eiffel": {
-  "by": "Pedro Kümmel pedrokummel",
-  "lic": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_sunset_skyline_(Unsplash).jpg",
-  "title": "Eiffel Tower sunset skyline (Unsplash)"
  },
  "fireengine": {
   "by": "Kavali Chandrakanth KCK",
@@ -1078,5 +1030,53 @@ window.PHOTOS={
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Iveco,_IAA_2024,_Hanover_(P1190964).jpg",
   "title": "Iveco, IAA 2024, Hanover (P1190964)"
+ },
+ "imphal": {
+  "by": "Meghroddur",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kangla_Fort,_imphal.JPG",
+  "title": "Kangla Fort, imphal"
+ },
+ "bombayhc": {
+  "by": "Adam Jones from Kelowna, BC, Canada",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bombay_High_Court_-_Maidan_-_Mumbai_-_Maharashtra_-_India_(25805018874).jpg",
+  "title": "Bombay High Court - Maidan - Mumbai - Maharashtra - India (25805018874)"
+ },
+ "juba": {
+  "by": "Umar sheriff habibullah",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:JUBA_UNDER_PEACE_CLOUDS_-_SOUTH_SUDAN.jpg",
+  "title": "JUBA UNDER PEACE CLOUDS - SOUTH SUDAN"
+ },
+ "lpgcylinder": {
+  "by": "Bhaskaranaidu",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Gas_cylinders.JPG",
+  "title": "Gas cylinders"
+ },
+ "smtline": {
+  "by": "Megger Ltd.",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Juki_KE-2080L_by_Megger.jpg",
+  "title": "Juki KE-2080L by Megger"
+ },
+ "newspapers": {
+  "by": "African Studies Centre Leiden",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_Library_-_South_African_newspaper_stack_of_Die_Burger_-_2012.jpg",
+  "title": "ASC Leiden - Library - South African newspaper stack of Die Burger - 2012"
+ },
+ "bankvault": {
+  "by": "Spamguy at English Wikipedia",
+  "lic": "CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Cleveland_FRB_Vault_Door_-_brightened.jpg",
+  "title": "Cleveland FRB Vault Door - brightened"
+ },
+ "snowplow": {
+  "by": "Gogerr",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:International_HV_Series_Snow_Plow_Truck.jpg",
+  "title": "International HV Series Snow Plow Truck"
  }
 };
