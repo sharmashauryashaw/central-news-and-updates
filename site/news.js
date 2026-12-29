@@ -1,10 +1,20 @@
 window.NEWS={
- "updated": "2026-12-29 17:09 IST",
+ "updated": "2026-12-29 22:21 IST",
  "edition": "Tuesday, 29 December 2026",
- "headline": "Nifty ends lower after a wild swing in the closing auction",
- "standfirst": "The Nifty closed 0.46% down at 25,275 after moving about 370 points in minutes on the last monthly expiry of 2026. The rupee slipped to around 93.60 a dollar, even as foreign direct investment hit a half-year record.",
+ "headline": "Nifty slips to 25,275 as the rupee weakens to 93.60 a dollar",
+ "standfirst": "The Nifty fell 0.46% after a swing of about 370 points in the closing auction on the last monthly expiry of 2026. In Parliament, the government ruled out privatising state-run banks and reported record half-year foreign investment.",
  "sections": {
   "india": [
+   {
+    "t": "Snow deaths in Kashmir and Himachal reach at least 23 in a week",
+    "s": "Five people died in Sonamarg and three in an avalanche in Gurez. Another avalanche in Himachal's Chamba district left five forest workers missing on Tuesday. The snow has stopped, and dry weather is expected until January 2.",
+    "why": "Storms like this test early warning, road closures and rescue planning. The dry spell gives crews a short window to reach cut-off areas.",
+    "tag": "Weather",
+    "src": "The Indian Express",
+    "u": "https://indianexpress.com/article/india/jammu-kashmir-himachal-pradesh-snowfall-deaths-sonamarg-avalanche-roads-blocked-11025719/",
+    "d": "29 Dec",
+    "img": "snowroad"
+   },
    {
     "t": "Tamil Nadu declares all 38 districts drought-affected",
     "s": "The northeast monsoon fell well short this year. The state set aside ₹3,000 crore for farmers and drinking water, and another ₹3,000 crore for rural jobs. Last week the declaration covered only 24 districts.",
@@ -16,24 +26,24 @@ window.NEWS={
     "img": "tndrought"
    },
    {
-    "t": "Kharge and the Vice-President clash in the tribal rights debate",
-    "s": "Congress president Mallikarjun Kharge told the Rajya Sabha that BJP and RSS thinking had ruined tribal communities. Ruling party members interrupted him, and he traded sharp words with Vice-President C P Radhakrishnan. The government says it gave tribal people the representation Congress never did.",
-    "why": "The argument is about who controls forests, water and land. That decides how easily mines, dams and factories get approved.",
-    "tag": "Politics",
-    "src": "The Indian Express",
-    "u": "https://indianexpress.com/article/india/mallikarjun-kharge-rss-bjp-ruined-adivasis-vanvasi-row-rajya-sabha-11025518/",
-    "d": "29 Dec",
-    "img": "parliament"
-   },
-   {
-    "t": "Seven people from the Naga community killed in a Manipur ambush",
-    "s": "Gunmen attacked two vehicles in Kamjong district, near the Myanmar border, on Monday. Two other people were hurt. Police have not said who was behind it.",
-    "why": "More than 250 people have died in Manipur's ethnic violence since 2023. The conflict is now drawing in the Naga community as well.",
+    "t": "Manipur minister suspects gunmen crossed from Myanmar to kill seven",
+    "s": "Deputy Chief Minister Losii Dikho said the attack on Naga people in Kamjong district was unexpected. He believes the gunmen used the open border with Myanmar. No one has been publicly identified as responsible.",
+    "why": "The conflict is drawing in the Naga community as well. If the border is the weak point, policing inside the state will not be enough.",
     "tag": "Safety",
-    "src": "Al Jazeera",
-    "u": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur",
+    "src": "The Indian Express",
+    "u": "https://indianexpress.com/article/india/manipur-naga-killings-kamjong-ambush-losii-dikho-myanmar-border-assembly-elections-11025887/",
     "d": "29 Dec",
     "img": "imphal"
+   },
+   {
+    "t": "Parliament passes a tougher anti-doping law aimed at suppliers",
+    "s": "The Lok Sabha cleared the bill on Tuesday, after the Rajya Sabha on December 23. Supplying banned drugs becomes a crime, while athletes who fail tests still face only sporting bans. Opposition MPs asked how whistleblowers would be protected.",
+    "why": "The law targets the supply chain rather than the last person in it. The whistleblower question matters in any compliance system.",
+    "tag": "Policy",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/amended-anti-doping-law-criminalises-supply-of-banned-drugs-not-athletes-mansukh-mandaviya/article71869377.ece",
+    "d": "29 Dec",
+    "img": "runningtrack"
    },
    {
     "t": "New bill would let firms trademark smells and borrow against brands",
@@ -46,24 +56,24 @@ window.NEWS={
     "img": "contract"
    },
    {
-    "t": "About 500 people brought out of snowbound Sonamarg overnight",
-    "s": "Rescue teams planned to move the remaining 300 tourists on Tuesday. More than 10 feet of snow has fallen at the resort. Crews are still clearing roads elsewhere in Kashmir, where three bodies have been recovered.",
-    "why": "Tourism is a big employer in Kashmir. The rescue is a real test of how well emergency plans hold up when roads close.",
-    "tag": "Weather",
-    "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated/article71867655.ece",
-    "d": "29 Dec",
-    "img": "snowroad"
-   },
-   {
-    "t": "Indian sailor dies after a drone hits his ship near the UAE",
-    "s": "The MV Ocean Freedom had 17 Indian crew when it was attacked on Monday. It was diverted to Khor Fakkan in the UAE. The shipping minister said work is under way to bring the sailor's body home.",
+    "t": "India condemns the drone attack that killed a sailor near Hormuz",
+    "s": "The MV Ocean Freedom had 17 Indian crew when it was hit in the Strait of Hormuz on Monday. The other 16 are safe. The shipping minister said arrangements are being made to bring the sailor's body home.",
     "why": "Indian crews are exposed whenever shipping lanes turn dangerous. Attacks like this also push up insurance and freight costs for trade.",
     "tag": "Safety",
-    "src": "The Indian Express",
-    "u": "https://indianexpress.com/article/india/indian-seafarer-dies-after-drone-attack-on-vessel-carrying-17-indians-tudar-bellarmine-fernando-mv-ocean-freedom-drone-attack-uae-11025038/",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece",
     "d": "29 Dec",
     "img": "port"
+   },
+   {
+    "t": "Search goes on after a blast in an illegal Meghalaya coal mine",
+    "s": "Police have confirmed eight deaths from the December 24 explosion, and families say four more people died. Rescuers searched a second shaft on Tuesday and found no one. The chief minister asked agencies to work more closely together.",
+    "why": "Illegal mines have no safety checks and often no record of who is underground. That makes both rescue and accountability much harder.",
+    "tag": "Safety",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/meghalaya/expedite-search-in-blast-hit-coal-mine-meghalaya-cm-sangma-tells-officials/article71869043.ece",
+    "d": "29 Dec",
+    "img": "mine"
    },
    {
     "t": "India's fertility rate is below replacement level, minister confirms",
@@ -94,38 +104,48 @@ window.NEWS={
     "u": "https://www.thehindu.com/news/cities/mumbai/woman-can-choose-abortion-on-own-terms-says-high-court-allows-student-to-terminate-27-week-pregnancy/article71868153.ece",
     "d": "29 Dec",
     "img": "bombayhc"
-   },
-   {
-    "t": "ISRO's first Gaganyaan spacecraft passes its environmental tests",
-    "s": "The orbital module was tested in Bengaluru under conditions like those of launch and orbit. The first mission will carry no crew, only a humanoid robot called Vyommitra. It is meant to prove the systems before people fly.",
-    "why": "Testing in stages before risking lives is a clear example of managing a large, high-risk programme.",
-    "tag": "Science",
-    "src": "The Indian Express",
-    "u": "https://indianexpress.com/article/india/isro-gaganyaan-1-mission-orbital-module-tests-11024797/",
-    "d": "28 Dec",
-    "img": "gaganyaan"
    }
   ],
   "world": [
    {
-    "t": "Cuba vows not to surrender as Trump leaves door open to more strikes",
-    "s": "Thousands marched in Havana after Monday's US attack on a naval shipyard. President Miguel Díaz-Canel told people to stay calm but be ready to fight an invasion. The UN Security Council was due to hold an emergency meeting.",
-    "why": "India has called for restraint and dialogue. The strikes test how far countries will go in criticising Washington while still trading with it.",
+    "t": "UN chief says the US strikes on Cuba broke international law",
+    "s": "António Guterres told the Security Council he condemned Monday's attack and warned that the risk of escalation is real. He asked Washington and Havana to keep talking directly. It was likely his last address to the council, as his term ends on Thursday.",
+    "why": "India has called the strikes deeply concerning without taking a side. The case shows how little the UN can do when a permanent member acts alone.",
     "tag": "Conflict",
     "src": "The Guardian",
-    "u": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+    "u": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
     "d": "29 Dec",
-    "img": "havana"
+    "img": "un"
    },
    {
-    "t": "Bangladesh summons India's envoy over Hasina's attempt to return",
-    "s": "Dhaka called Monday's events at the Petrapole crossing 'carefully staged' and questioned the role of Indian authorities. It wants the former prime minister sent back only through extradition.",
+    "t": "India and Bangladesh trade statements over Hasina's blocked return",
+    "s": "Dhaka summoned India's envoy and called Monday's scene at the Petrapole crossing 'carefully staged'. Delhi said it took fair precautions for her safety after gunshots and stone-throwing from the Bangladeshi side.",
     "why": "The dispute puts trade and security ties with a key neighbour at risk. Hasina's presence in India is the hardest issue between the two governments.",
     "tag": "Diplomacy",
     "src": "The Indian Express",
-    "u": "https://indianexpress.com/article/india/bangladesh-summons-indian-high-commissioner-over-sheikh-hasinas-failed-border-crossing-attempt-11025156/",
+    "u": "https://indianexpress.com/article/india/bangladesh-summons-indian-envoy-over-sheikh-hasina-petrapole-bid-delhi-cites-legitimate-precautions-11025940/",
     "d": "29 Dec",
     "img": "dhaka"
+   },
+   {
+    "t": "Trump lets chip curbs on China become law but will not sign them",
+    "s": "The act bars sales of Nvidia's advanced Blackwell chips to China and takes effect on January 1. In the same post he suggested Taiwan is part of China, which Taiwan rejected. Beijing has warned of retaliation.",
+    "why": "Chip rules now shape where AI can be built. Indian firms buying advanced hardware should expect more checks on where it ends up.",
+    "tag": "Trade",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it",
+    "d": "29 Dec",
+    "img": "taipei"
+   },
+   {
+    "t": "Unconfirmed: Houthis say a Saudi airstrike killed 28 in Mocha",
+    "s": "The toll for the Yemeni port comes from the Houthi-run health ministry and has not been independently checked. Yemen's Saudi-backed government says its forces aimed at armed Houthis and denies targeting civilians.",
+    "why": "Mocha lies on the Red Sea, a main route between India and Europe. More fighting there can mean longer and costlier voyages.",
+    "tag": "Conflict",
+    "src": "Business Recorder / Reuters",
+    "u": "https://www.brecorder.com/news/40455792/yemens-houthis-say-saudi-airstrike-kills-28-in-mocha",
+    "d": "29 Dec",
+    "img": "mocha"
    },
    {
     "t": "Qatari gas carrier is hit in the Strait of Hormuz",
@@ -138,34 +158,24 @@ window.NEWS={
     "img": "lngcarrier"
    },
    {
-    "t": "Fighting near Ethiopia's border drives thousands from eastern Sudan",
-    "s": "The UN migration agency counted 3,550 people newly displaced in two days. Sudan has called Ethiopia an aggressor for allegedly backing the rebel RSF force, which Ethiopia denies.",
-    "why": "The UN is warning of a wider regional war. A civil war that pulls in a neighbour becomes much harder to end.",
+    "t": "Russian attacks kill three in Zaporizhzhia before a prisoner swap",
+    "s": "Two men died at a business and a woman in a residential building. Russia and Ukraine plan to exchange 700 prisoners each ahead of a New Year's ceasefire. Ukraine is warning of another large attack before then.",
+    "why": "Fighting often rises just before a truce. The swap shows that practical deals can still be made while the war goes on.",
     "tag": "Conflict",
     "src": "Al Jazeera",
-    "u": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+    "u": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
+    "d": "29 Dec",
+    "img": "zaporizhzhia"
+   },
+   {
+    "t": "UN alarmed by fighting in eastern Sudan near the Ethiopian border",
+    "s": "Its aid chief cited reports of civilian deaths and thousands fleeing Gedaref state. More than 200,000 refugees and displaced people already live there. Sudan accuses Ethiopia of backing the rebel RSF, which Ethiopia denies.",
+    "why": "The UN is warning of a wider regional war. A civil war that pulls in a neighbour becomes much harder to end.",
+    "tag": "Conflict",
+    "src": "BBC",
+    "u": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
     "d": "29 Dec",
     "img": "khartoum"
-   },
-   {
-    "t": "Putin accepts responsibility for a missile that entered Finland",
-    "s": "He blamed a technical fault for the cruise missile, which Finland says it shot down on 23 December. Finland's president said Putin had apologised and called that 'quite rare'.",
-    "why": "Finland is a NATO member, so a stray missile could have led to something far bigger. The phone call shows why direct contact between rivals matters.",
-    "tag": "Diplomacy",
-    "src": "BBC",
-    "u": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
-    "d": "28 Dec",
-    "img": "helsinki"
-   },
-   {
-    "t": "China condemns the Cuba strike but praises a 'historic' year with the US",
-    "s": "Foreign minister Wang Yi called the attack arbitrary and against international law. In the same speech he said ties with Washington had steadied after a run of meetings between the two leaders.",
-    "why": "China is criticising the US in public while protecting the relationship. India has to weigh what a calmer US-China link means for its own position.",
-    "tag": "Diplomacy",
-    "src": "Al Jazeera",
-    "u": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties",
-    "d": "29 Dec",
-    "img": "beijing"
    },
    {
     "t": "Floods hit Gaza's tent camps as officials warn of extreme danger",
@@ -196,16 +206,6 @@ window.NEWS={
     "u": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report",
     "d": "29 Dec",
     "img": "weatherradar"
-   },
-   {
-    "t": "Storm kills three on the US East Coast and grounds 1,750 flights",
-    "s": "Falling trees killed two people in Virginia and one near New York City. Hundreds of thousands of homes and businesses lost power. Heavy snow left drivers stuck on Virginia highways for hours.",
-    "why": "One storm knocked out travel and power together. It is a useful reminder of why firms plan for several failures at once.",
-    "tag": "Weather",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
-    "d": "28 Dec",
-    "img": "snowplow"
    }
   ],
   "business": [
@@ -240,24 +240,54 @@ window.NEWS={
     "img": "mumbai"
    },
    {
-    "t": "Bill would lift the foreign ownership limit in state banks to 49%",
-    "s": "The limit is 20% today. A cap on voting rights would keep the government in control. Brokerage Jefferies says the plan also gives bank chiefs longer terms and reshapes boards.",
-    "why": "It is a live case study in governance: how to bring in outside capital and discipline without giving up public control.",
+    "t": "Government says it has no plan to privatise state-run banks",
+    "s": "The junior finance minister told the Rajya Sabha that no sale or further merger is being considered. The state will keep trimming its holdings while the banks stay public. India has 12 such banks after earlier mergers.",
+    "why": "A separate bill would raise the foreign ownership limit in these banks. Together they suggest a plan to bring in capital without giving up control.",
     "tag": "Regulation",
-    "src": "Mint",
-    "u": "https://www.livemint.com/market/stock-market-news/sbi-pnb-bank-of-baroda-shares-jefferies-sees-up-to-22-upside-in-psu-bank-stocks-as-government-plans-fdi-limit-hike-11798530174970.html",
+    "src": "The Economic Times",
+    "u": "https://economictimes.indiatimes.com/news/economy/policy/government-has-no-plans-to-privatise-public-sector-banks-or-pursue-further-mergers/articleshow/137143299.cms",
     "d": "29 Dec",
     "img": "pnb"
    },
    {
-    "t": "Factory output growth slows to 2.8% in November",
-    "s": "Industrial production had grown 13.2% in October on the first estimate. The government says the timing of festivals left fewer working days. Mining shrank 4.7%, while electricity and gas supply rose 9.8%.",
-    "why": "One month can mislead when holidays move. Reading October and November together gives a fairer picture of demand.",
-    "tag": "Economy",
-    "src": "DD India",
-    "u": "https://ddindia.co.in/2026/12/indias-industrial-production-growth-at-2-8-in-november-2026/",
-    "d": "28 Dec",
-    "img": "factory"
+    "t": "Panel of MPs says India is not ready for full crypto regulation",
+    "s": "The finance committee wants existing laws used to protect investors for now, without making crypto legal tender. It found gaps in protecting customers when a provider fails. Nine providers were reported inactive or wound up.",
+    "why": "Clients in this area will face tax and money-laundering checks but no single rulebook. That leaves safekeeping of customer assets as the main risk.",
+    "tag": "Regulation",
+    "src": "The Economic Times",
+    "u": "https://economictimes.indiatimes.com/news/economy/finance/india-not-ready-for-comprehensive-crypto-regulation-says-parliamentary-panel/articleshow/137139530.cms",
+    "d": "29 Dec",
+    "img": "bitcoin"
+   },
+   {
+    "t": "New RBI rules on fraud compensation start on January 1",
+    "s": "Victims tricked into a small payment can claim 85% of the loss or ₹25,000, whichever is lower, once in a lifetime. The loss must be ₹50,000 or less and reported within five days. Banks must prove the customer was at fault.",
+    "why": "The burden of proof moves to the bank. That means better logs, faster complaint handling and stronger fraud controls.",
+    "tag": "Regulation",
+    "src": "The Federal",
+    "u": "https://thefederal.com/category/personal-finance/rbi-digital-fraud-rules-2027-who-can-claim-compensation-and-who-cant-249168",
+    "d": "29 Dec",
+    "img": "cards"
+   },
+   {
+    "t": "Five firms cleared to build rare earth magnet plants in India",
+    "s": "They have two years to set up a combined 5,400 tonnes of yearly capacity. The ₹7,280 crore scheme pays mostly through incentives tied to sales. The magnets go into electric vehicles, wind power, electronics and defence.",
+    "why": "India depends on imported magnets, so export curbs abroad can stop factories here. Paying on sales rather than promises is a useful policy design.",
+    "tag": "Supply chain",
+    "src": "The Economic Times",
+    "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/indias-rs-7280-crore-rare-earth-magnet-bet-takes-shape-as-five-firms-get-nod-to-set-up-plants/articleshow/137135564.cms",
+    "d": "29 Dec",
+    "img": "magnets"
+   },
+   {
+    "t": "SpiceJet stays grounded for another three weeks",
+    "s": "The airline has flown no scheduled flights since December 5 and has now cancelled them into late January. Salaries are more than six months behind. Its chairman told staff it will not shut down and is in talks with investors.",
+    "why": "This is a textbook cash crisis: no flights means no income to pay the dues that keep the planes on the ground.",
+    "tag": "Companies",
+    "src": "The Economic Times",
+    "u": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-extends-flight-suspension-until-at-least-january-20/articleshow/137142461.cms",
+    "d": "29 Dec",
+    "img": "spicejet"
    },
    {
     "t": "Cheap cooking gas leaves state oil firms with a ₹74,000 crore gap",
@@ -270,26 +300,6 @@ window.NEWS={
     "img": "lpgcylinder"
    },
    {
-    "t": "Phone makers say Chinese curbs on machinery are slowing India's plants",
-    "s": "Industry executives say Beijing is delaying equipment shipments and recalling engineers. They warn that new models and expansion could be held up. They have asked the government to help build the machines in India.",
-    "why": "India assembles phones at scale but depends on China for the tools. This is supply chain risk in its plainest form.",
-    "tag": "Supply chain",
-    "src": "The Economic Times",
-    "u": "https://economictimes.indiatimes.com/industry/cons-products/electronics/china-curbs-on-machinery-exports-threaten-indias-mobile-phone-production/articleshow/137120889.cms",
-    "d": "29 Dec",
-    "img": "smtline"
-   },
-   {
-    "t": "RBI tells non-bank lenders to tighten governance and widen funding",
-    "s": "Its yearly banking report says these lenders are now larger and closely tied to banks. Their credit reached 16.5% of GDP in March, up from 15.2% a year before. The RBI also flagged cyber threats and the fast spread of AI.",
-    "why": "Trouble at one large lender can spread through its bank loans. Expect more demand for checks on governance and technology risk.",
-    "tag": "Regulation",
-    "src": "BW Businessworld",
-    "u": "https://www.businessworld.in/article/rbi-flags-rising-bank-nbfc-linkages-cyber-risks-as-key-threats-to-financial-stability-640394",
-    "d": "29 Dec",
-    "img": "rbi"
-   },
-   {
     "t": "Tata trustees likely to discuss their rift on January 4",
     "s": "The Sir Dorabji Tata Trust board is expected to take up a letter from Maharashtra's charity commissioner. It told trustees to settle their differences or face legal action. The deadline is January 15.",
     "why": "The trusts control Tata Sons, which sits above the whole group. A dispute among a few trustees can reach many listed companies.",
@@ -298,19 +308,29 @@ window.NEWS={
     "u": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-trusts-likely-to-discuss-charity-commissioners-warning-to-resolve-trustee-differences-at-jan-4-meeting/articleshow/137132484.cms",
     "d": "29 Dec",
     "img": "contract"
-   },
-   {
-    "t": "Saudi Arabia's Kingdom Holding sells $2 billion of global shares",
-    "s": "Prince Alwaleed's firm trimmed stakes in more than 10 companies, including Meta, Uber, Citigroup and Alibaba. The sales ran from mid-November to Monday. It says it wants to put the money into new opportunities.",
-    "why": "Large investors rebalance after a strong run in technology shares. It shows how a holding company turns old bets into new ones.",
-    "tag": "Deals",
-    "src": "Mint",
-    "u": "https://www.livemint.com/market/saudi-prince-alwaleed-s-kingdom-holding-sells-2-billion-in-global-stocks-trims-stakes-in-meta-uber-citigroup-11798540623946.html",
-    "d": "29 Dec",
-    "img": "riyadh"
    }
   ],
   "tech": [
+   {
+    "t": "Google says a hacker stole code for two Gemini AI models",
+    "s": "The intruder used an employee's login details to get into a cloud testing system on December 24 and 25. The code belonged to Gemini 4 Hydrogen and Gemini 4 Carbon. Google sees no sign that the models were altered or that an insider helped.",
+    "why": "Test systems often hold valuable material with weaker guards than live ones. One stolen login was enough, even at a company this size.",
+    "tag": "AI security",
+    "src": "The Guardian",
+    "u": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+    "d": "29 Dec",
+    "img": "googleplex"
+   },
+   {
+    "t": "Cyber incidents at RBI-regulated firms double to 384 in 2026",
+    "s": "There were 181 in 2025. Reported losses rose from ₹76 crore to ₹419 crore, the government told the Rajya Sabha. The figures run to December 21, and some of the money may still be recovered.",
+    "why": "This is a solid number for the size of the problem in Indian finance. Losses grew much faster than incidents, so each case is costing more.",
+    "tag": "Cyber India",
+    "src": "The Economic Times",
+    "u": "https://economictimes.indiatimes.com/news/india/cybersecurity-incidents-at-rbi-regulated-entities-double-to-384-in-2026-losses-touch-rs-419-crore/articleshow/137144013.cms",
+    "d": "29 Dec",
+    "img": "rbi"
+   },
    {
     "t": "Bandhan Bank joins the list of Indian lenders hit by cyber incidents",
     "s": "The bank found the problem on Monday and says services are running normally. It has not said whether customer data was reached. Axis, Saraswat, Kotak and Bank of India are among others that reported incidents this month.",
@@ -342,16 +362,6 @@ window.NEWS={
     "img": "laptop"
    },
    {
-    "t": "The Indian Express tells readers of a data breach a month later",
-    "s": "Someone got into one of its APIs in late November and reached some email addresses and phone numbers. The notice went out on Sunday. The publisher has not said how many people are affected.",
-    "why": "The delay is the lesson. Once the DPDP breach rules apply, firms will have to tell people and the regulator much sooner.",
-    "tag": "Breach",
-    "src": "MediaNama",
-    "u": "https://www.medianama.com/2026/12/223-indian-express-data-breach-users-exposed/",
-    "d": "29 Dec",
-    "img": "newspapers"
-   },
-   {
     "t": "MeitY paper suggests user checks to fight 'digital arrest' scams",
     "s": "It says messaging and calling apps should verify people before letting them in. The cybercrime portal has logged over 66 lakh complaints and losses of about ₹55,000 crore in five years. Comments are open until January 31.",
     "why": "Verifying everyone means collecting more personal data. The hard part is cutting fraud without building a new privacy risk.",
@@ -372,14 +382,14 @@ window.NEWS={
     "img": "padlock"
    },
    {
-    "t": "PaperCut releases fixes for print servers under attack",
-    "s": "Versions 26.0.8 and 25.0.15 fix seven flaws, two of them critical. Attackers had linked up to four to take control of servers. PaperCut says to check for signs of a break-in even after updating.",
-    "why": "A patch closes the hole but does not remove an intruder. Good response plans treat patching and investigation as separate jobs.",
+    "t": "US agency adds SonicWall and two other flaws to its exploited list",
+    "s": "CISA cited evidence of attacks on SonicWall remote access devices, Movable Type and Rocket's terminal software. SonicWall itself says customer break-ins are not confirmed. Rocket wants customers to change mainframe passwords even after updating.",
+    "why": "This list is a practical guide to what to patch first. It ranks flaws by real attacks rather than by score alone.",
     "tag": "Vulnerability",
     "src": "The Hacker News",
-    "u": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "u": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
     "d": "29 Dec",
-    "img": "printer"
+    "img": "network"
    },
    {
     "t": "Attackers exploit a top-severity flaw in ByteDance's AI agent",
@@ -390,16 +400,6 @@ window.NEWS={
     "u": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
     "d": "29 Dec",
     "img": "robot"
-   },
-   {
-    "t": "Ansible Galaxy taken offline after hackers plant harmful code",
-    "s": "Attackers uploaded packages built to steal credentials, including users' GitHub access tokens. There is no proof that any token was taken. Researchers advise anyone who signed in with GitHub to revoke that access.",
-    "why": "Automation tools can reach many servers at once. Shared code should be checked before it runs, just like any other supplier.",
-    "tag": "Supply chain",
-    "src": "The Hacker News",
-    "u": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-    "d": "29 Dec",
-    "img": "code"
    },
    {
     "t": "India sees generative AI firms as service providers, minister says",

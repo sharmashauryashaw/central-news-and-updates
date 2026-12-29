@@ -275,53 +275,17 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:Aurora_environment_1600x900.jpg",
   "title": "Aurora environment 1600x900"
  },
- "seismograph": {
-  "by": "Z22",
-  "lic": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Seismogram_at_Weston_Observatory.JPG",
-  "title": "Seismogram at Weston Observatory"
- },
- "tejas": {
-  "by": "Bikash Das from bangalore, india",
-  "lic": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Tejas_-_Made_in_India_1st_Fighter_Plane_(16413042458).jpg",
-  "title": "Tejas - Made in India 1st Fighter Plane (16413042458)"
- },
- "ruralwork": {
-  "by": "எஸ்ஸார்",
-  "lic": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:A_agricultural_worker_works_with_Parambu_to_prepare_the_field_for_Paddy_plantation.jpg",
-  "title": "A agricultural worker works with Parambu to prepare the field for Paddy plantation"
- },
  "sbi": {
   "by": "Kuldeepburjbhalaike",
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:State_Bank_of_India,_Jhunir_branch.jpg",
   "title": "State Bank of India, Jhunir branch"
  },
- "seoul": {
-  "by": "Flickr - Laurie Nevay https://www.flickr.com/photos/laurienevay/",
-  "lic": "CC BY-SA 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Skyline_view_from_Seoul_City_(South_Korea).jpg",
-  "title": "Skyline view from Seoul City (South Korea)"
- },
  "whitehouse": {
   "by": "DJTechYT",
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:The_White_House_June_2024.jpg",
   "title": "The White House June 2024"
- },
- "tripoli": {
-  "by": "Jaw101ie",
-  "lic": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Tripoli_CBD.JPG",
-  "title": "Tripoli CBD"
- },
- "scaffolding": {
-  "by": "Acabashi",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Building_construction,_The_Roundway,_Tottenham,_London_01.jpg",
-  "title": "Building construction, The Roundway, Tottenham, London 01"
  },
  "fireengine": {
   "by": "Kavali Chandrakanth KCK",
@@ -1078,5 +1042,41 @@ window.PHOTOS={
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:International_HV_Series_Snow_Plow_Truck.jpg",
   "title": "International HV Series Snow Plow Truck"
+ },
+ "runningtrack": {
+  "by": "Petewarrior",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Brillia_Running_Stadium_track_(cropped).jpg",
+  "title": "Brillia Running Stadium track (cropped)"
+ },
+ "mocha": {
+  "by": "tower10",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mocha_Red_Sea_-_panoramio.jpg",
+  "title": "Mocha Red Sea - panoramio"
+ },
+ "taipei": {
+  "by": "Debjyoti Bardhan",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Taipei_skyline_at_dusk.jpg",
+  "title": "Taipei skyline at dusk"
+ },
+ "magnets": {
+  "by": "Suradnik50",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Neodimijski_magneti,_(Neodymium_magnets).JPG",
+  "title": "Neodimijski magneti, (Neodymium magnets)"
+ },
+ "spicejet": {
+  "by": "Md Shaifuzzaman Ayon",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:VT-SYT_SpiceJet_Boeing_737-700_VGHS.jpg",
+  "title": "VT-SYT SpiceJet Boeing 737-700 VGHS"
+ },
+ "googleplex": {
+  "by": "Dietmar Rabich",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mountain_View_(CA,_USA),_Charleston_Road,_Google-Schild_--_2022_--_2896.jpg",
+  "title": "Mountain View (CA, USA), Charleston Road, Google-Schild -- 2022 -- 2896"
  }
 };
