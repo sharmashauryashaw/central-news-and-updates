@@ -275,35 +275,11 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:Aurora_environment_1600x900.jpg",
   "title": "Aurora environment 1600x900"
  },
- "sbi": {
-  "by": "Kuldeepburjbhalaike",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:State_Bank_of_India,_Jhunir_branch.jpg",
-  "title": "State Bank of India, Jhunir branch"
- },
- "whitehouse": {
-  "by": "DJTechYT",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:The_White_House_June_2024.jpg",
-  "title": "The White House June 2024"
- },
- "fireengine": {
-  "by": "Kavali Chandrakanth KCK",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Fire_Engine_Vehicle_at_Victoria_Maternity_Hospital,_Hyderabad.jpg",
-  "title": "Fire Engine Vehicle at Victoria Maternity Hospital, Hyderabad"
- },
  "pnb": {
   "by": "Meet.arpit99",
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:PNB_Head_Office.jpg",
   "title": "PNB Head Office"
- },
- "datepalm": {
-  "by": "Dinesh Valke",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Phoenix_sylvestris_255498788.jpg",
-  "title": "Phoenix sylvestris 255498788"
  },
  "evm": {
   "by": "Shagil Kannur",
@@ -322,12 +298,6 @@ window.PHOTOS={
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Skyline_02.jpg",
   "title": "Tel Aviv Skyline 02"
- },
- "belgrade": {
-  "by": "Janos Guljas",
-  "lic": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Pobednik_monument,_Kalemegdan,_Belgrade.jpg",
-  "title": "Pobednik monument, Kalemegdan, Belgrade"
  },
  "dhaka": {
   "by": "Tarunno",
@@ -359,35 +329,17 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Island_Skyline_2009.jpg",
   "title": "Hong Kong Island Skyline 2009"
  },
- "coppermine": {
-  "by": "Diego Delso",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Mina_de_Chuquicamata,_Calama,_Chile,_2016-02-01,_DD_110-112_PAN.JPG",
-  "title": "Mina de Chuquicamata, Calama, Chile, 2016-02-01, DD 110-112 PAN"
- },
  "freighttrain": {
   "by": "Belur Ashok from Secunderabad, India",
   "lic": "CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:PUNE_WDG_-_4_(33885768526).jpg",
   "title": "PUNE WDG - 4 (33885768526)"
  },
- "canberra": {
-  "by": "Thennicke",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Parliament_House_at_dusk,_Canberra_ACT.jpg",
-  "title": "Parliament House at dusk, Canberra ACT"
- },
  "ottawa": {
   "by": "Saffron Blaze",
   "lic": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
   "title": "Centre Block - Parliament Hill"
- },
- "chalkboard": {
-  "by": "Jérémy Barande",
-  "lic": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:CMAP_-_Centre_de_Math%C3%A9matiques_Appliqu%C3%A9es_de_l%27Ecole_polytechnique.jpg",
-  "title": "CMAP - Centre de Mathématiques Appliquées de l'Ecole polytechnique"
  },
  "smartphone": {
   "by": "Yuri Samoilov",
@@ -424,12 +376,6 @@ window.PHOTOS={
   "lic": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Tehran-Alborz-March_2006.jpg",
   "title": "Tehran-Alborz-March 2006"
- },
- "beirut": {
-  "by": "Dominik Tefert",
-  "lic": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Pigeons_Rock01.JPG",
-  "title": "Pigeons Rock01"
  },
  "vidhanasoudha": {
   "by": "Moheen Reeyad",
@@ -1078,5 +1024,59 @@ window.PHOTOS={
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Mountain_View_(CA,_USA),_Charleston_Road,_Google-Schild_--_2022_--_2896.jpg",
   "title": "Mountain View (CA, USA), Charleston Road, Google-Schild -- 2022 -- 2896"
+ },
+ "pakyong": {
+  "by": "sarvajanik",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pakyong_Airport_-_55252417259.jpg",
+  "title": "Pakyong Airport - 55252417259"
+ },
+ "refuel": {
+  "by": "Unknown authorUnknown author or not provided",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:COMMERCIAL_JET_AIRCRAFT_BEING_REFUELED_AT_CLEVELAND_HOPKINS_INTERNATIONAL_AIRPORT_CLEVELAND_OHIO_-_NARA_-_17499256.jpg",
+  "title": "COMMERCIAL JET AIRCRAFT BEING REFUELED AT CLEVELAND HOPKINS INTERNATIONAL AIRPORT CLEVELAND OHIO - NARA - 17499256"
+ },
+ "seoul": {
+  "by": "Cjb8293",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg",
+  "title": "Republic of Korea capitol"
+ },
+ "pentagon": {
+  "by": "\"DoD photo by Master Sgt. Ken Hammond, U.S. Air Force.\"",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Pentagon_US_Department_of_Defense_building.jpg",
+  "title": "The Pentagon US Department of Defense building"
+ },
+ "courthouse": {
+  "by": "aismallard",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Thurgood_Marshall_United_States_Courthouse_2018-06-14.jpg",
+  "title": "Thurgood Marshall United States Courthouse 2018-06-14"
+ },
+ "delhiairport": {
+  "by": "Biswarup Ganguly",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Terminal_3_Interior_-_Indira_Gandhi_International_Airport_-_New_Delhi_2016-08-08_9230.JPG",
+  "title": "Terminal 3 Interior - Indira Gandhi International Airport - New Delhi 2016-08-08 9230"
+ },
+ "bercy": {
+  "by": "Art Anderson",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ministere_de_l%27Economie_et_des_Finance_-_Paris,_France_-_panoramio.jpg",
+  "title": "Ministere de l'Economie et des Finance - Paris, France - panoramio"
+ },
+ "bom": {
+  "by": "DesiBoy101",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Maharashtra_Pune_Main_branch.jpg",
+  "title": "Bank of Maharashtra Pune Main branch"
+ },
+ "jeddahport": {
+  "by": "Meshari Alawfi",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jeddah_Islamic_Port.jpg",
+  "title": "Jeddah Islamic Port"
  }
 };
