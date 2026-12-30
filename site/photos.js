@@ -275,18 +275,6 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:Aurora_environment_1600x900.jpg",
   "title": "Aurora environment 1600x900"
  },
- "pnb": {
-  "by": "Meet.arpit99",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:PNB_Head_Office.jpg",
-  "title": "PNB Head Office"
- },
- "evm": {
-  "by": "Shagil Kannur",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Contr_Unit_of_Electronic_Voting_Machine_2.jpg",
-  "title": "Contr Unit of Electronic Voting Machine 2"
- },
  "srinagar": {
   "by": "Suhail Skindar Sofi",
   "lic": "CC BY-SA 4.0",
@@ -323,41 +311,11 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:Hotel_Nacional_y_Malecon_de_La_Habana.jpg",
   "title": "Hotel Nacional y Malecon de La Habana"
  },
- "hongkong": {
-  "by": "WiNG",
-  "lic": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Island_Skyline_2009.jpg",
-  "title": "Hong Kong Island Skyline 2009"
- },
- "freighttrain": {
-  "by": "Belur Ashok from Secunderabad, India",
-  "lic": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:PUNE_WDG_-_4_(33885768526).jpg",
-  "title": "PUNE WDG - 4 (33885768526)"
- },
- "ottawa": {
-  "by": "Saffron Blaze",
-  "lic": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
-  "title": "Centre Block - Parliament Hill"
- },
  "smartphone": {
   "by": "Yuri Samoilov",
   "lic": "CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Facebook_app_icon_on_smartphone_screen_(perspective_render)_(49896915791).jpg",
   "title": "Facebook app icon on smartphone screen (perspective render) (49896915791)"
- },
- "jaipur": {
-  "by": "Wander-earth",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Hawa_Mahal_in_Jaipur_India.jpg",
-  "title": "Hawa Mahal in Jaipur India"
- },
- "male": {
-  "by": "Shahee Ilyas",
-  "lic": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Male-total.jpg",
-  "title": "Male-total"
  },
  "offshorerig": {
   "by": "Thanhvinhnguyen",
@@ -1078,5 +1036,47 @@ window.PHOTOS={
   "lic": "CC BY 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Jeddah_Islamic_Port.jpg",
   "title": "Jeddah Islamic Port"
+ },
+ "southblock": {
+  "by": "Rswarath",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Secretariat_Building,_South_Block_,_Republic_of_India.jpg",
+  "title": "Secretariat Building, South Block , Republic of India"
+ },
+ "ankara": {
+  "by": "Tolga Bakı",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ankara_Castle_Panorama_Alaeddin_Mosque_City_View_2026.jpg",
+  "title": "Ankara Castle Panorama Alaeddin Mosque City View 2026"
+ },
+ "fishingboat": {
+  "by": "BOMBMAN",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fishing_Boats_Rameswaram.jpg",
+  "title": "Fishing Boats Rameswaram"
+ },
+ "flydubai": {
+  "by": "Md Shaifuzzaman Ayon",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:FlyDubai_-_A6-FGI_-_Boeing_737-8KN_-_89648E_-_60962_-_VGHS.jpg",
+  "title": "FlyDubai - A6-FGI - Boeing 737-8KN - 89648E - 60962 - VGHS"
+ },
+ "smbc": {
+  "by": "Suikotei",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sumitomo_Mitsui_Banking_Corporation_Takao_Branch.jpg",
+  "title": "Sumitomo Mitsui Banking Corporation Takao Branch"
+ },
+ "macbook": {
+  "by": "Ryan Riggins ryan_riggins",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Laptop_and_a_mug_(Unsplash).jpg",
+  "title": "Laptop and a mug (Unsplash)"
+ },
+ "hydrogentrain": {
+  "by": "Manojkhurana",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jind_Junction.jpeg",
+  "title": "Jind Junction"
  }
 };
