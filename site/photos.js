@@ -287,12 +287,6 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:Hotel_Nacional_y_Malecon_de_La_Habana.jpg",
   "title": "Hotel Nacional y Malecon de La Habana"
  },
- "smartphone": {
-  "by": "Yuri Samoilov",
-  "lic": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Facebook_app_icon_on_smartphone_screen_(perspective_render)_(49896915791).jpg",
-  "title": "Facebook app icon on smartphone screen (perspective render) (49896915791)"
- },
  "tehran": {
   "by": "No machine-readable author provided. Shervinafshar assumed (based on copyright c",
   "lic": "CC BY-SA 3.0",
@@ -323,12 +317,6 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:Snowy_Higddhway_4012.jpg",
   "title": "Snowy Higddhway 4012"
  },
- "delhismog": {
-  "by": "wili hybrid Original uploader was Lokantha at en.wikipedia. Later version(s) wer",
-  "lic": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Smog_in_the_skies_of_Delhi,_India.jpg",
-  "title": "Smog in the skies of Delhi, India"
- },
  "sebi": {
   "by": "Jimmy vikas",
   "lic": "CC BY-SA 3.0",
@@ -347,47 +335,17 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:Gran_Santiago_Tower,_Views_from_San_Crit%C3%B3bal_Hill_-_Santiago_-_Chile_04.jpg",
   "title": "Gran Santiago Tower, Views from San Critóbal Hill - Santiago - Chile 04"
  },
- "gaganyaan": {
-  "by": "Dean Sumith",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Actual_crew_module_used_during_the_Pad_Abort_Test_(PAT)_of_Crew_Escape_System_(CES).jpg",
-  "title": "Actual crew module used during the Pad Abort Test (PAT) of Crew Escape System (CES)"
- },
  "quantum": {
   "by": "D-Wave Systems, Inc.",
   "lic": "CC BY 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:DWave_128chip.jpg",
   "title": "DWave 128chip"
  },
- "coastguard": {
-  "by": "BellaNYork",
-  "lic": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Indian_Coast_Guard_Ship_at_sea_in_action.jpg",
-  "title": "Indian Coast Guard Ship at sea in action"
- },
  "goldjewellery": {
   "by": "Syed Sajidul Islam",
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Bridal_gold_jewellery_in_Bangladeshi_wedding.jpg",
   "title": "Bridal gold jewellery in Bangladeshi wedding"
- },
- "eurostar": {
-  "by": "0x010C",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:2016-02_Eurostar_trains.jpg",
-  "title": "2016-02 Eurostar trains"
- },
- "evcharger": {
-  "by": "Syced",
-  "lic": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Electric_charging_of_Tokyo_Gas_car_2.jpg",
-  "title": "Electric charging of Tokyo Gas car 2"
- },
- "gazacoast": {
-  "by": "Obaida alnakhala",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Gaza_sea_port.jpg",
-  "title": "Gaza sea port"
  },
  "passport": {
   "by": "Gpkp",
@@ -1078,5 +1036,47 @@ window.PHOTOS={
   "lic": "CC0",
   "page": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E5%B4%97_Longgang_Blvd_%E4%BD%B3%E5%85%86%E6%A5%AD_Kaisa_Plaza_mall_shop_BYD_car_showroom_October_2024_R12S_01.jpg",
   "title": "SZ 深圳 Shenzhen 龍崗 Longgang Blvd 佳兆業 Kaisa Plaza mall shop BYD car showroom October 2024 R12S 01"
+ },
+ "gurez": {
+  "by": "Journo Mohsin",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_02.jpg",
+  "title": "Gurez Valley 02"
+ },
+ "cotton": {
+  "by": "Nanditha Gogate, WELL Labs",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mature_cotton_boll_in_Raichur,_Karnataka.jpg",
+  "title": "Mature cotton boll in Raichur, Karnataka"
+ },
+ "medsea": {
+  "by": "MohanadAYoussef",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Mediterranean_Sea_of_Alexandria.jpg",
+  "title": "The Mediterranean Sea of Alexandria"
+ },
+ "losangeles": {
+  "by": "Dreamyshade",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Los_Angeles_skyline_from_the_Harbor_Freeway.jpg",
+  "title": "Los Angeles skyline from the Harbor Freeway"
+ },
+ "niamey": {
+  "by": "Vincent van Zeijst",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Niger,_Niamey,_Dunes_(1),_landscape.jpg",
+  "title": "Niger, Niamey, Dunes (1), landscape"
+ },
+ "icici": {
+  "by": "Curvasingh",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Icici_bank_financial_district_hyderabad.jpg",
+  "title": "Icici bank financial district hyderabad"
+ },
+ "nicobar": {
+  "by": "Rama Narayanan H",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:DSCN2343_(2).jpg",
+  "title": "DSCN2343 (2)"
  }
 };
