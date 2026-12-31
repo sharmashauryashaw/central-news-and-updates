@@ -275,35 +275,11 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:Aurora_environment_1600x900.jpg",
   "title": "Aurora environment 1600x900"
  },
- "srinagar": {
-  "by": "Suhail Skindar Sofi",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Dal_Lake_Hazratbal_Srinagar.jpg",
-  "title": "Dal Lake Hazratbal Srinagar"
- },
- "telaviv": {
-  "by": "Ynhockey",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Skyline_02.jpg",
-  "title": "Tel Aviv Skyline 02"
- },
- "dhaka": {
-  "by": "Tarunno",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Skyline_View_of_the_City_of_Dhaka_on_a_Cloudy_Day.jpg",
-  "title": "Skyline View of the City of Dhaka on a Cloudy Day"
- },
  "kyiv": {
   "by": "Suicasmo",
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_20190505-3.jpg",
   "title": "Maidan Nezalezhnosti 20190505-3"
- },
- "wheatfield": {
-  "by": "Satpal Dandiwal",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Wheat_in_Punjab,_India.jpg",
-  "title": "Wheat in Punjab, India"
  },
  "havana": {
   "by": "Hmaglione10",
@@ -316,18 +292,6 @@ window.PHOTOS={
   "lic": "CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Facebook_app_icon_on_smartphone_screen_(perspective_render)_(49896915791).jpg",
   "title": "Facebook app icon on smartphone screen (perspective render) (49896915791)"
- },
- "offshorerig": {
-  "by": "Thanhvinhnguyen",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:On_Sea.jpg",
-  "title": "On Sea"
- },
- "sellafield": {
-  "by": "Reading Tom",
-  "lic": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Sellafield.jpg",
-  "title": "Sellafield"
  },
  "tehran": {
   "by": "No machine-readable author provided. Shervinafshar assumed (based on copyright c",
@@ -395,23 +359,11 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:DWave_128chip.jpg",
   "title": "DWave 128chip"
  },
- "cauvery": {
-  "by": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Kaveri_Atmaveda_Upstream_Srirangapatna_Jul22_A7C_02116.jpg",
-  "title": "Kaveri Atmaveda Upstream Srirangapatna Jul22 A7C 02116"
- },
  "coastguard": {
   "by": "BellaNYork",
   "lic": "CC0",
   "page": "https://commons.wikimedia.org/wiki/File:Indian_Coast_Guard_Ship_at_sea_in_action.jpg",
   "title": "Indian Coast Guard Ship at sea in action"
- },
- "camel": {
-  "by": "Alexandr frolov",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Camelus_bactrianus_in_western_Mongolia_06.jpg",
-  "title": "Camelus bactrianus in western Mongolia 06"
  },
  "goldjewellery": {
   "by": "Syed Sajidul Islam",
@@ -1078,5 +1030,53 @@ window.PHOTOS={
   "lic": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Jind_Junction.jpeg",
   "title": "Jind Junction"
+ },
+ "maputo": {
+  "by": "Andrew Moore from Johannesburg, South Africa",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Avenida_24_de_Julho_Maputo_(391897906).jpg",
+  "title": "Avenida 24 de Julho Maputo (391897906)"
+ },
+ "athens": {
+  "by": "A.Savin",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_50_View_from_Philopappos_-_Acropolis_Hill.jpg",
+  "title": "Attica 06-13 Athens 50 View from Philopappos - Acropolis Hill"
+ },
+ "ustreasury": {
+  "by": "Wisneyykarin",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg",
+  "title": "United States Treasury building 2023"
+ },
+ "brazilstf": {
+  "by": "Daderot",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_building_in_Brasilia_-_DSC00283.JPG",
+  "title": "Supremo Tribunal Federal building in Brasilia - DSC00283"
+ },
+ "hongkong": {
+  "by": "Ank Kumar",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Exchange_Square_(%E4%BA%A4%E6%98%93%E5%BB%A3%E5%A1%B2),_Hong_Kong_Stock_Exchange,_Hong_Kong_SAR,_China_(Ank_Kumar,_Infosys_Limited)_03.jpg",
+  "title": "Exchange Square (交易廣塲), Hong Kong Stock Exchange, Hong Kong SAR, China (Ank Kumar, Infosys Limited) 03"
+ },
+ "nist": {
+  "by": "dokaspar",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NIST_North_Building_-_panoramio.jpg",
+  "title": "NIST North Building - panoramio"
+ },
+ "woolworths": {
+  "by": "Bahnfrend",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Woolworths_Booragoon,_2026_(01).jpg",
+  "title": "Woolworths Booragoon, 2026 (01)"
+ },
+ "carport": {
+  "by": "MPCROOYW GROAHMOIOE",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E5%B4%97_Longgang_Blvd_%E4%BD%B3%E5%85%86%E6%A5%AD_Kaisa_Plaza_mall_shop_BYD_car_showroom_October_2024_R12S_01.jpg",
+  "title": "SZ 深圳 Shenzhen 龍崗 Longgang Blvd 佳兆業 Kaisa Plaza mall shop BYD car showroom October 2024 R12S 01"
  }
 };
