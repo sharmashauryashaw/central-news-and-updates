@@ -299,18 +299,6 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:Vidhana_Soudha,_front_(01).jpg",
   "title": "Vidhana Soudha, front (01)"
  },
- "krabi": {
-  "by": "Wolfgang Holzem",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:16.Ko_Hong_Island_-_Andaman_Sea_-_Krabi_Province,_Thailand.jpg",
-  "title": "16.Ko Hong Island - Andaman Sea - Krabi Province, Thailand"
- },
- "pipeline": {
-  "by": "jasonwoodhead23",
-  "lic": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Pipeline_right_of_ways_(25224881585).jpg",
-  "title": "Pipeline right of ways (25224881585)"
- },
  "snowroad": {
   "by": "Haljackey",
   "lic": "CC BY 2.0",
@@ -322,30 +310,6 @@ window.PHOTOS={
   "lic": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:SEBI_Bhavan.jpg",
   "title": "SEBI Bhavan"
- },
- "itamaraty": {
-  "by": "Fwsbsb",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Itamaraty_6.jpg",
-  "title": "Palácio do Itamaraty 6"
- },
- "santiago": {
-  "by": "3BRBS",
-  "lic": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Gran_Santiago_Tower,_Views_from_San_Crit%C3%B3bal_Hill_-_Santiago_-_Chile_04.jpg",
-  "title": "Gran Santiago Tower, Views from San Critóbal Hill - Santiago - Chile 04"
- },
- "quantum": {
-  "by": "D-Wave Systems, Inc.",
-  "lic": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:DWave_128chip.jpg",
-  "title": "DWave 128chip"
- },
- "goldjewellery": {
-  "by": "Syed Sajidul Islam",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Bridal_gold_jewellery_in_Bangladeshi_wedding.jpg",
-  "title": "Bridal gold jewellery in Bangladeshi wedding"
  },
  "passport": {
   "by": "Gpkp",
@@ -1078,5 +1042,41 @@ window.PHOTOS={
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:DSCN2343_(2).jpg",
   "title": "DSCN2343 (2)"
+ },
+ "steelplant": {
+  "by": "SuLTan0203",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bokaro_Steel_Plant.jpg",
+  "title": "Bokaro Steel Plant"
+ },
+ "male": {
+  "by": "Smiskin at English Wikipedia",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Male_skyline.jpg",
+  "title": "Male skyline"
+ },
+ "railstation": {
+  "by": "Ravi Dwivedi",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Platform_14_and_15_of_New_Delhi_railway_station.jpg",
+  "title": "Platform 14 and 15 of New Delhi railway station"
+ },
+ "ottawa": {
+  "by": "Óðinn",
+  "lic": "CC BY-SA 2.5 ca",
+  "page": "https://commons.wikimedia.org/wiki/File:Parliament_Hill_from_the_Ottawa_River.JPG",
+  "title": "Parliament Hill from the Ottawa River"
+ },
+ "guwahati": {
+  "by": "BhuyanBhaskar",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gandhi_Mandap_view_point.jpg",
+  "title": "Gandhi Mandap view point"
+ },
+ "albany": {
+  "by": "Beyond My Ken",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2019_New_York_State_Capitol_southeast_facade,_Albany,_New_York.jpg",
+  "title": "2019 New York State Capitol southeast facade, Albany, New York"
  }
 };

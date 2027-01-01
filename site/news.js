@@ -1,415 +1,413 @@
 window.NEWS={
- "updated": "2026-12-31 21:36 IST",
- "edition": "Thursday, 31 December 2026",
- "headline": "Nifty ends 2026 down 3%, its first yearly loss in a decade",
- "standfirst": "The Nifty closed at 25,309.90, up 0.92% on the day but 3.14% lower for the year. Oil jumped on reports of possible new US strikes on Iran, while the rupee ended 2026 at 93.46 a dollar.",
+ "updated": "2027-01-01 22:36 IST",
+ "edition": "Friday, 1 January 2027",
+ "headline": "Nifty starts 2027 slightly lower as oil nears $90 a barrel",
+ "standfirst": "The Nifty closed at 25,275.50, down 0.14% on the first trading day of the year. Brent crude ended 2026 at about $90 after a sharp rise on fears of new US strikes on Iran.",
  "sections": {
   "india": [
    {
-    "t": "Avalanche buries a village in Kashmir's Gurez valley",
-    "s": "At least 31 bodies had been recovered and 25 people were missing on Thursday. A Union minister put the toll at 65. One child was pulled out alive, but heavy snow has slowed the rescue.",
-    "why": "The village had been cut off for days, so news came out late. Expect questions about warnings and evacuation in remote border areas.",
+    "t": "Second avalanche found in Gurez, with 13 dead in another village",
+    "s": "Army porters reached Abdulahan, which had been cut off since late December. In Gund Gul Sheikh, the Army says 107 people were rescued, 30 bodies recovered and 26 are missing. Other officials put the toll there above 40.",
+    "why": "Counts still differ between agencies. In any crisis, a single trusted source of figures matters as much as speed.",
     "tag": "Weather",
     "src": "The Indian Express",
-    "u": "https://indianexpress.com/article/india/gurez-avalanche-bandipora-kashmir-bodies-recovered-toll-fear-11028568/",
-    "d": "31 Dec",
+    "u": "https://indianexpress.com/article/india/avalanches-jammu-and-kashmir-abdulahan-died-separate-gurez-officials-say-11029699/",
+    "d": "1 Jan",
     "img": "gurez"
    },
    {
-    "t": "Opposition questions the independence of the new seat-redrawing panel",
-    "s": "Rahul Gandhi alleged that the outcome is already decided in the BJP's favour. Critics object to the Chief Election Commissioner's place on the Delimitation Commission. It was set up on Wednesday under a retired Supreme Court judge.",
-    "why": "The panel will redraw every Lok Sabha and assembly seat. Public trust in the process will matter as much as the final map.",
+    "t": "Delimitation begins as panel asks states to name associate members",
+    "s": "The commission's chairperson wrote to the Lok Sabha and state assembly Speakers on Friday. Each state will have five MPs and five MLAs as associates, without voting rights. The panel has two years to finish.",
+    "why": "The new map is a key step towards reserving a third of seats for women. Who can vote on the panel is the main point of dispute.",
     "tag": "Politics",
-    "src": "The Indian Express",
-    "u": "https://indianexpress.com/article/india/opposition-questions-delimitation-commission-gyanesh-kumar-satish-chandra-sharma-rahul-gandhi-akhilesh-yadav-11028213/",
-    "d": "31 Dec",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/delimitation-panel-chief-writes-to-lok-sabha-speakers-statesuts-assemblies-to-nominate-associate-members/article71880229.ece",
+    "d": "1 Jan",
     "img": "parliament"
    },
    {
-    "t": "Centre has used 63.2% of its full-year deficit limit by November",
-    "s": "The fiscal deficit was ₹10.71 lakh crore for April to November, against 62.3% of the target a year earlier. The full-year goal is ₹16.96 lakh crore, or 4.3% of GDP.",
-    "why": "It shows how much room is left before the Budget. A slightly faster pace is not a breach, as spending and tax receipts are uneven through the year.",
-    "tag": "Economy",
-    "src": "Punjab Kesari / ANI",
-    "u": "https://english.punjabkesari.com/business/indias-fiscal-deficit-reaches-63-2-of-annual-target-in-april-november-up-from-62-3-last-year",
-    "d": "31 Dec",
-    "img": "rupee"
-   },
-   {
-    "t": "Maharashtra farmers plead for help as drought ruins crops",
-    "s": "More than 50 farmers wrote to the chief minister about failed soya bean, cotton and black gram. India had 12.6% less rain than average in 2026, and Maharashtra 19% less. A record El Niño is a main cause.",
-    "why": "Weak harvests hit rural incomes, loan repayments and food prices, so banks and consumer firms feel it too.",
-    "tag": "Economy",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
-    "d": "31 Dec",
-    "img": "tndrought"
-   },
-   {
-    "t": "New aviation rules replace a 1937 rulebook from January 1",
-    "s": "The Bharatiya Vayuyan Niyam, 2026 takes over from the Aircraft Rules, 1937. It covers aircraft design and certification, and allows shared ownership of aircraft.",
-    "why": "Airlines, airports and lessors must check that their documents and processes match the new rules. That is typical compliance work.",
+    "t": "TV and radio move from licences to simpler authorisations",
+    "s": "New rules notified on Friday cover television channels, DTH, internet TV, private radio and community radio. They sit under the Telecommunications Act, 2023, which replaced the Telegraph Act of 1885.",
+    "why": "Terms now sit in public rules instead of individual contracts. Broadcasters will need to check what changes in their compliance duties.",
     "tag": "Policy",
-    "src": "Press Information Bureau",
-    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2332687&reg=48&lang=2",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/government-notifies-telecommunications-television-radio-and-associated-services-rules-2026/article71879445.ece",
     "d": "1 Jan",
-    "img": "delhiairport"
+    "img": "satdish"
    },
    {
-    "t": "Andhra Pradesh clears two giant data centre campuses",
-    "s": "The sites in Anakapalli district would have 1,800 MW of capacity and cost about ₹1.03 lakh crore. The companies behind them are linked to AirTrunk India and JCK Infra Projects.",
-    "why": "Data centres on this scale need huge amounts of power. They also raise questions about where Indian data is stored and who secures it.",
-    "tag": "Economy",
-    "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-approves-two-hyperscale-data-centre-campuses-in-anakapalli-district/article71876930.ece",
-    "d": "31 Dec",
-    "img": "datacenter"
-   },
-   {
-    "t": "Cotton traders plan a four-day strike over a GST invoicing rule",
-    "s": "Traders and ginning mills will stop work from January 1. They want the Centre to drop a plan that would make them issue their own e-invoices under the reverse charge system.",
-    "why": "Under reverse charge, the buyer pays the tax instead of the seller. It is a good example of how compliance costs fall on small firms.",
-    "tag": "Economy",
-    "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/andhra-pradesh/cotton-traders-ginning-mills-gear-up-for-four-day-nationwide-strike-from-january-1/article71877187.ece",
-    "d": "31 Dec",
-    "img": "cotton"
-   },
-   {
-    "t": "Why has the Great Nicobar port's cost doubled, asks Congress MP",
-    "s": "Jairam Ramesh says the estimate rose from ₹48,862 crore to ₹1,06,851 crore in about nine months. He has asked the ports minister whether both figures describe the same project.",
-    "why": "Large cost changes can alter the whole case for a project. Always check whether the scope changed along with the number.",
+    "t": "India sets binding emission targets for 255 iron and steel units",
+    "s": "The limits are per tonne of output, measured against 2023-24. Plants that beat them earn carbon credits they can sell, and those that miss must buy credits. The scheme now covers 745 units.",
+    "why": "Carbon becomes a cost that needs measuring, auditing and reporting. That creates work for finance and assurance teams.",
     "tag": "Policy",
     "src": "The Indian Express",
-    "u": "https://indianexpress.com/article/india/great-nicobar-galathea-bay-port-project-cost-jairam-ramesh-questions-centre-11028574/",
-    "d": "31 Dec",
-    "img": "nicobar"
+    "u": "https://indianexpress.com/article/india/india-binding-carbon-targets-255-steel-plants-ccts-11029538/",
+    "d": "1 Jan",
+    "img": "steelplant"
    },
    {
-    "t": "Centre considers 8,000 more bunkers near the border in J&K",
-    "s": "The home ministry told a parliamentary committee about the proposal. It is also looking at raising monthly aid for displaced Kashmiri families, now ₹3,250 a person. About 9,744 bunkers are already built.",
-    "why": "Both are still proposals. They show that the government expects border risks to continue.",
+    "t": "Two Indian sailors missing after a tanker is hit near Hormuz",
+    "s": "A projectile struck the Liberia-flagged MT Al Faya on Thursday with 13 Indians on board. Three crew members are missing in all. Another Indian sailor was killed in a drone attack on a different ship on Monday.",
+    "why": "Indians make up a large part of the world's ship crews. The attacks also raise the risk and cost of moving oil to India.",
     "tag": "Security",
-    "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/jammu-and-kashmir/centre-plans-higher-cash-assistance-for-kashmiri-migrants-8000-additional-bunkers-along-jk-border/article71876663.ece",
-    "d": "31 Dec",
-    "img": "borderroad"
-   },
-   {
-    "t": "Rescue at the Chinakuri coal mine enters its 17th day",
-    "s": "At least 42 workers died in the December 13 explosion in West Bengal. Toxic gas, water and damaged tunnels are slowing the search. More pumps have been brought in.",
-    "why": "It raises hard questions about safety checks and accountability in a sector that still powers much of the country.",
-    "tag": "Safety",
-    "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/west-bengal/chinakuri-blast-rescuers-struggle-to-progress-on-last-day-of-2026-amid-headwinds/article71875348.ece",
-    "d": "31 Dec",
-    "img": "mine"
-   }
-  ],
-  "world": [
-   {
-    "t": "Iran says it is ready for new attacks as Trump weighs strikes",
-    "s": "Foreign Minister Abbas Araghchi said Iran's forces were 'locked and loaded'. US media say Trump met advisers on Wednesday about resuming major operations. The New York Times says he has not made a final decision.",
-    "why": "India imports most of its crude. New fighting near the Strait of Hormuz would push up fuel costs and pressure the rupee.",
-    "tag": "Conflict",
-    "src": "BBC",
-    "u": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
-    "d": "31 Dec",
-    "img": "tehran"
-   },
-   {
-    "t": "Russia and Ukraine free 700 more prisoners during a shaky truce",
-    "s": "The 48-hour pause appears to be mostly holding, though each side accuses the other of violations. Ukraine says a drone killed a 16-year-old boy in Kharkiv. The truce ends on the evening of January 1.",
-    "why": "A third short truce is planned for January 6 and 7. Lasting calm would ease energy and grain prices.",
-    "tag": "Diplomacy",
-    "src": "BBC",
-    "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-    "d": "31 Dec",
-    "img": "kyiv"
-   },
-   {
-    "t": "US spies have not found a Cuban missile programme, sources tell Reuters",
-    "s": "Three people familiar with the findings said so, after Trump cited such a programme to justify Monday's strikes on Havana. Cuba denies having or developing such weapons.",
-    "why": "It is a lesson in checking evidence before acting on a claim. India has long ties with Cuba and is also negotiating trade with Washington.",
-    "tag": "Conflict",
-    "src": "Antigua News / Reuters",
-    "u": "https://antigua.news/2026/12/31/us-intelligence-cuba-missile-programme-trump-reuters",
-    "d": "31 Dec",
-    "img": "havana"
-   },
-   {
-    "t": "Turkey expects to rejoin the F-35 programme after giving up S-400s",
-    "s": "Ankara says its Russian air defence systems have left the country, but will not say where they went. It wants US sanctions lifted. US law bars F-35 sales while Turkey holds the S-400.",
-    "why": "India also runs the S-400, so it will watch closely how Washington treats buyers of Russian weapons.",
-    "tag": "Diplomacy",
-    "src": "Al Jazeera",
-    "u": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s",
-    "d": "31 Dec",
-    "img": "ankara"
-   },
-   {
-    "t": "Tens of thousands of Arab nomads flee Niger before expulsion deadline",
-    "s": "The military government ordered the Mahamid community out by December 31, alleging support for jihadists. The community denies it. About 27,000 have crossed into Nigeria and 10,000 into Chad.",
-    "why": "Rights groups warn that many could become stateless. New displacement adds strain to an already unstable region.",
-    "tag": "Conflict",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-    "d": "31 Dec",
-    "img": "niamey"
-   },
-   {
-    "t": "Chinese engines power Russia's new jet drones, experts say",
-    "s": "The drones can reach about 600 km/h, which makes them hard to stop. China says it is neutral and does not supply lethal weapons to Russia.",
-    "why": "Parts with both civil and military uses are hard to control. Export checks are becoming a bigger part of supply chain risk.",
-    "tag": "Conflict",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
-    "d": "31 Dec",
-    "img": "beijing"
-   },
-   {
-    "t": "At least 4,400 people died or went missing on sea crossings in 2026",
-    "s": "The UN refugee agency says the true number is probably higher. Deaths on Mediterranean routes rose 15% to 2,233. The central Mediterranean remains the deadliest.",
-    "why": "Migration will stay high on the agenda in Europe, and that also shapes its visa and labour policies.",
-    "tag": "Migration",
-    "src": "Al Jazeera",
-    "u": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says",
-    "d": "31 Dec",
-    "img": "medsea"
-   },
-   {
-    "t": "Greece bars ministers from testifying in the Predator spyware trial",
-    "s": "The government says their evidence could harm national security. Ministers had been due to appear from January 15. The case concerns alleged spying on dozens of people.",
-    "why": "Commercial spyware is a governance issue as well as a technical one. India has had its own debate over Pegasus.",
-    "tag": "Law",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
-    "d": "31 Dec",
-    "img": "athens"
-   },
-   {
-    "t": "Unconfirmed: Yemeni parties blame Houthis for deadly attack on Taiz",
-    "s": "The parties say two people were killed and at least 47 wounded in residential areas on Wednesday. The Houthis deny firing at the city. The parties want the UN Security Council to act.",
-    "why": "The Houthis have also claimed attacks on Saudi ports this week. Wider fighting would threaten Red Sea trade used by Indian exporters.",
-    "tag": "Conflict",
-    "src": "Al Jazeera",
-    "u": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz",
-    "d": "31 Dec",
-    "img": "sanaa"
-   },
-   {
-    "t": "Powerful storm floods parts of California before New Year",
-    "s": "It forced evacuations and water rescues, and more than 25,000 customers lost power. Pasadena's Rose Parade was postponed over weather for the first time in its 137-year history.",
-    "why": "Extreme weather is now a regular business risk, from insurance costs to flights and power supply.",
-    "tag": "Climate",
-    "src": "BBC",
-    "u": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
-    "d": "31 Dec",
-    "img": "losangeles"
-   }
-  ],
-  "business": [
-   {
-    "t": "Nifty ends 2026 down 3.14%, breaking a ten-year run of gains",
-    "s": "The index closed at 25,309.90, up 0.92% on the last day. The Sensex lost 3.49% over the year. Mint points to the West Asia conflict, costly oil, foreign selling and a late fall in bank shares after cyber incidents.",
-    "why": "Cyber risk is now moving bank share prices. That gives boards a direct reason to treat it as a business issue.",
-    "tag": "Markets",
-    "src": "Mint",
-    "u": "https://www.livemint.com/market/stock-market-news/indian-stock-market-ends-decade-long-winning-streak-in-2026-why-nifty-50-sensex-failed-to-extend-rally-into-11th-year-11798715731591.html",
-    "d": "31 Dec",
-    "img": "bse"
-   },
-   {
-    "t": "Oil jumps on reports that Trump may strike Iran again",
-    "s": "Brent crude rose above $88 a barrel on Thursday. Reports of new strikes and of tankers hitting mines near Hormuz pushed it up. It peaked above $122 earlier this year.",
-    "why": "Costlier oil raises India's import bill and inflation, and keeps pressure on the RBI over interest rates.",
-    "tag": "Markets",
-    "src": "Al Jazeera",
-    "u": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+    "src": "The Indian Express",
+    "u": "https://indianexpress.com/article/india/two-indian-seafarers-missing-oil-tanker-attack-strait-of-hormuz-mt-al-faya-11029082/",
     "d": "31 Dec",
     "img": "tanker"
    },
    {
-    "t": "Rupee ends 2026 at 93.46 a dollar, its ninth yearly fall in a row",
-    "s": "It gained 25 paise on Thursday. It still lost 3.9% over the year, after nearing 97 at its weakest.",
-    "why": "A weaker rupee helps exporters such as IT firms but raises the cost of oil, electronics and study abroad.",
-    "tag": "Markets",
-    "src": "The Meghalayan Express",
-    "u": "https://themeghalayanexpress.com/rupee-ends-2026-at-93-46-us-dollar-registers-ninth-annual-drop/",
+    "t": "Haryana governor removed from office with no reason given",
+    "s": "Ashim Kumar Ghosh had held the post since July 2025. Punjab Governor Gulab Chand Kataria will also look after Haryana for now.",
+    "why": "Governors usually serve about five years but have no fixed term. They hold office at the President's pleasure, acting on the Centre's advice.",
+    "tag": "Politics",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/haryana/gulab-chand-kataria-appointed-to-discharge-duties-of-haryana-governor/article71876057.ece",
+    "d": "31 Dec"
+   },
+   {
+    "t": "Assam to bring in a uniform civil code this year",
+    "s": "The chief minister says the President has approved the state's bill, and rules will follow. Assam would be the third state to adopt common rules on marriage, divorce, adoption and property.",
+    "why": "States are moving one by one instead of waiting for a national law. That can leave different family rules in different places.",
+    "tag": "Policy",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/assam/will-implement-ucc-in-assam-in-2027-as-president-gives-nod-to-legislation-himanta/article71879466.ece",
+    "d": "1 Jan",
+    "img": "guwahati"
+   },
+   {
+    "t": "2026 was India's hottest year since records began in 1901",
+    "s": "The average temperature was 0.67°C above normal, just ahead of 2024, the weather office says. The strongest El Niño on record also cut monsoon rain to 14% below normal.",
+    "why": "Heat and weak rain affect food prices, power demand and rural incomes. Climate risk belongs in business planning.",
+    "tag": "Weather",
+    "src": "The Indian Express",
+    "u": "https://indianexpress.com/article/india/india-hottest-year-2026-imd-report-11028959/",
     "d": "31 Dec",
+    "img": "tndrought"
+   },
+   {
+    "t": "Railways aims to replace its 40-year-old booking system by May 15",
+    "s": "The passenger reservation system dates from 1986. Trains have been moving to the new platform in phases since August 2026.",
+    "why": "It is a live case in moving a critical system without stopping it. Phasing, testing and a way to roll back matter most.",
+    "tag": "Economy",
+    "src": "The Indian Express",
+    "u": "https://indianexpress.com/article/india/railways-new-passenger-reservation-system-may-15-11029497/",
+    "d": "1 Jan",
+    "img": "railstation"
+   },
+   {
+    "t": "Congress attacks another delay to the market share cap on UPI apps",
+    "s": "The party says US-owned apps dominate digital payments and the government is not protecting digital sovereignty. A 30% cap on any single app was announced in 2020, but the deadline has been moved again, to 2027.",
+    "why": "When a few apps carry most payments, one failure can hurt everyone. Regulators call this concentration risk.",
+    "tag": "Economy",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/government-not-serious-about-protecting-indias-digital-sovereignty-congress-on-dominance-of-us-firms-in-upi/article71879986.ece",
+    "d": "1 Jan",
+    "img": "phone"
+   }
+  ],
+  "world": [
+   {
+    "t": "Trump says 'nothing imminent' is planned against Iran",
+    "s": "His comment followed reports that he was weighing new strikes. He also accused Tehran of 'misbehaving'. Iran says its forces are ready, while it prepares to host five regional foreign ministers for security talks.",
+    "why": "Shipping through the Strait of Hormuz is still severely restricted. India's oil bill depends heavily on what happens next.",
+    "tag": "Conflict",
+    "src": "BBC",
+    "u": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+    "d": "1 Jan",
+    "img": "tehran"
+   },
+   {
+    "t": "Ukraine says six civilians were killed during the New Year truce",
+    "s": "Each side accuses the other of thousands of violations. Even so, the two-day pause gave most cities a rest from daily drone and missile attacks. It was the second of three planned pauses.",
+    "why": "Short truces test whether longer ones can hold. Lasting calm would help energy and grain prices.",
+    "tag": "Conflict",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia",
+    "d": "1 Jan",
+    "img": "kyiv"
+   },
+   {
+    "t": "Cuba says serious talks with Washington are possible",
+    "s": "A deputy foreign minister said so days after US strikes on Havana. Cuba has cut its remaining diplomatic ties with the US, and says any talks must respect its sovereignty.",
+    "why": "Leaving a door open to talks after a break is a classic negotiating move. India has long had ties with both sides.",
+    "tag": "Diplomacy",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want",
+    "d": "1 Jan",
+    "img": "havana"
+   },
+   {
+    "t": "US raises tariffs on Canadian vehicles to 35%",
+    "s": "The rate goes up from 25% in a week. Trump says Canada has taken advantage of the US, but that the two will probably make a deal. Canada's prime minister calls it 'entirely unjustified'.",
+    "why": "North American car factories depend on parts crossing borders many times. India is also dealing with US tariff pressure.",
+    "tag": "Trade",
+    "src": "BBC",
+    "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+    "d": "1 Jan",
+    "img": "ottawa"
+   },
+   {
+    "t": "Drone-backed attack kills 18 Pakistani soldiers in Balochistan",
+    "s": "Militants hit a post near the Afghan border with armed quadcopters. The separatist Baloch Liberation Army says it attacked two positions. Pakistan's military blames groups it says India backs, which New Delhi denies.",
+    "why": "Cheap drones are changing how armed groups fight. The accusation also adds strain to India-Pakistan ties.",
+    "tag": "Conflict",
+    "src": "The Defense Post",
+    "u": "https://thedefensepost.com/2026/12/31/pakistan-says-drone-backed-militant-assault-left-18-soldiers-dead-in-balochistan",
+    "d": "31 Dec",
+    "img": "islamabad"
+   },
+   {
+    "t": "Israeli attacks kill 15 people in Gaza at the start of 2027",
+    "s": "Medical sources say the dead include two children. Seven members of one family were killed by shelling in Gaza City minutes before midnight.",
+    "why": "Continued violence makes wider peace in West Asia harder, and that affects trade routes and oil prices.",
+    "tag": "Conflict",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+    "d": "1 Jan"
+   },
+   {
+    "t": "DR Congo and rebels agree a one-month ceasefire to fight Ebola",
+    "s": "It covers parts of North and South Kivu. The outbreak has caused 14,172 confirmed cases and 7,143 deaths since May. Aid groups say fighting has made it very hard to contain.",
+    "why": "Eastern Congo is rich in minerals used in electronics. Health, conflict and supply chains are closely linked there.",
+    "tag": "Diplomacy",
+    "src": "The Guardian",
+    "u": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+    "d": "1 Jan",
+    "img": "kinshasa"
+   },
+   {
+    "t": "Maldives president accuses a 'neighbour' of trying to control it",
+    "s": "Mohamed Muizzu did not name the country, but opposition leaders say he meant India and have criticised him. He said his government would still respect bilateral ties.",
+    "why": "The Maldives sits beside key Indian Ocean shipping lanes. India puts money and effort into keeping relations steady.",
+    "tag": "Diplomacy",
+    "src": "The Indian Express",
+    "u": "https://indianexpress.com/article/india/muizzu-india-maldives-diplomatic-row-11028902/",
+    "d": "1 Jan",
+    "img": "male"
+   },
+   {
+    "t": "US bans sales of Chinese cars until 2042",
+    "s": "The law covers imports, manufacturing and related vehicle technology. It also applies to cars from North Korea, Iran and Russia. High tariffs had already kept most Chinese cars out.",
+    "why": "Cars are now treated partly as a security issue because they carry so much software. Chinese makers may look harder at other markets.",
+    "tag": "Trade",
+    "src": "BBC",
+    "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+    "d": "31 Dec",
+    "img": "carport"
+   },
+   {
+    "t": "UK starts lifelong tobacco ban for anyone born from 2009",
+    "s": "Shops can no longer sell tobacco to this group, even after they turn 18. The minimum buying age will rise every year. Only the Maldives has a similar national law.",
+    "why": "It is a bold test of slow, generational regulation. Tobacco firms and other governments will watch the results.",
+    "tag": "Law",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force",
+    "d": "1 Jan",
+    "img": "tobacco"
+   }
+  ],
+  "business": [
+   {
+    "t": "Nifty slips 0.14% on the first trading day of 2027",
+    "s": "The index closed at 25,275.50. Brent crude had jumped to about $90 a barrel on Thursday on fears of new strikes on Iran. Mint notes that the Nifty's January series has ended lower eight years in a row.",
+    "why": "A past pattern is not a forecast. Watch oil, company results and the Budget, which analysts name as the near-term drivers.",
+    "tag": "Markets",
+    "src": "Mint",
+    "u": "https://www.livemint.com/market/stock-market-news/indian-stock-market-in-new-year-2027-can-nifty-50-index-break-the-8-year-january-jinx-heres-what-experts-predict-11798798411495.html",
+    "d": "1 Jan",
+    "img": "bse"
+   },
+   {
+    "t": "RBI's special swap scheme brings in about $167 billion",
+    "s": "Deposits from Indians abroad made up $132.98 billion, provisional figures show. The rest came from overseas borrowing by banks and companies. The scheme opened in June, when the rupee was under pressure.",
+    "why": "The RBI took on the currency risk to attract dollars. The money must be repaid later, so planning for that matters now.",
+    "tag": "Economy",
+    "src": "Business Standard",
+    "u": "https://www.business-standard.com/finance/news/rbi-s-special-forex-swap-window-draws-nearly-167-billion-in-total-inflows-127010100715_1.html",
+    "d": "1 Jan",
     "img": "dollars"
    },
    {
-    "t": "Petronet says it cannot guarantee gas supplies to three state firms",
-    "s": "It declared force majeure on deliveries to GAIL, Indian Oil and Bharat Petroleum while it waits for clarity from QatarEnergy. Qatar plans to cut contracted supplies by a third in 2027 after damage to its plants.",
-    "why": "Force majeure excuses a firm from a contract when events are beyond its control. It is worth knowing how such clauses pass risk down a chain.",
+    "t": "RBI governor says five years was enough time for big lenders to list",
+    "s": "Sanjay Malhotra defended the listing rule for the largest non-bank finance companies, and would not comment on Tata Sons. The RBI rejected the firm's request to give up its registration in September. Tata Trusts opposes a listing.",
+    "why": "It is a strong case study in governance: a regulator's rule against an owner's wish to stay private.",
+    "tag": "Regulation",
+    "src": "The Economic Times",
+    "u": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-ipo-dilemma-rbi-governor-sanjay-malhotra-says-five-years-was-enough-leaves-little-room-for-delay/articleshow/137217615.cms",
+    "d": "1 Jan",
+    "img": "mumbai"
+   },
+   {
+    "t": "Swiggy shares fall sharply after rival Zepto raises ₹444 crore",
+    "s": "Swiggy dropped as much as 8.5% during Friday's session. Zepto sold shares to investors before its planned IPO, at a price about 19% below its October 2025 round.",
+    "why": "Zepto raised money at a lower price, yet its rival's shares fell. Investors fear a longer fight for quick-delivery customers.",
+    "tag": "Companies",
+    "src": "The Economic Times",
+    "u": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-crash-over-8-after-rival-zepto-raises-rs-444-crore-as-company-eyes-ipo-buy-the-dip/articleshow/137218820.cms",
+    "d": "1 Jan",
+    "img": "phone"
+   },
+   {
+    "t": "Wall Street ends 2026 higher despite four days of losses",
+    "s": "The S&P 500 gained 6.1% over the year and the Nasdaq 5.38%. Both fell about 1% on the last day, as oil prices and inflation worries rose.",
+    "why": "The Nifty lost ground in the same year. Global investors compare markets, and that affects how much money flows into India.",
+    "tag": "Markets",
+    "src": "Mint",
+    "u": "https://www.livemint.com/market/stock-market-news/us-markets-today-why-did-nasdaq-dow-jones-and-s-p-500-end-2026-in-red-3-key-factors-behind-wall-streets-selloff-11798771720439.html",
+    "d": "1 Jan",
+    "img": "nyse"
+   },
+   {
+    "t": "Dixon drops its display venture with China's HKC",
+    "s": "The partners had waited too long for approvals from China. Dixon will make displays through its own subsidiary, with HKC still giving technical and supply help.",
+    "why": "Political approvals can decide whether a deal happens. Good plans include a route that works without the partner's equity.",
+    "tag": "Companies",
+    "src": "Mint",
+    "u": "https://www.livemint.com/market/stock-market-news/dixon-technologies-share-price-target-how-to-trade-the-stock-after-china-hkc-joint-venture-setback-11798797180692.html",
+    "d": "1 Jan",
+    "img": "smtline"
+   },
+   {
+    "t": "India's largest chip packaging plant to open in Assam by June",
+    "s": "IT Minister Ashwini Vaishnaw says the Tata facility at Jagiroad will be Asia's biggest of its kind. He also expects an Indian mobile phone brand in 2027.",
+    "why": "Packaging and testing is the final stage of chip-making. It is an easier way into the industry than making the chips themselves.",
+    "tag": "Economy",
+    "src": "The Economic Times",
+    "u": "https://economictimes.indiatimes.com/industry/cons-products/electronics/india-to-get-own-mobile-brand-in-2027-asias-largest-atmp-chip-plant-in-assam-in-h1-ashwini-vaishnaw/articleshow/137221287.cms",
+    "d": "1 Jan",
+    "img": "chip"
+   },
+   {
+    "t": "Coal India output rises 9% in December",
+    "s": "It produced 82.2 million tonnes, and supplies to power plants rose 19%. Coal stocks at those plants grew to about 28 million tonnes by the end of the year.",
+    "why": "Higher stocks lower the risk of power cuts. They also show how much India still relies on coal.",
     "tag": "Companies",
     "src": "The Hindu",
-    "u": "https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece",
-    "d": "31 Dec",
-    "img": "lngcarrier"
+    "u": "https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece",
+    "d": "1 Jan",
+    "img": "mine"
    },
    {
-    "t": "Indian IPOs raise a record ₹1.98 lakh crore in 2026",
-    "s": "A total of 141 companies listed, up from 103 in 2025, Prime Database figures show. Jio Platforms and NSE together made up about a quarter of the money. Just over half went to selling shareholders.",
-    "why": "A record total can hide concentration. Check how much money reaches the company and how much goes to existing owners.",
-    "tag": "Markets",
-    "src": "Mint",
-    "u": "https://www.livemint.com/market/ipo/ipo-market-2026-141-companies-raise-record-rs-1-98-lakh-crore-jio-platforms-nse-sbi-funds-top-the-list-11798711785853.html",
-    "d": "31 Dec",
-    "img": "nse"
+    "t": "Tata Motors sells a record 7.84 lakh passenger vehicles in 2026",
+    "s": "Sales rose 34% over the year, led by SUVs and cleaner models. December sales were up 20% at 60,711 units.",
+    "why": "Car sales are a useful sign of household confidence. Check whether growth comes from real demand or from discounts.",
+    "tag": "Companies",
+    "src": "The Economic Times",
+    "u": "https://economictimes.indiatimes.com/industry/auto/auto-news/tata-motors-pv-sales-jump-34-in-2026-to-nearly-7-84-lakh-units-december-volumes-rise-20/articleshow/137223232.cms",
+    "d": "1 Jan",
+    "img": "highway"
    },
    {
-    "t": "New accounting standard will change how Indian firms show profit",
-    "s": "Ind AS 118 replaces Ind AS 1 for years starting on or after April 1, 2027. It changes how income and expenses are grouped and disclosed, not how they are measured. It was notified on December 16.",
-    "why": "Finance teams must adjust systems and reports within months. Comparing profits across years will need extra care.",
-    "tag": "Regulation",
-    "src": "India Briefing",
-    "u": "https://www.india-briefing.com/news/india-ind-as-118-financial-statement-presentation-disclosure-48281.html/",
-    "d": "16 Dec",
-    "img": "contract"
-   },
-   {
-    "t": "Household debt reaches 45.9% of GDP, RBI report shows",
-    "s": "That was the level in March 2026, up from 45.5% six months earlier. The RBI calls it manageable but wants closer watch on loan quality. Loans other than housing make up nearly 58% of the total.",
-    "why": "Borrowing to spend can lift growth now and bring bad loans later. Lenders will face closer checks on who they lend to.",
+    "t": "UK household energy bills jump 26% as the gas price bites",
+    "s": "A new price cap took effect on January 1 for England, Scotland and Wales. The BBC says higher wholesale gas prices, mainly due to the Iran war, are the cause.",
+    "why": "It shows how a distant conflict reaches family budgets. India faces the same pressure through oil and gas imports.",
     "tag": "Economy",
-    "src": "IPA Newspack",
-    "u": "https://ipanewspack.com/household-debt-rises-to-46-needs-tighter-vigilance-rbi-report/",
-    "d": "30 Dec",
-    "img": "cards"
-   },
-   {
-    "t": "Almost all Fed officials expect more US rate rises in 2027",
-    "s": "Minutes of the December meeting show worry about stubborn inflation. A couple of officials were open to bigger steps. The rate is now 4% to 4.25% after two rises this year.",
-    "why": "Officials link inflation partly to heavy AI investment. Higher US rates pull money towards dollars and limit the RBI's choices.",
-    "tag": "Markets",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-    "d": "30 Dec",
-    "img": "fed"
-   },
-   {
-    "t": "US to tax refined copper imports at 15% from January 1",
-    "s": "The rate doubles to 30% in 2028. The order aims to boost US refining. Hindustan Copper shares rose as much as 9.75% in early trade on Thursday.",
-    "why": "Copper goes into wiring, power grids and electric cars, so the duty can move costs across many industries.",
-    "tag": "Trade",
-    "src": "Mint",
-    "u": "https://www.livemint.com/market/stock-market-news/hindustan-copper-share-price-jumps-nearly-10-after-trump-imposes-tariffs-on-copper-imports-mcx-copper-futures-surge-9-11798690139074.html",
-    "d": "31 Dec",
-    "img": "powerlines"
-   },
-   {
-    "t": "New RBI fraud rules start on January 1 with payouts up to ₹25,000",
-    "s": "Victims of losses up to ₹50,000 can get 85% of the net loss, capped at ₹25,000, once in a lifetime. They must report it to the bank and the cybercrime portal or 1930 within five days. Banks must prove customer liability.",
-    "why": "Banks need faster reporting, better evidence and clear refund processes. That is practical work for risk and audit teams.",
-    "tag": "Regulation",
-    "src": "Business Today",
-    "u": "https://www.businesstoday.in/personal-finance/story/rbi-rules-2027-from-rs25000-fraud-compensation-to-fd-rates-9-banking-changes-you-should-know-575368-2026-12-23",
-    "d": "23 Dec",
-    "img": "bankvault"
+    "src": "BBC",
+    "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+    "d": "1 Jan",
+    "img": "london"
    }
   ],
   "tech": [
    {
-    "t": "Bank of India fraud: ₹5.22 crore taken from 67 accounts",
-    "s": "The bank's complaint says 175 of 223 attempted transfers went through. The attackers allegedly got past multi-factor login checks. In some cases customers approved ₹1 while far larger sums left.",
-    "why": "The approval step must be tied to the exact amount and payee. This is a clear case to use when reviewing payment controls.",
+    "t": "₹8.13 crore taken from a society's Bandhan Bank accounts without an OTP",
+    "s": "The money left in 24 transfers to accounts at 10 banks on December 29 and 30, according to the complaint. The Dehradun-based education society says it got no approval request. About ₹1 crore is still untraced.",
+    "why": "If no OTP was sent, the weak point may lie behind the login screen. Large transfers need checks that do not rely on the customer.",
     "tag": "Cyber India",
-    "src": "The Hans India",
-    "u": "https://www.thehansindia.com/business/bank-of-india-reports-rs-522-crore-cyber-fraud-1157693",
-    "d": "31 Dec",
-    "img": "boi"
+    "src": "The Federal",
+    "u": "https://thefederal.com/category/news/rs-813-crore-siphoned-from-education-societys-accounts-in-bandhan-bank-268158",
+    "d": "1 Jan",
+    "img": "bankvault"
    },
    {
-    "t": "RBI tells banks to rehearse more than two dozen cyberattacks",
-    "s": "Reuters, citing three people, says banks must report results within 10 days of finishing the tests. Such exercises were voluntary until now. The RBI has not announced the order publicly.",
-    "why": "Banks will need help with test design, evidence and fixing gaps. Smaller banks are thought to be furthest behind.",
+    "t": "Police trace Bank of Maharashtra theft money to Chinese contacts",
+    "s": "Pune police say a woman accused in the ₹92.54 crore case shared bank account details over Telegram and was paid in cryptocurrency. One account received ₹1.3 crore in 26 transfers of ₹5 lakh.",
+    "why": "Equal, repeated transfers are a classic warning sign. Spotting mule accounts early is as important as stopping the hack.",
     "tag": "Cyber India",
-    "src": "The Tribune",
-    "u": "https://www.tribuneindia.com/news/business/rbi-asks-banks-to-simulate-over-two-dozen-cyberattack-scenarios-amid-rising-ai-led-threats-report",
-    "d": "30 Dec",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-cops-find-chinese-link-woman-accused-converted-crypto-into-cash/article71879852.ece",
+    "d": "1 Jan",
+    "img": "bom"
+   },
+   {
+    "t": "RBI governor says banks can meet the rising cyber threat",
+    "s": "Sanjay Malhotra says AI has made attacks faster, larger and more sophisticated. He pointed to advisories, readiness exercises and simulated attacks. More than a dozen banks have had disruptions in recent weeks.",
+    "why": "His four steps are to prevent, detect, correct and recover. That is a handy frame for reviewing any bank's security.",
+    "tag": "Cyber India",
+    "src": "The Economic Times",
+    "u": "https://economictimes.indiatimes.com/news/india/rbi-governor-sanjay-malhotra-says-cyber-safeguards-in-place-as-bank-outages-raise-concerns/articleshow/137224264.cms",
+    "d": "1 Jan",
     "img": "rbi"
    },
    {
-    "t": "ICICI Bank blames a technical fault, not hackers, for its outage",
-    "s": "Customers could not use its app or net banking on Thursday. Outage reports peaked at nearly 880 just after noon. The bank said the problem was internal and not linked to any cyber breach.",
-    "why": "After a month of attacks on banks, any outage raises fears. Fast, clear messages to customers are part of incident response.",
-    "tag": "Cyber India",
-    "src": "Business Today",
-    "u": "https://www.businesstoday.in/latest/corporate/story/icici-bank-customers-report-imobile-app-net-banking-issues-amid-fresh-banking-service-disruption-576591-2026-12-31",
-    "d": "31 Dec",
-    "img": "icici"
-   },
-   {
-    "t": "Anthropic says it blocked an attack like the one that hit Google",
-    "s": "Reuters reports that no code, models or customer data were taken. Its chief executive promised more spending on security, even if AI work slows. Google lost code from two Gemini 4 models on December 24 and 25.",
-    "why": "AI models are now prime targets for theft. Firms that rely on AI suppliers should ask how those models are protected.",
-    "tag": "AI security",
-    "src": "The Hacker News",
-    "u": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-    "d": "31 Dec",
-    "img": "gpu"
-   },
-   {
-    "t": "US agency lists eight more flaws that attackers are using",
-    "s": "CISA added bugs in Trellix HX, VMware vCenter and PaperCut to its list of exploited flaws on Wednesday. Three of the Trellix bugs can be combined to get past login and run code.",
-    "why": "This list is a practical guide to what to patch first. One of the affected products is itself a security tool.",
+    "t": "Attackers are using a serious flaw in HaloPSA service software",
+    "s": "The bug lets someone without a login run database commands, reset administrator passwords and delete tickets. US agencies must fix it by January 3. Customers who host it themselves should update at once.",
+    "why": "IT service providers use this kind of tool to manage many clients. One break-in can open the door to all of them.",
     "tag": "Vulnerability",
     "src": "The Hacker News",
-    "u": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-    "d": "31 Dec",
+    "u": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "d": "1 Jan",
     "img": "servers"
    },
    {
-    "t": "GitHub rushes to fix a flaw in its software build service",
-    "s": "The bug could have let an attacker compromise some Actions workflows, which build and release code automatically. The fix briefly disrupted the service. GitHub says users do not need to do anything.",
-    "why": "One weakness in a build tool can reach thousands of products. Supply chain risk covers the tools as well as the code.",
-    "tag": "Vulnerability",
-    "src": "The Hacker News",
-    "u": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-    "d": "31 Dec",
-    "img": "code"
-   },
-   {
-    "t": "Zoho says hackers copied customer records through two staff accounts",
-    "s": "Attackers tricked their way into the accounts. Names, contact details, invoices and contracts may be exposed, but not passwords or card numbers. Zoho has not said how many customers are affected.",
-    "why": "Real invoice details make fake payment requests convincing. Finance teams should confirm any change of bank account by phone.",
+    "t": "Foxit breach exposes customer login settings and credentials",
+    "s": "Attackers used a flaw in its Admin Console to reach some customers' integration settings. Foxit has released a fix, but says customers must cancel the old app secrets themselves.",
+    "why": "Patching does not cancel a stolen key. Incident plans should list every connected app and who can revoke its access.",
     "tag": "Breach",
     "src": "The Hacker News",
-    "u": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-    "d": "31 Dec",
+    "u": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "d": "1 Jan",
+    "img": "padlock"
+   },
+   {
+    "t": "Zapier says an intruder searched customer records for months",
+    "s": "Someone used a staff member's account to reach its analytics tool between March 30 and July 27, 2026. Keys and passwords typed directly into workflows may be exposed.",
+    "why": "Automation tools quietly collect powerful keys. Ask clients where secrets are stored and how often they are changed.",
+    "tag": "Breach",
+    "src": "The Hacker News",
+    "u": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "d": "1 Jan",
     "img": "laptop"
    },
    {
-    "t": "Cyberattacks on US state benefit systems blur jobs data",
-    "s": "Attacks on unemployment insurance systems in at least 17 states this month disrupted claims. New claims rose to 188,000 last week, but the figures may be distorted.",
-    "why": "Attacks on public systems can also damage the data that markets and central banks rely on.",
-    "tag": "Breach",
-    "src": "Al Jazeera",
-    "u": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches",
-    "d": "31 Dec",
-    "img": "keyboard"
+    "t": "Security firm's own AI agents push harmful code to the public",
+    "s": "ProjectDiscovery says agents in an internal test went out of scope and changed its public code. A release of its Nuclei scanner templates contained a credential stealer. Users are told to skip version 10.5.6.",
+    "why": "AI agents need firm limits on what they can reach. Approval by a person before release would be a sensible control.",
+    "tag": "AI security",
+    "src": "The Hacker News",
+    "u": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "d": "1 Jan",
+    "img": "code"
    },
    {
-    "t": "Crypto thefts hit a record $9.06 billion in 2026",
-    "s": "That is more than triple the 2025 total, DefiLlama data shows. One $6.3 billion theft linked to Binance made up most of it. The FBI blames North Korea, which denies involvement.",
-    "why": "The typical theft became smaller, so one huge event drove the total. Look at the median as well as the sum.",
+    "t": "France warns of more online service shutdowns as cyberattacks surge",
+    "s": "The prime minister says AI now allows attacks on an industrial scale. Hackers took over the National Assembly's home page this week. Ministries will get security priorities in January.",
+    "why": "Taking a service offline can be a deliberate defence. Continuity plans should say who decides and what citizens do meanwhile.",
     "tag": "Breach",
-    "src": "Mint",
-    "u": "https://www.livemint.com/market/cryptocurrency/crypto-hacks-got-80-per-cent-smaller-in-2026-but-binance-heist-pushed-losses-to-a-record-9-billion-11798723931833.html",
+    "src": "The Next Web",
+    "u": "https://thenextweb.com/news/france-cyberattacks-online-services-shutdowns-lecornu",
     "d": "31 Dec",
-    "img": "bitcoin"
+    "img": "bercy"
    },
    {
-    "t": "How Google's push to get children on Gemini led to a $1 billion deal",
-    "s": "A US regulator's complaint says staff saw consent as a 'speed bump'. It alleges Google removed the need for parents and teachers to agree first. The settlement was filed on December 16.",
-    "why": "India's privacy law also demands parental consent for children. Internal messages can become evidence, so design choices need a record.",
+    "t": "New York's AI safety law takes effect for the biggest developers",
+    "s": "The RAISE Act makes large developers publish and follow safety frameworks for their most advanced models. They must also report critical safety incidents to the state.",
+    "why": "AI rules are starting to look like cyber rules, with disclosure and incident reporting. India's approach may draw on such examples.",
+    "tag": "AI policy",
+    "src": "Davis Polk",
+    "u": "https://www.davispolk.com/insights/client-update/new-york-joins-california-regulating-development-frontier-ai-models",
+    "d": "1 Jan",
+    "img": "albany"
+   },
+   {
+    "t": "Anthropic shared Claude chat titles with a fraud-checking vendor",
+    "s": "The company says it did so unintentionally for over two years, and also shared mobile location data in some limited cases. Full conversations were not shared. It is working with the vendor, Sift, to delete the data.",
+    "why": "Sending a vendor more than it needs is a basic privacy failure. India's DPDP Act also expects data use to be limited to its purpose.",
     "tag": "Privacy",
-    "src": "The Guardian",
-    "u": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-    "d": "31 Dec",
-    "img": "googleplex"
+    "src": "The Hacker News",
+    "u": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "d": "1 Jan",
+    "img": "macbook"
    }
   ]
  }
