@@ -1,17 +1,17 @@
 window.NEWS={
- "updated": "2027-01-01 22:36 IST",
+ "updated": "2027-01-01 22:45 IST",
  "edition": "Friday, 1 January 2027",
  "headline": "Nifty starts 2027 slightly lower as oil nears $90 a barrel",
- "standfirst": "The Nifty closed at 25,275.50, down 0.14% on the first trading day of the year. Brent crude ended 2026 at about $90 after a sharp rise on fears of new US strikes on Iran.",
+ "standfirst": "The Nifty closed at 25,275.50, down 0.14% on the first trading day of the year. Brent crude ended 2026 at about $90 a barrel, and the dollar stood near ₹93.56.",
  "sections": {
   "india": [
    {
-    "t": "Second avalanche found in Gurez, with 13 dead in another village",
-    "s": "Army porters reached Abdulahan, which had been cut off since late December. In Gund Gul Sheikh, the Army says 107 people were rescued, 30 bodies recovered and 26 are missing. Other officials put the toll there above 40.",
-    "why": "Counts still differ between agencies. In any crisis, a single trusted source of figures matters as much as speed.",
+    "t": "Gurez avalanche toll reaches 72 as J&K orders an inquiry",
+    "s": "Ten people are still missing, and 120 survivors were airlifted on Friday. The inquiry will look at why barriers that soften avalanches were delayed in Gund Gul Sheikh, where 47 people died. Villagers had asked for them in November.",
+    "why": "A known risk, a delayed fix and a two-day mobile network failure made this worse. The same pattern appears in many risk reviews.",
     "tag": "Weather",
-    "src": "The Indian Express",
-    "u": "https://indianexpress.com/article/india/avalanches-jammu-and-kashmir-abdulahan-died-separate-gurez-officials-say-11029699/",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
     "d": "1 Jan",
     "img": "gurez"
    },
@@ -24,6 +24,16 @@ window.NEWS={
     "u": "https://www.thehindu.com/news/national/delimitation-panel-chief-writes-to-lok-sabha-speakers-statesuts-assemblies-to-nominate-associate-members/article71880229.ece",
     "d": "1 Jan",
     "img": "parliament"
+   },
+   {
+    "t": "Officials stay responsible for orders written with AI, High Court rules",
+    "s": "The Telangana High Court says AI may polish language or summarise records, but cannot decide rights, liabilities or penalties. Officials must not upload personal or confidential data to AI platforms.",
+    "why": "These are practical AI governance rules: human review, a checklist and clear accountability. Companies can use the same structure.",
+    "tag": "Courts",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
+    "d": "1 Jan",
+    "img": "telanganahc"
    },
    {
     "t": "TV and radio move from licences to simpler authorisations",
@@ -56,13 +66,14 @@ window.NEWS={
     "img": "tanker"
    },
    {
-    "t": "Haryana governor removed from office with no reason given",
-    "s": "Ashim Kumar Ghosh had held the post since July 2025. Punjab Governor Gulab Chand Kataria will also look after Haryana for now.",
-    "why": "Governors usually serve about five years but have no fixed term. They hold office at the President's pleasure, acting on the Centre's advice.",
-    "tag": "Politics",
+    "t": "MPs ask the government to study a single law on women's online safety",
+    "s": "A parliamentary committee says the present rules are spread over several laws, which causes overlaps and uneven enforcement. It wants a detailed reply within three months, covering platform accountability and support for victims.",
+    "why": "A new law could add duties for online platforms. For now it is a recommendation, not a bill.",
+    "tag": "Policy",
     "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/haryana/gulab-chand-kataria-appointed-to-discharge-duties-of-haryana-governor/article71876057.ece",
-    "d": "31 Dec"
+    "u": "https://www.thehindu.com/news/national/parliamentary-committee-asks-govt-to-consider-new-law-for-womens-online-safety/article71880369.ece",
+    "d": "1 Jan",
+    "img": "keyboard"
    },
    {
     "t": "Assam to bring in a uniform civil code this year",
@@ -75,16 +86,6 @@ window.NEWS={
     "img": "guwahati"
    },
    {
-    "t": "2026 was India's hottest year since records began in 1901",
-    "s": "The average temperature was 0.67°C above normal, just ahead of 2024, the weather office says. The strongest El Niño on record also cut monsoon rain to 14% below normal.",
-    "why": "Heat and weak rain affect food prices, power demand and rural incomes. Climate risk belongs in business planning.",
-    "tag": "Weather",
-    "src": "The Indian Express",
-    "u": "https://indianexpress.com/article/india/india-hottest-year-2026-imd-report-11028959/",
-    "d": "31 Dec",
-    "img": "tndrought"
-   },
-   {
     "t": "Railways aims to replace its 40-year-old booking system by May 15",
     "s": "The passenger reservation system dates from 1986. Trains have been moving to the new platform in phases since August 2026.",
     "why": "It is a live case in moving a critical system without stopping it. Phasing, testing and a way to roll back matter most.",
@@ -95,14 +96,14 @@ window.NEWS={
     "img": "railstation"
    },
    {
-    "t": "Congress attacks another delay to the market share cap on UPI apps",
-    "s": "The party says US-owned apps dominate digital payments and the government is not protecting digital sovereignty. A 30% cap on any single app was announced in 2020, but the deadline has been moved again, to 2027.",
-    "why": "When a few apps carry most payments, one failure can hurt everyone. Regulators call this concentration risk.",
-    "tag": "Economy",
+    "t": "Draft rules link motor insurance prices to traffic violations",
+    "s": "A clean record would cut the third-party premium by 1%, or 2% after two years. Vehicles with violations would pay 1% or 2% more. The draft also changes base premiums for most vehicle types.",
+    "why": "It is a simple example of pricing risk by behaviour. The amounts are small, so the effect on driving may be too.",
+    "tag": "Policy",
     "src": "The Hindu",
-    "u": "https://www.thehindu.com/news/national/government-not-serious-about-protecting-indias-digital-sovereignty-congress-on-dominance-of-us-firms-in-upi/article71879986.ece",
+    "u": "https://www.thehindu.com/news/national/centre-proposes-discounts-on-motor-insurance-premiums-for-safe-driving/article71880947.ece",
     "d": "1 Jan",
-    "img": "phone"
+    "img": "highway"
    }
   ],
   "world": [
@@ -137,14 +138,23 @@ window.NEWS={
     "img": "havana"
    },
    {
-    "t": "US raises tariffs on Canadian vehicles to 35%",
-    "s": "The rate goes up from 25% in a week. Trump says Canada has taken advantage of the US, but that the two will probably make a deal. Canada's prime minister calls it 'entirely unjustified'.",
-    "why": "North American car factories depend on parts crossing borders many times. India is also dealing with US tariff pressure.",
+    "t": "US raises tariffs on Canadian cars and many parts to 35%",
+    "s": "The rate goes up from 25%, and for the first time covers parts that a regional trade deal had shielded. It starts within a week of an official notice, which has no date yet. Canada calls it 'entirely unjustified'.",
+    "why": "North American car factories depend on parts crossing borders many times. It also shows that a signed trade deal may not prevent new tariffs.",
     "tag": "Trade",
-    "src": "BBC",
-    "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war",
     "d": "1 Jan",
     "img": "ottawa"
+   },
+   {
+    "t": "Israeli strikes kill at least 18 in Gaza, officials there say",
+    "s": "The Guardian calls it the bloodiest day since Israel's new government took office in early December. At least seven of the dead were from one family in Gaza City.",
+    "why": "Continued violence makes wider peace in West Asia harder, and that affects trade routes and oil prices.",
+    "tag": "Conflict",
+    "src": "The Guardian",
+    "u": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+    "d": "1 Jan"
    },
    {
     "t": "Drone-backed attack kills 18 Pakistani soldiers in Balochistan",
@@ -157,15 +167,6 @@ window.NEWS={
     "img": "islamabad"
    },
    {
-    "t": "Israeli attacks kill 15 people in Gaza at the start of 2027",
-    "s": "Medical sources say the dead include two children. Seven members of one family were killed by shelling in Gaza City minutes before midnight.",
-    "why": "Continued violence makes wider peace in West Asia harder, and that affects trade routes and oil prices.",
-    "tag": "Conflict",
-    "src": "Al Jazeera",
-    "u": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
-    "d": "1 Jan"
-   },
-   {
     "t": "DR Congo and rebels agree a one-month ceasefire to fight Ebola",
     "s": "It covers parts of North and South Kivu. The outbreak has caused 14,172 confirmed cases and 7,143 deaths since May. Aid groups say fighting has made it very hard to contain.",
     "why": "Eastern Congo is rich in minerals used in electronics. Health, conflict and supply chains are closely linked there.",
@@ -176,24 +177,24 @@ window.NEWS={
     "img": "kinshasa"
    },
    {
-    "t": "Maldives president accuses a 'neighbour' of trying to control it",
-    "s": "Mohamed Muizzu did not name the country, but opposition leaders say he meant India and have criticised him. He said his government would still respect bilateral ties.",
-    "why": "The Maldives sits beside key Indian Ocean shipping lanes. India puts money and effort into keeping relations steady.",
+    "t": "India plays down Maldives president's remark about a 'neighbour'",
+    "s": "Mohamed Muizzu said an unnamed neighbour wants to cause his country harm. India's foreign ministry replied that the Maldives has an important place in its Neighbourhood First policy.",
+    "why": "The Maldives sits beside key Indian Ocean shipping lanes. A calm reply keeps room for the relationship to recover.",
     "tag": "Diplomacy",
-    "src": "The Indian Express",
-    "u": "https://indianexpress.com/article/india/muizzu-india-maldives-diplomatic-row-11028902/",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/maldives-has-important-place-in-indias-neighbourhood-first-policy-mea/article71881170.ece",
     "d": "1 Jan",
     "img": "male"
    },
    {
-    "t": "US bans sales of Chinese cars until 2042",
-    "s": "The law covers imports, manufacturing and related vehicle technology. It also applies to cars from North Korea, Iran and Russia. High tariffs had already kept most Chinese cars out.",
-    "why": "Cars are now treated partly as a security issue because they carry so much software. Chinese makers may look harder at other markets.",
-    "tag": "Trade",
-    "src": "BBC",
-    "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
-    "d": "31 Dec",
-    "img": "carport"
+    "t": "Protests over Hezbollah's disarmament wound 24 in Lebanon's forces",
+    "s": "Protesters blocked roads around Beirut, including the one to the airport, on New Year's Eve. The army says its personnel came under attack with weapons, including a hand grenade. Two people were arrested.",
+    "why": "Disarming a group with its own forces is a hard test for any state. More unrest would add to the risks in West Asia.",
+    "tag": "Conflict",
+    "src": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters",
+    "d": "1 Jan",
+    "img": "beirut"
    },
    {
     "t": "UK starts lifelong tobacco ban for anyone born from 2009",
@@ -209,11 +210,11 @@ window.NEWS={
   "business": [
    {
     "t": "Nifty slips 0.14% on the first trading day of 2027",
-    "s": "The index closed at 25,275.50. Brent crude had jumped to about $90 a barrel on Thursday on fears of new strikes on Iran. Mint notes that the Nifty's January series has ended lower eight years in a row.",
-    "why": "A past pattern is not a forecast. Watch oil, company results and the Budget, which analysts name as the near-term drivers.",
+    "s": "The index closed at 25,275.50, its third weekly fall in a row, though by only 0.02% for the week. Foreign investors were net buyers, but Brent crude above $90 a barrel weighed on the market.",
+    "why": "Foreign buying and costly oil are pulling in opposite directions. Oil matters because India imports most of what it uses.",
     "tag": "Markets",
     "src": "Mint",
-    "u": "https://www.livemint.com/market/stock-market-news/indian-stock-market-in-new-year-2027-can-nifty-50-index-break-the-8-year-january-jinx-heres-what-experts-predict-11798798411495.html",
+    "u": "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-benchmarks-end-week-flat-as-west-asia-tensions-push-oil-above-90-11798805836611.html",
     "d": "1 Jan",
     "img": "bse"
    },
@@ -238,6 +239,16 @@ window.NEWS={
     "img": "mumbai"
    },
    {
+    "t": "RBI launches four digital platforms for banks and depositors",
+    "s": "One portal replaces 36 separate ones used to report on the Lead Bank Scheme. An updated UDGAM site lets people search for unclaimed deposits across 40 banks. Online regulatory reports and a new RBI website complete the set.",
+    "why": "Joining up reporting saves banks work and gives the regulator cleaner data. It also makes one portal more important to protect.",
+    "tag": "Regulation",
+    "src": "The420",
+    "u": "https://the420.in/rbi-launches-four-digital-platforms-to-simplify-banking-and-regulatory-reporting/",
+    "d": "1 Jan",
+    "img": "rbi"
+   },
+   {
     "t": "Swiggy shares fall sharply after rival Zepto raises ₹444 crore",
     "s": "Swiggy dropped as much as 8.5% during Friday's session. Zepto sold shares to investors before its planned IPO, at a price about 19% below its October 2025 round.",
     "why": "Zepto raised money at a lower price, yet its rival's shares fell. Investors fear a longer fight for quick-delivery customers.",
@@ -256,6 +267,16 @@ window.NEWS={
     "u": "https://www.livemint.com/market/stock-market-news/us-markets-today-why-did-nasdaq-dow-jones-and-s-p-500-end-2026-in-red-3-key-factors-behind-wall-streets-selloff-11798771720439.html",
     "d": "1 Jan",
     "img": "nyse"
+   },
+   {
+    "t": "New US copper tariff raises costs for Indian cable makers",
+    "s": "A 15% US duty on refined copper began on January 1 and is due to rise to 30% in 2028. Prices jumped as supplies may shift towards the US. Cable makers could charge more, but may not recover all of the extra cost.",
+    "why": "A tariff between other countries can still change Indian costs. The key question is how much a company can pass on to customers.",
+    "tag": "Economy",
+    "src": "Mint",
+    "u": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html",
+    "d": "1 Jan",
+    "img": "powerlines"
    },
    {
     "t": "Dixon drops its display venture with China's HKC",
@@ -278,16 +299,6 @@ window.NEWS={
     "img": "chip"
    },
    {
-    "t": "Coal India output rises 9% in December",
-    "s": "It produced 82.2 million tonnes, and supplies to power plants rose 19%. Coal stocks at those plants grew to about 28 million tonnes by the end of the year.",
-    "why": "Higher stocks lower the risk of power cuts. They also show how much India still relies on coal.",
-    "tag": "Companies",
-    "src": "The Hindu",
-    "u": "https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece",
-    "d": "1 Jan",
-    "img": "mine"
-   },
-   {
     "t": "Tata Motors sells a record 7.84 lakh passenger vehicles in 2026",
     "s": "Sales rose 34% over the year, led by SUVs and cleaner models. December sales were up 20% at 60,711 units.",
     "why": "Car sales are a useful sign of household confidence. Check whether growth comes from real demand or from discounts.",
@@ -296,19 +307,19 @@ window.NEWS={
     "u": "https://economictimes.indiatimes.com/industry/auto/auto-news/tata-motors-pv-sales-jump-34-in-2026-to-nearly-7-84-lakh-units-december-volumes-rise-20/articleshow/137223232.cms",
     "d": "1 Jan",
     "img": "highway"
-   },
-   {
-    "t": "UK household energy bills jump 26% as the gas price bites",
-    "s": "A new price cap took effect on January 1 for England, Scotland and Wales. The BBC says higher wholesale gas prices, mainly due to the Iran war, are the cause.",
-    "why": "It shows how a distant conflict reaches family budgets. India faces the same pressure through oil and gas imports.",
-    "tag": "Economy",
-    "src": "BBC",
-    "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-    "d": "1 Jan",
-    "img": "london"
    }
   ],
   "tech": [
+   {
+    "t": "CERT-In plans to triple its staff as AI-led attacks rise",
+    "s": "Officials told The Hindu the national cyber agency will recruit hundreds of people, up from about 150 now. Researchers complain of slow replies to their reports and of flaws that are never made public.",
+    "why": "More staff could mean faster advisories and closer follow-up with companies. It also signals strong demand for cyber skills in India.",
+    "tag": "Cyber India",
+    "src": "The Hindu",
+    "u": "https://www.thehindu.com/news/national/cert-in-may-ramp-up-hiring-amid-increase-in-ai-led-cyberattacks/article71879913.ece",
+    "d": "1 Jan",
+    "img": "cyberlock"
+   },
    {
     "t": "₹8.13 crore taken from a society's Bandhan Bank accounts without an OTP",
     "s": "The money left in 24 transfers to accounts at 10 banks on December 29 and 30, according to the complaint. The Dehradun-based education society says it got no approval request. About ₹1 crore is still untraced.",
@@ -350,14 +361,14 @@ window.NEWS={
     "img": "servers"
    },
    {
-    "t": "Foxit breach exposes customer login settings and credentials",
-    "s": "Attackers used a flaw in its Admin Console to reach some customers' integration settings. Foxit has released a fix, but says customers must cancel the old app secrets themselves.",
-    "why": "Patching does not cancel a stolen key. Incident plans should list every connected app and who can revoke its access.",
+    "t": "Virginia declares a state of emergency over cyberattacks",
+    "s": "The US state released up to $12 million and called in its National Guard for 45 days. Attacks over Christmas affected social services systems and a vendor that hosts a state website.",
+    "why": "Treating a cyberattack like a natural disaster unlocks money and people quickly. Response plans should set out what triggers that step.",
     "tag": "Breach",
-    "src": "The Hacker News",
-    "u": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-    "d": "1 Jan",
-    "img": "padlock"
+    "src": "Fox 5 DC",
+    "u": "https://www.fox5dc.com/news/virginia-declares-state-of-emergency-escalating-cyberattacks",
+    "d": "31 Dec",
+    "img": "richmond"
    },
    {
     "t": "Zapier says an intruder searched customer records for months",
@@ -378,16 +389,6 @@ window.NEWS={
     "u": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
     "d": "1 Jan",
     "img": "code"
-   },
-   {
-    "t": "France warns of more online service shutdowns as cyberattacks surge",
-    "s": "The prime minister says AI now allows attacks on an industrial scale. Hackers took over the National Assembly's home page this week. Ministries will get security priorities in January.",
-    "why": "Taking a service offline can be a deliberate defence. Continuity plans should say who decides and what citizens do meanwhile.",
-    "tag": "Breach",
-    "src": "The Next Web",
-    "u": "https://thenextweb.com/news/france-cyberattacks-online-services-shutdowns-lecornu",
-    "d": "31 Dec",
-    "img": "bercy"
    },
    {
     "t": "New York's AI safety law takes effect for the biggest developers",

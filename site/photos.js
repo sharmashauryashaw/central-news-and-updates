@@ -293,24 +293,6 @@ window.PHOTOS={
   "page": "https://commons.wikimedia.org/wiki/File:Tehran-Alborz-March_2006.jpg",
   "title": "Tehran-Alborz-March 2006"
  },
- "vidhanasoudha": {
-  "by": "Moheen Reeyad",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Vidhana_Soudha,_front_(01).jpg",
-  "title": "Vidhana Soudha, front (01)"
- },
- "snowroad": {
-  "by": "Haljackey",
-  "lic": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Snowy_Higddhway_4012.jpg",
-  "title": "Snowy Higddhway 4012"
- },
- "sebi": {
-  "by": "Jimmy vikas",
-  "lic": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:SEBI_Bhavan.jpg",
-  "title": "SEBI Bhavan"
- },
  "passport": {
   "by": "Gpkp",
   "lic": "CC BY-SA 4.0",
@@ -1078,5 +1060,23 @@ window.PHOTOS={
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:2019_New_York_State_Capitol_southeast_facade,_Albany,_New_York.jpg",
   "title": "2019 New York State Capitol southeast facade, Albany, New York"
+ },
+ "telanganahc": {
+  "by": "Kavali Chandrakanth KCK",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:High_Court_Of_Telangana_State.jpg",
+  "title": "High Court Of Telangana State"
+ },
+ "richmond": {
+  "by": "Ron Cogswell",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:State_Capitol_of_the_Commonwealth_of_Virginia_(7358972234).jpg",
+  "title": "State Capitol of the Commonwealth of Virginia (7358972234)"
+ },
+ "beirut": {
+  "by": "Vyacheslav Argenberg",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Beirut_skyline,_Beirut,_Lebanon.jpg",
+  "title": "Beirut skyline, Beirut, Lebanon"
  }
 };
